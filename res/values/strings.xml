@@ -1,0 +1,626 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">محرر القنوات</string>
+    <string name="app_title_full">محرر قنوات أجهزة الاستقبال</string>
+
+    <string name="main_hint">افتح ملف قنوات أو ملف إعدادات من جهاز استقبال مدعوم لتبدأ.</string>
+    <string name="btn_open">فتح ملف</string>
+    <string name="btn_add_file">إضافة ملف</string>
+    <string name="btn_last">آخر ملف</string>
+    <string name="btn_about">حول البرنامج</string>
+    <string name="btn_lang">اللغة</string>
+    <string name="btn_font_size">حجم الخط</string>
+    <string name="font_now">حجم الخط: %1$s</string>
+    <string name="font_small">صغير</string>
+    <string name="font_normal">عادي</string>
+    <string name="font_large">كبير</string>
+    <string name="font_xlarge">كبير جدًا</string>
+    <string name="btn_digits">الأرقام العربية</string>
+    <string name="digits_now">الأرقام العربية: %1$s</string>
+    <string name="digits_on">مفعّلة</string>
+    <string name="digits_off">متوقفة</string>
+    <string name="digits_done">الأرقام العربية: %1$s.</string>
+    <string name="btn_backup">نسخة احتياطية قبل الحفظ</string>
+    <string name="backup_now">نسخة احتياطية قبل الحفظ: %1$s</string>
+    <string name="backup_done">نسخة احتياطية قبل الحفظ: %1$s.</string>
+    <string name="jump_none">لا توجد قناة بهذا الرقم.</string>
+    <string name="btn_search">بحث بالاسم</string>
+    <string name="search_hint">اسم القناة</string>
+    <string name="btn_search_num">بحث برقم القناة</string>
+    <string name="search_num_hint">رقم القناة</string>
+    <string name="search_none">لا توجد قناة بهذا الاسم.</string>
+    <string name="search_clear">مسح البحث</string>
+    <string name="progress_percent">التقدم: %1$s٪</string>
+    <string name="progress_done">انتهى.</string>
+    <string name="sel_status">المحدد: %1$s من %2$s</string>
+    <string name="lang_title">اللغة</string>
+    <string name="save_before_lang">توجد تغييرات غير محفوظة. احفظها أولًا حتى لا تضيع عند تغيير اللغة.</string>
+    <string name="about_text">Satellite Devices — Channel Editor.\nيفتح ملف القنوات (nsvc) وملف الإعدادات (ngz) لجهاز استقبال آيكون آيرون برو، وملف الإعدادات (presetdata) لجهاز استقبال Hello Box 8، وملف قنوات الفانوس السحري T21 Pro Max، وملف قنوات رسيفرات Hero V3 و StarNet 4000 Twin Plus و StarNet 5000، وملف قنوات CHL لأجهزة بيغو، ويُحفظ بعد التعديل، ويصلح لأجهزة استقبال أخرى في إصدارات لاحقة.\nمن إعداد: صبري سالمان.</string>
+    <string name="picker_title">اختر ملف القنوات أو ملف الإعدادات</string>
+    <string name="opening">جارٍ فتح الملف…</string>
+    <string name="opened_nsvc">تم فتح ملف القنوات.</string>
+    <string name="opened_ngz">تم فتح ملف الإعدادات.</string>
+    <string name="opened_hb8">تم فتح ملف إعدادات Hello Box 8.</string>
+    <string name="opened_xml">تم فتح ملف قنوات الفانوس السحري T21 Pro Max.</string>
+    <string name="opened_sqlbox">تم فتح ملف قنوات Hero V3 أو StarNet 4000 Twin Plus أو StarNet 5000.</string>
+    <string name="version_label">الإصدار %1$s</string>
+    <string name="open_failed">تعذر فتح الملف. تأكد من أنه ملف قنوات أو ملف إعدادات سليم.</string>
+    <string name="open_started">جارٍ فتح الملف.</string>
+    <string name="no_last_file">لا يوجد ملف سابق.</string>
+
+    <string name="channels_title">القنوات</string>
+    <string name="tab_sec_channels">القنوات</string>
+    <string name="tab_sec_sat">الأقمار</string>
+    <string name="tab_sec_fav">المفضلة</string>
+    <string name="tab_sec_file">الملف</string>
+    <string name="tab_sec_settings">الإعدادات</string>
+    <string name="need_open_first">افتح ملفًا أولًا.</string>
+    <string name="tab_list">قائمة القنوات</string>
+    <string name="tab_moved">قائمة المنقول</string>
+    <string name="view_label">العرض: %1$s</string>
+    <string name="sat_btn_plain">%1$s</string>
+    <string name="sat_btn_pos">%1$s، %2$s</string>
+    <string name="sat_east">شرق</string>
+    <string name="sat_west">غرب</string>
+    <string name="tp_label">التردد: %1$s</string>
+    <string name="view_tv_all">كل قنوات التلفزيون</string>
+    <string name="view_radio_all">كل قنوات الراديو</string>
+    <string name="view_tv_free">القنوات المفتوحة في التلفزيون</string>
+    <string name="view_tv_enc">القنوات المشفرة في التلفزيون</string>
+    <string name="view_radio_free">القنوات المفتوحة في الراديو</string>
+    <string name="view_radio_enc">القنوات المشفرة في الراديو</string>
+    <string name="view_sat_tv">قنوات قمر في التلفزيون</string>
+    <string name="view_sat_radio">قنوات قمر في الراديو</string>
+    <string name="view_tp_tv">قنوات تردد في التلفزيون</string>
+    <string name="view_tp_radio">قنوات تردد في الراديو</string>
+    <string name="choose_view">اختر العرض</string>
+    <string name="choose_sat">اختر القمر</string>
+    <string name="choose_tp">اختر التردد</string>
+    <string name="no_satellites">لا توجد أقمار في هذا الملف.</string>
+    <string name="no_transponders">لا توجد ترددات لهذا القمر.</string>
+    <string name="count_channels">عدد القنوات: %1$s</string>
+    <string name="empty_list">لا توجد قنوات في هذا العرض.</string>
+    <string name="empty_moved">لا توجد قنوات في قائمة المنقول.</string>
+
+    <string name="state_free">مفتوحة</string>
+    <string name="state_enc">مشفرة</string>
+    <string name="state_hd">عالية الجودة</string>
+    <string name="state_sel">في قائمة المنقول</string>
+    <string name="sel_on">أُضيفت إلى قائمة المنقول: %1$s</string>
+    <string name="sel_off">أُعيدت إلى قائمة القنوات: %1$s</string>
+    <string name="sel_count">عدد قنوات المنقول: %1$s</string>
+    <string name="sel_all">تحديد الكل</string>
+    <string name="sel_none">إلغاء التحديد</string>
+    <string name="sel_all_done">حُدد الكل: %1$s قناة.</string>
+    <string name="sel_none_done">أُلغي التحديد: %1$s قناة.</string>
+    <string name="sel_all_empty">لا توجد قنوات في هذا العرض.</string>
+
+    <string name="btn_move">نقل</string>
+    <string name="btn_delete">حذف</string>
+    <string name="btn_rename">تسمية</string>
+    <string name="btn_favorite">تفضيل</string>
+    <string name="btn_lock">قفل</string>
+    <string name="btn_skip">تخطي</string>
+    <string name="state_locked">مقفلة</string>
+    <string name="state_skipped">متخطاة</string>
+    <string name="lock_none">قائمة المنقول فارغة.</string>
+    <string name="lock_title">قفل القنوات</string>
+    <string name="lock_message">هل تريد قفل قنوات قائمة المنقول؟ عددها %1$s.</string>
+    <string name="btn_unlock">إلغاء القفل</string>
+    <string name="unlock_title">إلغاء قفل القنوات</string>
+    <string name="unlock_message">هل تريد إلغاء قفل قنوات قائمة المنقول؟ عددها %1$s.</string>
+    <string name="skip_title">تخطي القنوات</string>
+    <string name="skip_message">هل تريد تخطي قنوات قائمة المنقول؟ عددها %1$s.</string>
+    <string name="btn_unskip">إلغاء التخطي</string>
+    <string name="unskip_title">إلغاء تخطي القنوات</string>
+    <string name="unskip_message">هل تريد إلغاء تخطي قنوات قائمة المنقول؟ عددها %1$s.</string>
+    <string name="skip_none">قائمة المنقول فارغة.</string>
+    <string name="lock_set">تم قفل %1$s قناة.</string>
+    <string name="lock_set_one">تم قفل قناة واحدة.</string>
+    <string name="lock_clear">تم إلغاء قفل %1$s قناة.</string>
+    <string name="lock_clear_one">تم إلغاء قفل قناة واحدة.</string>
+    <string name="skip_set">تم تخطي %1$s قناة.</string>
+    <string name="skip_set_one">تم تخطي قناة واحدة.</string>
+    <string name="skip_clear">تم إلغاء تخطي %1$s قناة.</string>
+    <string name="skip_clear_one">تم إلغاء تخطي قناة واحدة.</string>
+    <string name="btn_scan">فحص المشفر</string>
+    <string name="btn_save">حفظ</string>
+    <string name="btn_view">العرض</string>
+    <string name="btn_save_as">حفظ باسم</string>
+    <string name="btn_share">مشاركة الملف</string>
+    <string name="share_failed">تعذر تجهيز الملف للمشاركة.</string>
+    <string name="share_none">لا يوجد تطبيق على الجهاز يستطيع استقبال الملف.</string>
+    <string name="save_as_done">تم الحفظ في ملف جديد: %1$s</string>
+    <string name="save_as_failed">تعذر الحفظ في الملف الجديد.</string>
+    <string name="stored_files_restore_btn">استرداد إلى ذاكرة الهاتف أو ذاكرة خارجية</string>
+    <string name="stored_files_warning">تُحذف الملفات المحفوظة داخل البرنامج عند إزالة البرنامج من الجهاز. للاحتفاظ بها، استردّها إلى ذاكرة الهاتف أو ذاكرة خارجية.</string>
+    <string name="overwrite_title">الملف موجود</string>
+    <string name="overwrite_message">الملف موجود بالفعل. هل تريد استبداله؟</string>
+
+    <string name="move_title">نقل القنوات</string>
+    <string name="move_message">سيُنقل %1$s قناة. اكتب رقم القناة، ثم اضغط موافق.</string>
+    <string name="move_hint">رقم القناة</string>
+    <string name="move_none">قائمة المنقول فارغة. حدد القنوات أولًا.</string>
+    <string name="move_bad">اكتب رقمًا صحيحًا.</string>
+    <string name="move_notfound">لم أجد قناة بهذا الاسم.</string>
+    <string name="move_done">تم نقل %1$s قناة إلى القناة رقم %2$s.</string>
+    <string name="move_one_done">تم نقل القناة إلى رقم القناة %1$s.</string>
+    <string name="move_same">القنوات في مكانها بالفعل.</string>
+
+    <string name="delete_title">حذف القنوات</string>
+    <string name="delete_message">هل تريد حذف قنوات قائمة المنقول؟ عددها %1$s.</string>
+    <string name="delete_none">قائمة المنقول فارغة.</string>
+    <string name="delete_done_one">تم حذف قناة واحدة.</string>
+    <string name="move_done_one">تم نقل قناة واحدة إلى رقم القناة %1$s.</string>
+    <string name="delete_done">تم حذف %1$s قناة.</string>
+
+    <string name="rename_title">إعادة التسمية</string>
+    <string name="rename_message">اكتب الاسم الجديد للقناة.</string>
+    <string name="rename_hint">الاسم الجديد</string>
+    <string name="rename_none">حدد قناة واحدة أولًا.</string>
+    <string name="rename_empty">الاسم فارغ.</string>
+    <string name="rename_long">الاسم أطول من الحد الذي يقبله هذا الملف: %1$s بايت، ويُحسب الحرف العربي بايتين.</string>
+    <string name="rename_long_1b">الاسم أطول من الحد الذي يقبله هذا الملف: %1$s بايت، ويُحسب الحرف العربي بايتًا واحدًا.</string>
+    <string name="rename_done">أصبح اسم القناة: %1$s</string>
+
+    <string name="fav_title">التفضيل</string>
+    <string name="fav_message">اختر مجموعة المفضلة.</string>
+    <string name="fav_ask">هل ترغب في إضافة القناة إلى المفضلة؟</string>
+    <string name="fav_done">أضيفت %1$s إلى مجموعة %2$s.</string>
+    <string name="fav_already">القناة موجودة في هذه المجموعة بالفعل.</string>
+    <string name="fav_none">لا توجد مجموعات مفضلة في هذا الملف.</string>
+
+    <string name="scan_message">عدد القنوات المشفرة في هذا العرض: %1$s. هل تريد حذفها؟</string>
+    <string name="scan_none">لا توجد قنوات مشفرة في هذا العرض.</string>
+    <string name="scan_done">تم حذف %1$s قناة مشفرة.</string>
+
+    <string name="save_done">تم حفظ الملف.</string>
+    <string name="save_failed">تعذر حفظ الملف.</string>
+    <string name="save_started">جارٍ الحفظ.</string>
+    <string name="save_undo_cleared">ولا تراجع بعد الحفظ.</string>
+    <string name="save_failed_name">لم يُحفظ الملف: اسم القناة رقم %1$s أطول من الحد الذي يقبله الملف.</string>
+    <string name="save_nothing">لا توجد تغييرات لحفظها.</string>
+    <string name="unsaved_exit">توجد تغييرات لم تُحفظ. هل تريد حفظها قبل الرجوع؟</string>
+
+    <string name="quick_title">%1$s</string>
+
+
+    <string name="options">خيارات</string>
+
+    <string name="all_satellites">كل الأقمار</string>
+    <string name="sat_row_plain">%1$s، رقم %2$s</string>
+    <string name="sat_row_pos">%1$s، %2$s، رقم %3$s</string>
+    <string name="delete_done_scope">حُذفت %1$s، وبقي %2$s في المنقول.</string>
+
+    <string name="ok">موافق</string>
+    <string name="cancel">إلغاء</string>
+    <string name="close">إغلاق</string>
+    <string name="yes">نعم</string>
+    <string name="no">لا</string>
+    <string name="menu">القائمة</string>
+    <string name="restore_title">استعادة النسخة الأصلية</string>
+    <string name="restore_message">هل تريد إرجاع الملف إلى نسخته الأصلية قبل التعديل؟</string>
+    <string name="restore_done">تمت استعادة النسخة الأصلية.</string>
+    <string name="restore_failed">تعذرت الاستعادة.</string>
+    <string name="restore_none">لا توجد نسخة أصلية محفوظة.</string>
+    <string name="btn_restore">استعادة الأصل</string>
+
+    <string name="btn_ok">موافق</string>
+    <string name="fav_menu">المفضلة</string>
+    <string name="fav_groups_title">مجموعات المفضلة</string>
+    <string name="fav_channels">قنوات المجموعة</string>
+    <string name="fav_up">أعلى</string>
+    <string name="fav_down">أسفل</string>
+    <string name="fav_move_num">نقل إلى رقم</string>
+    <string name="fav_rename">إعادة تسمية</string>
+    <string name="fav_new_group">مجموعة جديدة</string>
+    <string name="fav_ask_name">اسم المجموعة</string>
+    <string name="fav_ask_pos">إلى أي موضع؟</string>
+    <string name="fav_moved">تم نقل %1$s إلى الموضع %2$s.</string>
+    <string name="fav_renamed">تمت تسمية المجموعة %1$s.</string>
+    <string name="fav_saved_hint">احفظ الملف لتثبيت التغيير.</string>
+    <string name="fav_none_left">كل المجموعات مستخدمة.</string>
+    <string name="fav_no_groups">هذا الملف لا يخزّن أسماء المجموعات ولا ترتيبها.</string>
+    <string name="fav_group_empty">لا توجد قنوات في هذه المجموعة.</string>
+    <string name="fav_no_move">لم يتغير شيء.</string>
+<!-- 1.4 shipped with exactly three approved notes lines; the line saying the supported-devices screen was added in 1.3 was not included because the approved text was three lines. Awaiting his wording if he wants it added to a later entry. -->
+    <string-array name="changelog">
+        <item>3.9.13|أصبح اسم القائمة واحدًا في الشرح وفي صفحة المستجدات: قائمة البرنامج</item>
+        <item>4.0|أصبح استيراد الترددات يبدأ بصفحة اختيار الأقمار، فلا يبدأ قمر محددًا، ولا يُدمج إلا ما حددته</item>
+        <item>4.2|أصبحت صفحة الإعدادات تعرض الإعدادات وحدها، وفيها زر رجوع، بلا شريط الأقسام.</item>
+        <item>4.2|أصبحت خلفية الصفحات سماء ليلية داكنة فيها نجوم خفيفة وطبق صغير في الزاوية.</item>
+        <item>4.2|أصبح للبرنامج أيقونة واحدة على كل إصدارات أندرويد: طبق استقبال وقمر صناعي على سماء ليلية.</item>
+        <item>4.2|أُضيف زر تراجع يعيد آخر إجراء في نسخة العمل قبل الحفظ.</item>
+        <item>4.2|أُضيفت قائمة القنوات المكررة، تجمع المكرر في الملف وتُظهر أرقامه، ويُستبدل منها قناتان.</item>
+        <item>4.2|أصبح في إجراءات القنوات استبدال قناتين بالرقم، وفيه خيار حذف القناة المستبدلة.</item>
+        <item>4.2|أصبح تعريب الأسماء يترجم كل كلمة وحدها، ويعرف أداة التعريف ال، وفيه صندوق لاختيار طريقة التعريب ثم تنفيذ.</item>
+        <item>4.3|أصبح قاموس التعريب يعرف أسماء القنوات المشهورة كاملة، ويعمل مع الأسماء التي تنتهي بHD أو SD.</item>
+        <item>4.5|صفحة اختيار القمر عند فتح الملف، وإصلاح أسماء القنوات المخزّنة بترميز عربي قديم، وزيادة القاموس بأسماء قنوات مصرية وعربية جديدة، وتصحيح قراءة مواقع الأقمار فوق ١٠٠ درجة، وتصحيح اسم زر «استبدال قناتين».</item>
+        <item>4.6|أُضيف إلى قاموس التعريب أسماء قنوات جديدة من قنوات بدر ٢٦ ومن قواعد بيانات مفتوحة.</item>
+        <item>4.6|أصبح البرنامج يقرأ أسماء القنوات التركية المخزّنة بترميز قديم ويكتبها بالعربية.</item>
+        <item>4.8|أصبحت أسماء القنوات تُقرأ من ملفات الأجهزة بدون تطويل، ويجدها البحث بأسمائها العادية. ويُفتح الآن ملف قنوات CHL لأجهزة بيغو للقراءة فقط.</item>
+        <item>4.9|أصبحت أسماء القنوات العربية تُقرأ صحيحة من ملفات صن بلس، وأُضيفت أسماء قنوات جديدة إلى القاموس.</item>
+        <item>4.10|أصبح البرنامج يفتح ملفات صن بلس الحديثة التي تستخدم المقاسات الجديدة لسجلات الترددات والقنوات، وأُضيفت أسماء قنوات جديدة إلى القاموس.</item>
+        <item>4.11|أصبح البرنامج يفتح ملفات صن بلس الحديثة التي تحتوي جداول البلد واللغة، وأُضيفت أسماء قنوات جديدة إلى القاموس.</item>
+        <item>5.0|لما تختار قمر، القائمة بتبدأ من أول قناة فيه بدل ما تفضل على آخر قناة في القمر اللي قبله.</item>
+        <item>5.0|قائمة الأقمار في شاشة القنوات بقت تعرض الأقمار اللي فيها قنوات بس، وكل الأقمار تفضل موجودة في صفحة الترددات.</item>
+        <item>5.0|أصبح البرنامج يفتح ملفات قنوات db15S، وأُضيفت أسماء قنوات جديدة إلى القاموس.</item>
+        <item>5.4|أصبح ملف قنوات CHL لأجهزة بيغو يُحفظ بعد التعديل: إعادة التسمية والترتيب والمفضلة والقفل والتخطي، وحذف القنوات والترددات والأقمار وإضافتها. وما لم يُعدَّل يبقى كما هو بايتًا بايتًا.</item>
+        <item>5.4|شاشة الأجهزة المدعومة تعرض الأجهزة التي تُفتح ملفاتها فعلًا، كل جهاز في سطر.</item>
+        <item>5.4|بعد الحفظ يقول البرنامج إن التراجع لم يبق.</item>
+        <item>5.4|إذا لم يُحفظ الملف لأن اسم قناة أطول من الحد، يقول البرنامج رقم القناة.</item>
+        <item>5.4|إذا اختفى القمر الذي تعمل عليه، ينتقل البرنامج إلى قمر فيه قنوات ويقول اسمه.</item>
+        <item>5.4|الفتح والحفظ والتعريب يقولون إنهم بدأوا ويعملون في الخلفية، ثم يقولون إنهم انتهوا.</item>
+        <item>5.4|إضافة الترددات تقول كم ترددًا لم يُضَف لأن قمره ليس في الملف.</item>
+        <item>5.4|عند فتح ملف فيه أقمار كثيرة تظهر قائمة منسدلة تختار منها القمر ثم تؤكد.</item>
+        <item>5.4|اختيار قمر يبدأ من أول قناة فيه.</item>
+        <item>5.4|قائمة الأقمار في شاشة القنوات تعرض الأقمار التي فيها قنوات فقط، وكل الأقمار باقية في صفحة الترددات.</item>
+        <item>5.4|اتجاه القمر شرقًا وغربًا يُقرأ من البت الصحيح، والأقمار التي اسمها فارغ لا تختفي من القائمة.</item>
+        <item>5.4|أُضيفت 153 اسم قناة جديدًا إلى القاموس.</item>
+        <item>5.4|البرنامج يفتح ملفات قنوات db15S، وتُفتح وتُحفظ كما هي بايتًا ببايت.</item>
+        <item>5.6|الأسماء التي لا تسعها مساحة الملف تُعرض وحدها مع اقتراحات أقصر، ولا يُحفظ اسم أطول من الحد.</item>
+        <item>5.6|أصبح شريط الأقسام يختفي تمامًا عند فتح أي نافذة، ويعود كما كان بعد إغلاقها.</item>
+        <item>5.8|أرقام القنوات تتبع العرض: كل قمر يبدأ من واحد، والمشفرة وحدها تبدأ من واحد، والراديو كذلك، وترقيم الملف نفسه لا يتغير.</item>
+        <item>5.8|الضغط المطول على القناة يفتح إجراءاتها على القناة التي تقف عليها: نقل وحذف وتسمية وتفضيل وقفل وتخطي، والشريط كما هو يعمل على المحدد.</item>
+        <item>5.9|الشكل: أيقونة واحدة على كل إصدارات أندرويد، وخلفية سماء ليلية داكنة فيها نجوم خفيفة، وصفحة الإعدادات تعرض الإعدادات وحدها وفيها زر رجوع، وشريط الأقسام يختفي عند فتح أي نافذة ويعود كما كان بعد إغلاقها، واسم القائمة واحد في الشرح وفي صفحة المستجدات.</item>
+        <item>5.9|الحفظ والانتظار: الفتح والحفظ والتعريب يقولون إنهم بدأوا ويعملون في الخلفية، ثم يقولون إنهم انتهوا.</item>
+        <item>5.9|الترددات: الاستيراد يبدأ بصفحة اختيار الأقمار فلا يُدمج إلا ما حددته، وإضافة الترددات تقول كم ترددًا لم يُضَف لأن قمره ليس في الملف.</item>
+        <item>5.9|الأقمار: صفحة اختيار القمر عند فتح الملف، وقائمة منسدلة تختار منها القمر ثم تؤكد. وقائمة الأقمار في شاشة القنوات تعرض الأقمار التي فيها قنوات فقط، وكل الأقمار باقية في صفحة الترددات. واختيار قمر يبدأ من أول قناة فيه، وإذا اختفى القمر الذي تعمل عليه ينتقل البرنامج إلى قمر فيه قنوات ويقول اسمه. واتجاه القمر شرقًا وغربًا يُقرأ من البت الصحيح، والأقمار التي اسمها فارغ لا تختفي، والمواقع فوق ١٠٠ درجة تُقرأ صحيحة.</item>
+        <item>5.9|أرقام القنوات: تتبع العرض، فكل قمر يبدأ من واحد، والمشفرة وحدها تبدأ من واحد، والراديو كذلك، والقناة بعد النقل تأخذ رقم موضعها الجديد، وترقيم الملف نفسه لا يتغير.</item>
+        <item>5.9|إجراءات القنوات: استبدال قناتين بالرقم مع خيار حذف القناة المستبدلة، وقائمة القنوات المكررة تجمع المكرر في الملف وتُظهر أرقامه ويُستبدل منها قناتان، وزر تراجع يعيد آخر إجراء في نسخة العمل قبل الحفظ، وبعد الحفظ يقول البرنامج إن التراجع لم يبق. والضغط المطول على القناة يفتح إجراءاتها: نقل وحذف وتسمية وتفضيل وقفل وتخطي، على القناة التي تقف عليها، والشريط كما هو يعمل على المحدد.</item>
+        <item>5.9|أسماء القنوات: تُقرأ بدون تطويل، ويجدها البحث بأسمائها العادية. والأسماء التي لا تسعها مساحة الملف تُعرض وحدها مع اقتراحات أقصر، ولا يُحفظ اسم أطول من الحد، وإذا مُنع الحفظ بسبب اسم طويل يقول البرنامج رقم القناة.</item>
+        <item>5.9|التعريب: يترجم كل كلمة وحدها ويعرف أداة التعريف، وفيه صندوق لاختيار طريقة التعريب ثم تنفيذ، ويعرف أسماء القنوات المشهورة كاملة ويعمل مع الأسماء التي تنتهي بHD أو SD، ويقرأ الأسماء التركية المخزّنة بترميز قديم ويكتبها بالعربية، والأسماء المخزّنة بترميز عربي قديم تُصلَح. والقاموس زاد بأسماء مصرية وعربية، ومن قنوات بدر ٢٦، ومن قواعد بيانات مفتوحة.</item>
+        <item>5.9|الملفات والأجهزة: يفتح ويحفظ ملفات أجهزة جديدة، منها ملفات صن بلس الحديثة بجداول البلد واللغة وبمقاسات السجلات الجديدة، وملفات db15S، وملف قنوات CHL لأجهزة بيغو بعد التعديل: التسمية والترتيب والمفضلة والقفل والتخطي، وحذف القنوات والترددات والأقمار وإضافتها، وما لم يُعدَّل يبقى بايتًا بايتًا كما هو. وشاشة الأجهزة المدعومة تعرض الأجهزة التي تُفتح ملفاتها فعلًا، كل جهاز في سطر.</item>
+        <item>5.10|سطر التلميح في الشاشة الرئيسية يظهر مرة واحدة، ورسمة الطبق أصبحت داخل الصفحة فوق شريط الأقسام.</item>
+        <item>6.0|البرنامج أصبح يفتح ملف القنوات من أي تطبيق آخر: من «افتح بواسطة» ومن «مشاركة»، ويُفتح الملف كما يُفتح من داخله.</item>
+        <item>6.0|أزرار أسفل القائمة أصبحت زرًا واحدًا اسمه «إجراءات» يفتح شاشة كاملة فيها كل الإجراءات، وأصبحت القائمة تأخذ الشاشة كلها.</item>
+        <item>6.1|صفحة المستجدات أصبحت قائمة واحدة متصلة تعرض كل ما تغيّر من البداية، بلا أرقام إصدارات.</item>
+        <item>6.2|نافذة الخروج فيها ثلاثة: حفظ، وعدم الحفظ، وإلغاء، ونفس الثلاثة عند فتح ملف آخر وفيه تغييرات. وقائمة إجراءات الأقمار فيها نقل إلى رقم. وكل إجراء لا يستطيعه الملف المفتوح أصبح يختفي من القوائم بدل أن يظهر معطّلًا: إجراءات القمر والتردد، وقفل القناة وتخطيها، والتراجع، ومصدر الترددات ووجهتها، واختيار الكل في الأسماء الطويلة. وإذا لم يبق في الشاشة إجراء تقول الشاشة إن الملف لا يحفظ ما يُعدَّل هنا.</item>
+        <item>6.3|نافذة الخروج ونافذة فتح ملف آخر تُقرأ فيهما الأزرار: حفظ، ثم عدم الحفظ، ثم إلغاء في الآخر.</item>
+        <item>6.4|أسماء الأقمار في ملفات XML تُقرأ كما هي، فلا تظهر رموز الترميز أمام الاسم.</item>
+        <item>6.5|زر «الملفات» في الشاشة الرئيسية يفتح شاشة فيها آخر ملف، والملفات المحفوظة، وحذف ملف، وتعديل اسم الملف. والبرنامج يحتفظ بآخر عشرة ملفات تُفتح، وتعرض شاشتُها اسم كل ملف وحجمه وتاريخه، ولكل ملف استرداد إلى مجلد تختاره أو تعديل اسم أو حذف، وفوق القائمة استعادة العشرة كلهم إلى مجلد واحد.</item>
+        <item>6.5.1|زر «رجوع» في شاشتي الملفات والملفات المحفوظة انفصل عن القائمة، وأصبح آخر صف يظهر كاملًا فوقه.</item>
+        <item>6.5.2|اسم البرنامج تحت الأيقونة يتبع لغة الجهاز: «محرر القنوات» على جهاز عربي، وChannel Editor على غيره. والعنوان داخل البرنامج يبقى كاملًا.</item>
+        <item>6.5.3|شريط الأقسام السفلي اختفى من الشاشات الداخلية: الملفات، والملفات المحفوظة، وإدارة الأقمار والترددات، والمرشد، وشاشة الانضمام، وشاشة إجراءات الملف. ولكل شاشة منها زر «رجوع» ظاهر يرجع لما قبلها، والشريط يبقى في الأقسام الثلاثة: القنوات والأقمار والمفضلة.</item>
+        <item>6.5.4|شاشة البداية بلا شريط أقسام، وفيها زر «الإعدادات» مباشرة، والشريط يظهر في شاشة القنوات عند فتح ملف.</item>
+        <item>6.7|أُضيف إلى الإعدادات زر «نسخة احتياطية للبرنامج» يصنع نسخة للبرنامج كله أو للملفات المحفوظة فقط في مجلد تختاره، وزر «استعادة نسخ احتياطية» يستعيدها في أي وقت بعد تحذير، ويسأل البرنامج عند أول تشغيل بعد إعادة التثبيت هل تريد استعادة نسخة احتياطية، وسطر تنبيه أن الملفات المحفوظة تُحذف مع إزالة البرنامج.</item>
+        <item>6.8|أصبح نقر الملف في شاشة الملفات المحفوظة يفتحه ويدخل مباشرة على إدارة الأقمار والترددات، ويبقى الملف محمّلًا حتى يتغيّر على القرص.</item>
+        <item>6.8|أصبح في الإعدادات زر واحد «النسخ الاحتياطي والاستعادة»، فيه نسخ الإعدادات ونسخ البرنامج كله ونسخ الملفات المحفوظة واستعادة نسخة.</item>
+        <item>6.9|البحث والنقل: أرقام الصفوف في نتيجة البحث بقت متصلة من ١ لآخر صف، والقناة بتنزل عند الصف اللي اتكتب رقمه بالظبط، وبعد النقل الشاشة بترجع لقائمة كل القنوات والقناة المنقولة ظاهرة فيها.</item>
+        <item>6.9|النسخ الاحتياطي والاستعادة: النسخ بتتحفظ تلقائيًا في مجلد ChannelEditor داخل التنزيلات من غير اختيار مكان، والاستعادة بتعرض النسخ الموجودة في نفس المجلد، وملف النسخة ينفتح بالضغط عليه من مدير الملفات.</item>
+        <item>6.9|استبدال قناتين: البند موجود في قائمة الضغط المطوّل على القناة عندما يتكرر اسمها داخل القمر المعروض، والحوار يُفتح ورقم القناة الأولى معبّأ والمؤشر في الخانة الثانية، ومربع حذف القناة المستبدلة يبقى غير محدد حتى يحدده بنفسه.</item>
+    </string-array>
+    <string name="changelog_title">مستجدات النسخة</string>
+    <string name="actions_title">إجراءات</string>
+    <string name="actions_btn">إجراءات</string>
+    <string name="back">رجوع</string>
+
+    <string name="btn_close">إغلاق</string>
+    <string name="devices_title">الأجهزة المدعومة</string>
+    <string name="section_guide">دليل الاستخدام</string>
+    <string name="guide_back">رجوع إلى الأقسام</string>
+    <string name="devices_intro">هذه الأجهزة يفتح البرنامج ملفاتها، ونوع الملف يُعرف من محتواه لا من اسمه.</string>
+    <string name="dev_head_sunplus">ملفات db15</string>
+    <string name="dev_sunplus">صن بلص داكى: ملف قنوات db15.</string>
+    <string name="devices_hint">اختر جهازك ثم افتح ملفه. نوع الملف يتحدد من محتواه.</string>
+    <string name="flash_refused">هذا ملف فلاش كامل وليس ملف قنوات، والكتابة فيه قد تُوقف الجهاز.</string>
+
+    <!-- 1.5: transponder list download, compare and merge -->
+    <string name="tp_dl_button">تحميل ملف ترددات</string>
+    <string name="tp_import_button">استيراد ملف ترددات</string>
+    <string name="tp_dl_title">تحميل ملف ترددات</string>
+    <string name="tp_src_title">المصدر</string>
+    <string name="tp_src_own">قائمة البرنامج</string>
+    <string name="tp_src_site">موقع عام</string>
+    <string name="tp_dest_title">الوجهة</string>
+    <string name="tp_dest_mem">في التطبيق فقط</string>
+    <string name="tp_dest_mem_hint">يبقى في التطبيق حتى إغلاقه، ولا يُكتب على الجهاز.</string>
+    <string name="tp_dest_file">حفظ ملف على الجهاز</string>
+    <string name="tp_btn_download">تحميل</string>
+    <string name="tp_downloading">جارٍ التحميل…</string>
+    <string name="tp_loaded">تم التحميل. التاريخ: %1$s. المصدر: %2$s. الترددات: %3$s.</string>
+    <string name="tp_unchanged">القائمة نفسها منذ آخر تحميل. التاريخ: %1$s.</string>
+    <string name="tp_failed">تعذر التحميل. يمكنك متابعة تعديل ملفك دون اتصال.</string>
+    <string name="tp_bad_response">رد الموقع غير صالح، وأُلغي التحميل.</string>
+    <string name="tp_saved">حُفظ الملف: %1$s</string>
+    <string name="tp_source_line">المصدر: %1$s. التاريخ: %2$s.</string>
+    <string name="tp_merge_button">دمج الترددات</string>
+    <string name="tp_merge_title">دمج الترددات</string>
+    <string name="tp_merge_summary">جديد: %1$s. متغير: %2$s. في ملفك فقط: %3$s.</string>
+    <string name="tp_sec_new">ترددات جديدة</string>
+    <string name="tp_sec_changed">ترددات متغيرة</string>
+    <string name="tp_sec_extra">في ملفك وليست في القائمة</string>
+    <string name="tp_change_line">%1$s: من %2$s إلى %3$s</string>
+    <string name="tp_btn_merge">دمج</string>
+    <string name="tp_merge_done">تمت إضافة %1$s وتحديث %2$s.</string>
+    <string name="tp_merge_skipped">لم تُضَف %1$s من الترددات لأن قمرها ليس في هذا الملف.</string>
+    <string name="tp_merge_nothing">لا يوجد جديد ولا تغيير.</string>
+    <string name="tp_no_position">لا يمكن مطابقة %1$s لأن موضعه غير معروف في ملفك.</string>
+    <string name="tp_cannot_add">هذا النوع من الملفات لا يقبل ترددات جديدة.</string>
+    <string name="tp_services_note">لن تتغير القنوات ولن يُحذف شيء.</string>
+    <string name="tp_pick_title">اختيار الأقمار</string>
+    <string name="tp_sat_row">%1$s، %2$s، %3$s</string>
+    <string name="tp_pick_go">متابعة</string>
+    <string name="tp_pick_none">لم تحدد قمرًا. حدد قمرًا واحدًا على الأقل.</string>
+    <string name="tp_selected_sats">الأقمار المحددة: %1$s</string>
+    <string name="filter_test">القنوات التجريبية</string>
+    <string name="filter_broken">القنوات المعطوبة</string>
+    <string name="broken_no_pids">بلا صوت ولا صورة</string>
+    <string name="broken_dup_sid">رقم الخدمة مكرر على التردد نفسه</string>
+    <string name="broken_empty_tp">على تردد فارغ</string>
+    <string name="update_channels">تم تحديث ملف القنوات</string>
+    <string name="update_satellites">تم تحديث ملف الأقمار</string>
+    <string name="update_both">تم تحديث ملف القنوات وملف الأقمار</string>
+    <string name="update_detail">نسخة %1$s، بتاريخ %2$s. حمّلها من زر «تحميل ملف ترددات».</string>
+    <string name="tp_import_added">تمت إضافة %1$s إلى قائمة البرنامج.</string>
+    <string name="section_files">الملفات</string>
+    <string name="section_help">المساعدة</string>
+    <string name="section_settings">الإعدادات</string>
+    <string name="section_view">العرض</string>
+    <string name="section_edit">التعديل</string>
+    <string name="section_names">الأسماء</string>
+    <string name="section_tp">الترددات</string>
+    <string name="section_save">الحفظ</string>
+    <string name="arabize">تعريب الأسماء</string>
+    <string name="arabize_title">تعريب أسماء القنوات</string>
+    <string name="arabize_dict">القاموس المدمج</string>
+    <string name="arabize_dict_desc">يعمل دون اتصال بالإنترنت.</string>
+    <string name="arabize_online">ترجمة عبر الإنترنت</string>
+    <string name="arabize_online_desc">تحتاج إلى اتصال بالإنترنت، ولا تُرسل إلا الأسماء غير المعروفة.</string>
+    <string name="arabize_count">سيُرسَل %1$s اسمًا عبر الإنترنت.</string>
+    <string name="arabize_ask_online">استخدام الترجمة عبر الإنترنت؟</string>
+    <string name="arabize_start">ابدأ</string>
+    <string name="arabize_running">جارٍ التعريب…</string>
+    <string name="arabize_working">جارٍ العمل على الأسماء.</string>
+    <string name="arabize_online_failed">تعذرت الترجمة عبر الإنترنت. طُبِّق ما ترجمه القاموس، وبقي الباقي كما هو.</string>
+    <string name="arabize_none">لا توجد أسماء لاتينية تحتاج إلى تعريب.</string>
+    <string name="arabize_review">مراجعة الأسماء</string>
+    <string name="arabize_summary">%1$s جاهزًا، و%2$s بلا ترجمة، و%3$s لم يُحفظ لأن اسمه أطول من الحد، و%4$s معدّلًا بيدك، والمحدد %5$s.</string>
+    <string name="arabize_toggle">تعريب الأسماء</string>
+    <string name="arabize_none_chosen">لم تحدد أي اسم، ولم يُطبَّق شيء.</string>
+    <string name="arabize_src_dict">المصدر: القاموس</string>
+    <string name="replace_one_sat">الاستبدال يعمل عند عرض قمر واحد. اضغط زر القمر، واختر قمرًا، ثم أعد المحاولة.</string>
+    <string name="replace_two">استبدال قناتين</string>
+    <string name="replace_title">استبدال قناتين</string>
+    <string name="replace_first_label">رقم القناة المستبدلة</string>
+    <string name="replace_second_label">رقم القناة البديلة</string>
+    <string name="replace_at_number">في هذا الرقم: %1$s</string>
+    <string name="replace_delete">حذف القناة المستبدلة</string>
+    <string name="replace_review_swap">ستأخذ %1$s الموضع %2$s، وتأخذ %3$s الموضع %4$s.</string>
+    <string name="replace_review_delete">ستُحذف %1$s من الموضع %2$s، وتنتقل %3$s من الموضع %4$s إلى الموضع %2$s، ويتغيّر ترقيم %5$s قناة.</string>
+    <string name="replace_same_name">القناتان تحملان الاسم نفسه.</string>
+    <string name="replace_swapped">تم تبديل الموضعين.</string>
+    <string name="replace_deleted">حُذفت قناة واحدة، وتغيّر ترقيم %1$s قناة.</string>
+    <string name="replace_same_number">الرقمان نفسهما، اكتب رقمين مختلفين.</string>
+    <string name="replace_no_channel">لا توجد قناة بهذا الرقم.</string>
+    <string name="dup_button">القنوات المكررة</string>
+    <string name="dup_title">قائمة القنوات المكررة</string>
+    <string name="dup_hint">حدد قناتين: الأولى التي ستُحذف، والثانية التي تحل مكانها. وإن لم تحدد الحذف تتبادل القناتان الموضعين.</string>
+    <string name="dup_row">%1$s — الموضع %2$s — %3$s</string>
+    <string name="dup_group">%1$s — %2$s نسخة</string>
+    <string name="dup_none_file">لا توجد قنوات مكررة في هذا الملف.</string>
+    <string name="dup_two_only">حدد قناتين فقط.</string>
+    <string name="undo_button">تراجع</string>
+    <string name="undo_done">تم التراجع عن آخر إجراء.</string>
+    <string name="undo_none">لا يوجد ما يُتراجع عنه.</string>
+    <string name="arabize_src_rules">المصدر: القواعد</string>
+    <string name="arabize_src_words">المصدر: قاموس الكلمات</string>
+    <string name="arabize_method">طريقة التعريب</string>
+    <string name="arabize_method_words">الكلمات والقواعد</string>
+    <string name="arabize_method_dict">القاموس فقط</string>
+    <string name="arabize_method_rules">القواعد فقط</string>
+    <string name="arabize_method_done">أُعيد التعريب بطريقة %1$s.</string>
+    <string name="arabize_untranslated">بلا ترجمة</string>
+    <string name="arabize_shortened">وفيه اختصار</string>
+    <string name="arabize_edit_title">تعديل الاسم العربي</string>
+    <string name="arabize_edit_hint">الاسم العربي</string>
+    <string name="arabize_accept">تطبيق المحدد وحفظ نسخة جديدة</string>
+    <string name="arabize_saved">حُفظت نسخة جديدة: %1$s</string>
+    <string name="arabize_verify_failed">لم تجتز النسخة الجديدة الفحص، ولم تُحفظ.</string>
+    <string name="rename_too_long">الاسم أطول من الحد الذي يقبله الجهاز.</string>
+    <string name="rename_limit">الحد ٣٢ بايت، ويُحسب الحرف العربي بايتين.</string>
+    <string name="section_sat">الأقمار</string>
+    <string name="sat_manage">إدارة الأقمار</string>
+    <string name="sat_manage_hint">اختر قمرًا من القائمة، ثم اختر الإجراء، ثم اضغط تنفيذ.</string>
+    <string name="sat_action">الإجراء</string>
+    <string name="btn_run">تنفيذ</string>
+    <string name="chan_action_now">الإجراء: %1$s</string>
+    <string name="chan_actions_btn">إجراءات القنوات</string>
+    <string name="sat_act_up">رفع القمر مكانًا واحدًا</string>
+    <string name="sat_act_down">إنزال القمر مكانًا واحدًا</string>
+    <string name="sat_act_num">نقل القمر إلى رقم</string>
+    <string name="sat_act_rename">تسمية القمر</string>
+    <string name="sat_act_delete">حذف القمر</string>
+    <string name="sat_moved">أصبح %1$s في الموضع %2$s.</string>
+    <string name="sat_top">%1$s في أعلى القائمة بالفعل.</string>
+    <string name="sat_bottom">%1$s في أسفل القائمة بالفعل.</string>
+    <string name="sat_num_title">نقل القمر إلى رقم</string>
+    <string name="sat_num_ask">اكتب رقم القمر الجديد من ١ إلى %1$s، ثم اضغط موافق.</string>
+    <string name="sat_num_hint">رقم القمر</string>
+    <string name="sat_num_bad">اكتب رقمًا من ١ إلى %1$s.</string>
+    <string name="sat_sel_off">أُلغي تحديد: %1$s</string>
+    <string name="sat_sel_count">عدد الأقمار المحددة: %1$s</string>
+    <string name="sat_group_ask">سيُنقل %1$s قمرًا. اكتب رقم القمر، ثم اضغط موافق.</string>
+    <string name="sat_one_moved">تم نقل القمر إلى رقم القمر %1$s.</string>
+    <string name="sat_group_moved">تم نقل الأقمار إلى رقم القمر %1$s.</string>
+    <string name="sat_group_move">نقل المحدد إلى رقم</string>
+    <string name="sat_same">القمر في هذا الموضع بالفعل.</string>
+    <string name="sat_rename_title">تسمية القمر</string>
+    <string name="sat_rename_hint">اسم القمر</string>
+    <string name="sat_rename_done">أصبح اسم القمر %1$s.</string>
+    <string name="sat_del_title">حذف القمر</string>
+    <string name="sat_del_ask">سيُحذف %1$s مع تردداته وقنواته من هذا الملف، ولا يمكن التراجع بعد الحفظ. هل تريد المتابعة؟</string>
+    <string name="sat_del_done">حُذف %1$s مع تردداته وقنواته.</string>
+    <string name="sat_no_order">هذا الملف لا يحفظ ترتيب الأقمار، فلا يمكن تغييره.</string>
+    <string name="sat_none">لا توجد أقمار في هذا الملف.</string>
+    <string name="sat_pick_first">اختر قمرًا أولًا.</string>
+    <string name="sat_element">العنصر</string>
+    <string name="sat_element_now">العنصر: %1$s</string>
+    <string name="sat_element_sat">القمر</string>
+    <string name="sat_element_tp">التردد</string>
+    <string name="sat_tp_act_edit">تعديل التردد</string>
+    <string name="sat_tp_act_delete">حذف التردد</string>
+    <string name="sat_tp_edit_title">تعديل التردد</string>
+    <string name="sat_tp_edit_ask">اكتب التردد ومعدل الترميز، ثم اضغط موافق.</string>
+    <string name="sat_tp_freq_hint">التردد</string>
+    <string name="sat_tp_sr_hint">معدل الترميز</string>
+    <string name="sat_tp_edit_done">عُدّل التردد %1$s.</string>
+    <string name="sat_tp_del_title">حذف التردد</string>
+    <string name="sat_tp_del_ask">سيُحذف التردد %1$s مع قنواته من هذا الملف، ولا يمكن التراجع بعد الحفظ. هل تريد المتابعة؟</string>
+    <string name="sat_tp_del_done">حُذف التردد %1$s مع قنواته.</string>
+    <string name="sat_tp_bad">اكتب ترددًا ومعدل ترميز صحيحين.</string>
+    <string name="sat_tp_no_edit">هذا الملف لا يحفظ تعديل الترددات.</string>
+    <string name="sat_pick_tp_first">اختر ترددًا أولًا.</string>
+    <string name="section_channels">إدارة القنوات</string>
+    <string name="section_fav">إدارة المفضلة</string>
+    <string name="btn_fav_manage">إدارة المفضلة</string>
+    <string name="section_file">الملف</string>
+    <string name="btn_file_menu">الملف</string>
+    <string name="btn_settings">الإعدادات</string>
+    <string name="tp_manage_title">إدارة الترددات</string>
+    <string name="tp_pick">التردد</string>
+    <string name="tp_action">الإجراء</string>
+    <string name="tp_action_edit">تعديل تردد</string>
+    <string name="tp_action_delete">حذف تردد</string>
+    <string name="tp_action_add">إضافة تردد</string>
+    <string name="tp_freq_hint">التردد بالميجاهرتز</string>
+    <string name="tp_sr_hint">معدل الترميز</string>
+    <string name="tp_pol">الاستقطاب</string>
+    <string name="tp_pol_h">أفقي H</string>
+    <string name="tp_pol_v">رأسي V</string>
+    <string name="tp_edit_title">تعديل التردد</string>
+    <string name="tp_edit_done">أصبح التردد %1$s بمعدل ترميز %2$s.</string>
+    <string name="tp_edit_same">التردد والمعدل كما هما.</string>
+    <string name="tp_bad">التردد أو المعدل غير صالح.</string>
+    <string name="tp_delete_title">حذف التردد</string>
+    <string name="tp_delete_message">التردد %1$s وفيه %2$s قناة، وحذفه يحذف قنواته أيضًا.</string>
+    <string name="tp_delete_message_empty">التردد %1$s ولا قناة عليه.</string>
+    <string name="tp_delete_done">حُذف التردد.</string>
+    <string name="tp_delete_done_count">حُذف التردد وقنواته: %1$s.</string>
+    <string name="tp_add_title">إضافة تردد</string>
+    <string name="tp_add_done">أُضيف التردد %1$s بمعدل ترميز %2$s، ولا قنوات عليه بعد.</string>
+    <string name="tp_add_dup">هذا التردد موجود على القمر نفسه.</string>
+    <string name="tp_none">لا توجد ترددات على هذا القمر.</string>
+    <string name="tp_channel_count">%1$s قناة</string>
+    <string name="tp_no_channels">ولا قناة</string>
+    <string name="btn_tg_join">الانضمام للمجموعة والقناة</string>
+    <string name="tg_group">الانضمام لمجموعة أجهزة الساتالايت المتوافقة مع قارئات الشاشة بنظام أندرويد على تليجرام</string>
+    <string name="tg_channel">الانضمام لقناة أجهزة الساتالايت المتوافقة مع قارئات الشاشة بنظام أندرويد على تليجرام</string>
+    <string name="tg_name_note">اكتب اسمك الحقيقي عند طلب الانضمام إلى المجموعة.</string>
+    <string name="dev_head_icon">ملفات nsvc و ngz</string>
+    <string name="dev_icon">آيكون آيرون برو: ملف القنوات nsvc وملف الإعدادات ngz.</string>
+    <string name="dev_sqlbox">Messiah V3 و Muslim V3 بمعالج ALI: ملف قنوات sqlite.</string>
+    <string name="dev_twin">توين 4000: ملف قنوات sqlite.</string>
+    <string name="dev_starnet">ستار نت 2080 و2090: ملف قنوات sqlite.</string>
+    <string name="dev_head_sqlbox">ملفات sqlite</string>
+    <string name="dev_db15s">توب ستار 999 صن بلص: ملف قنوات db15S.</string>
+    <string name="dev_head_db15s">ملفات db15S</string>
+    <string name="dev_head_chl">ملفات chl</string>
+    <string name="dev_head_db">ملفات db</string>
+    <string name="dev_icon_d20">آيكون D20: ملف قنوات db.</string>
+    <string name="dev_chl">Chmax: ملف قنوات chl.</string>
+    <!-- 4.4: the gate shown when a file holds channels on more than one satellite. -->
+    <string name="sat_gate_hint">هذا الملف فيه %1$s قمرًا. اختر القمر الذي تعمل عليه، ثم اضغط تنفيذ.</string>
+    <string name="sat_gate_row">%1$s، %2$s، %3$s قناة، %4$s راديو</string>
+    <string name="sat_gate_row_tv">%1$s، %2$s، %3$s قناة</string>
+    <string name="sat_gate_plain">%1$s، %2$s قناة، %3$s راديو</string>
+    <string name="sat_gate_plain_tv">%1$s، %2$s قناة</string>
+    <string name="sat_gate_all">كل الأقمار، عدد القنوات: %1$s</string>
+    <string name="sat_gate_done">القمر: %1$s. عدد القنوات: %2$s.</string>
+    <string name="sat_fallback">انتقلت إلى القمر %1$s، وبه %2$s قناة.</string>
+    <string name="btn_confirm">تأكيد</string>
+    <string name="opened_chl">تم فتح ملف قنوات من نوع CHL.</string>
+    <string name="chl_read_only">هذه الصيغة تُقرأ فقط، ولا يمكن الحفظ فيها.</string>
+    <string name="long_title">أسماء أطول من الحد</string>
+    <string name="long_all">احفظ أول اقتراح لكل الأسماء</string>
+    <string name="long_empty">لا أسماء أطول من الحد.</string>
+    <string name="long_over">الاسم %1$s بايت، والحد %2$s بايت، أي أطول بـ%3$s بايت.</string>
+    <string name="long_save">احفظ</string>
+    <string name="long_skip">تخطَّ</string>
+    <string name="long_done">حُفظ %1$s اسمًا، وتُخطّي %2$s، فبقيت على أسمائها القديمة.</string>
+    <string name="long_none">لا اقتراح لهذا الاسم، فيبقى على اسمه القديم.</string>
+    <string name="long_entry">اقتراحات للأسماء الأطول (%1$s)</string>
+    <string name="no_save">عدم الحفظ</string>
+    <string name="sat_act_move">نقل</string>
+    <string name="sat_nothing_here">هذا الملف لا يحفظ الأقمار ولا الترددات، فلا يوجد ما يُعدَّل هنا.</string>
+    <string name="act_unavailable">هذا الإجراء غير متاح في ملف القنوات المفتوح.</string>
+
+    <string name="btn_files">الملفات</string>
+    <string name="files_title">الملفات</string>
+    <string name="saved_title">الملفات المحفوظة</string>
+    <string name="saved_count">عدد الملفات المحفوظة: %1$s من %2$s.</string>
+    <string name="saved_empty">لا توجد ملفات محفوظة. كل ملف تفتحه يُنسخ هنا، ويُحتفظ بآخر عشرة ملفات، ويُحذف الأقدم عند وصول الحادي عشر.</string>
+    <string name="saved_full_note">امتلأت القائمة، فحُذف أقدم ملف محفوظ.</string>
+    <string name="row_actions">إجراءات</string>
+    <string name="act_restore">استرداد</string>
+    <string name="act_rename">تعديل الاسم</string>
+    <string name="act_delete">حذف</string>
+    <string name="restore_all">استعادة الملفات</string>
+    <string name="restore_all_msg">سيتم استرداد %1$s ملفات إلى المجلد الذي تختاره. هل تريد المتابعة؟</string>
+    <string name="restore_btn">استرداد</string>
+    <string name="sf_rename_title">تعديل اسم الملف</string>
+    <string name="rename_save">حفظ بالاسم الجديد</string>
+    <string name="sf_rename_empty">اكتب اسمًا للملف.</string>
+    <string name="rename_failed">تعذر تعديل اسم الملف.</string>
+    <string name="delete_file_title">حذف ملف</string>
+    <string name="delete_saved_msg">هل تريد حذف الملف المحفوظ؟ لا يمكن الرجوع بعد الحذف.</string>
+    <string name="restore_done_one">تم استرداد الملف إلى المجلد المختار.</string>
+    <string name="restore_done_many">تم استرداد %1$s ملفات إلى المجلد المختار.</string>
+    <string name="sf_restore_failed">تعذر استرداد الملفات.</string>
+    <string name="saved_deleted">تم حذف الملف المحفوظ.</string>
+    <string name="saved_renamed">تم تعديل اسم الملف.</string>
+    <string name="ampm_am">ص</string>
+    <string name="ampm_pm">م</string>
+    <string name="date_comma">،</string>
+    <string name="size_b">بايت</string>
+    <string name="size_kb">ك.ب</string>
+    <string name="size_mb">م.ب</string>
+    <string-array name="months">
+        <item>يناير</item><item>فبراير</item><item>مارس</item><item>أبريل</item>
+        <item>مايو</item><item>يونيو</item><item>يوليو</item><item>أغسطس</item>
+        <item>سبتمبر</item><item>أكتوبر</item><item>نوفمبر</item><item>ديسمبر</item>
+    </string-array>
+
+    <string name="btn_backup_all">نسخة احتياطية للبرنامج</string>
+    <string name="btn_restore_backup">استعادة نسخ احتياطية</string>
+    <string name="bk_title">نسخة احتياطية</string>
+    <string name="bk_all">نسخة للبرنامج كله: الإعدادات والملفات المحفوظة</string>
+    <string name="bk_files">نسخة للملفات المحفوظة فقط</string>
+    <string name="bk_working">جارٍ إنشاء النسخة الاحتياطية.</string>
+    <string name="bk_done">تم حفظ النسخة الاحتياطية في مجلد التنزيلات: %1$s</string>
+    <string name="bk_failed">تعذر إنشاء النسخة الاحتياطية.</string>
+    <string name="bk_empty">لا توجد ملفات محفوظة لعمل نسخة منها.</string>
+    <string name="bk_warn">قبل إزالة البرنامج اعمل نسخة احتياطية، لأن الملفات المحفوظة تُحذف معه.</string>
+    <string name="rs_title">استعادة نسخ احتياطية</string>
+    <string name="rs_ask">هل تريد استعادة نسخة احتياطية؟</string>
+    <string name="rs_pick">اختيار ملف النسخة</string>
+    <string name="rs_later">ليس الآن</string>
+    <string name="rs_not_backup">هذا الملف ليس نسخة احتياطية من محرر القنوات.</string>
+    <string name="rs_working">جارٍ استعادة النسخة الاحتياطية.</string>
+    <string name="rs_done_all">تمت استعادة النسخة الاحتياطية: الإعدادات و%1$s ملفًا محفوظًا.</string>
+    <string name="rs_done_files">تمت استعادة %1$s ملفًا محفوظًا.</string>
+    <string name="rs_failed">تعذرت استعادة النسخة الاحتياطية.</string>
+    <string name="rs_empty">النسخة الاحتياطية فارغة.</string>
+    <string name="rs_replace_warn">ستُستبدل الملفات المحفوظة والإعدادات الحالية بما في النسخة الاحتياطية. هل تريد المتابعة؟</string>
+
+    <string name="btn_backup_restore">النسخ الاحتياطي والاستعادة</string>
+    <string name="bk_item_settings">نسخ الإعدادات</string>
+    <string name="bk_item_all">نسخ البرنامج كله</string>
+    <string name="bk_item_files">نسخ الملفات المحفوظة</string>
+    <string name="bk_item_restore">استعادة نسخة</string>
+    <string name="rs_done_settings">تمت استعادة الإعدادات.</string>
+    <string name="bk_where">تُحفظ النسخ في مجلد التنزيلات داخل مجلد ChannelEditor، وتُستعاد من هناك.</string>
+    <string name="rs_choose">اختيار نسخة احتياطية</string>
+    <string name="rs_list_title">النسخ الاحتياطية الموجودة</string>
+    <string name="rs_list_empty">لا توجد نسخ احتياطية في مجلد التنزيلات.</string>
+    <string name="rs_unsupported">هذه النسخة أُنشئت بإصدار مختلف من البرنامج ولا يمكن استعادتها.</string>
+    <string name="rs_type_settings">إعدادات</string>
+    <string name="rs_type_all">البرنامج كله</string>
+    <string name="rs_type_files">ملفات محفوظة</string>
+    <string name="bk_fallback">تعذر الحفظ في مجلد التنزيلات، فحُفظت النسخة الاحتياطية في مجلد البرنامج: %1$s</string>
+    <string name="live">شاهد الصورة</string>
+    <string name="live_title">العرض المباشر</string>
+    <string name="live_stop">إيقاف</string>
+    <string name="live_wait">بيدوّر على الريسيفر…</string>
+    <string name="live_retry">حاول تاني</string>
+</resources>

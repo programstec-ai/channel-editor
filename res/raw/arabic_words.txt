@@ -1,0 +1,637 @@
+# Word dictionary for channel names. Format: latin|arabic
+# One word per line. The name is translated word by word when the whole name is
+# not in arabic_dict.txt. Authored for this app from publicly visible channel
+# names and Arabic spellings of the well-known channels. No commercial
+# channel-list database was used.
+#
+# Genre and programme words
+SPORT|رياضة
+SPORTS|رياضة
+SPOR|رياضة
+NEWS|أخبار
+MUSIC|موسيقى
+CINEMA|سينما
+CINE|سينما
+MOVIE|فيلم
+MOVIES|أفلام
+FILM|فيلم
+FILMS|أفلام
+COMEDY|كوميديا
+ACTION|أكشن
+DRAMA|دراما
+KIDS|أطفال
+KID|أطفال
+FAMILY|عائلة
+QURAN|القرآن
+QURAN|القرآن
+SUNNAH|السنة
+ADHAN|الأذان
+ISLAM|إسلام
+ISLAMIC|إسلامية
+RADIO|راديو
+RADYO|راديو
+CHANNEL|قناة
+CH|قناة
+NETWORK|شبكة
+INTERNATIONAL|دولية
+INTERNACIONAL|دولية
+INTER|دولية
+WORLD|العالم
+NATIONAL|وطنية
+LIVE|مباشر
+PREMIUM|بريميوم
+MAX|ماكس
+PLUS|بلس
+EXTRA|إكسترا
+GOLD|جولد
+CLASSIC|كلاسيك
+CLASSICAL|كلاسيكية
+LIFE|لايف
+HOME|هوم
+SHOP|تسوق
+SHOPPING|تسوق
+TRAVEL|سفر
+NATURE|طبيعة
+WILD|بري
+HISTORY|تاريخ
+GEOGRAPHIC|جغرافيا
+GEO|جغرافيا
+SCIENCE|علوم
+DOCUMENTARY|وثائقية
+DOCUMENTARIES|وثائقية
+CARTOON|كرتون
+CARTOONITO|كارتونيتو
+BABY|بيبي
+JUNIOR|جونيور
+JR|جونيور
+REALITY|واقع
+SERIES|مسلسلات
+SERIE|مسلسلات
+SERIALE|مسلسلات
+DIZI|ديزي
+TURK|تركي
+TURKISH|تركية
+ARABIC|عربية
+ARABIA|العربية
+ARABIYA|عربية
+ARAB|عربي
+ENGLISH|إنجليزية
+MAIN|الرئيسية
+FIRST|الأولى
+SECOND|الثانية
+PRIME|برايم
+PRIMA|بريما
+STAR|ستار
+STARS|ستار
+ARENA|أرينا
+BOX|بوكس
+CINEMAX|سينماكس
+FIGHT|قتال
+TENNIS|تنس
+GOLF|جولف
+KITCHEN|مطبخ
+FOOD|طعام
+CAFE|كافيه
+FASHION|أزياء
+STYLE|ستايل
+ROMANCE|رومانسي
+LOVE|الحب
+JAZZ|جاز
+POP|بوب
+ROCK|روك
+FOLK|فولك
+SONGS|أغاني
+MIX|ميكس
+HITS|هيتس
+DANCE|رقص
+GAME|ألعاب
+GAMES|ألعاب
+EPIC|إبك
+FANTASY|فانتازيا
+PRIVATE|خاص
+DELUXE|ديلوكس
+PASSION|باشن
+SHOW|شو
+TEST|تجريبي
+TESTCARD|بطاقة اختبار
+SERVICE|خدمة
+SVC|خدمة
+SVCE|خدمة
+FEED|بث
+CARD|بطاقة
+INFO|معلومات
+MEDIA|ميديا
+GLOBAL|عالمي
+TIME|تايم
+NOW|الآن
+TODAY|اليوم
+EXTREME|إكستريم
+TOXIC|توكسيك
+BLUE|بلو
+WHITE|وايت
+COOL|كول
+BIG|بيج
+UP|أب
+PLAY|بلاي
+OFFICE|أوفيس
+ANIMAL|أنيمال
+PLANET|بلانيت
+PLANETA|بلانيت
+DOCUBOX|دوكو بوكس
+FILMBOX|فيلم بوكس
+FIGHTBOX|فايت بوكس
+COMBO|كومبو
+DELTA|دلتا
+ALPHA|ألفا
+OMEGA|أوميغا
+NOVA|نوفا
+UNO|أونو
+DUO|دويو
+ONE|ون
+TWO|تو
+# Countries, cities and peoples
+FRANCE|فرنسا
+FRENCH|فرنسية
+ITALY|إيطاليا
+ITALIA|إيطاليا
+ITALIAN|إيطالية
+POLAND|بولندا
+POLSKA|بولندا
+RUSSIA|روسيا
+TURKEY|تركيا
+GREEK|يونانية
+BULGARIA|بلغاريا
+ADRIA|أدريا
+AUSTRIA|النمسا
+SUISSE|سويسرا
+EUROPA|أوروبا
+EUROPE|أوروبا
+PERSIA|فارس
+PERSIAN|فارسية
+AFGHANISTAN|أفغانستان
+LIBYA|ليبيا
+PALESTINE|فلسطين
+BAHRAIN|البحرين
+SAUDI|السعودية
+SAUDIA|السعودية
+QATAR|قطر
+OMAN|عمان
+DUBAI|دبي
+CITY|سيتي
+EGYPT|مصر
+MASR|مصر
+MISR|مصر
+IRAQ|العراق
+KUWAIT|الكويت
+JORDAN|الأردن
+LEBANON|لبنان
+SYRIA|سوريا
+SUDAN|السودان
+YEMEN|اليمن
+MOROCCO|المغرب
+ALGERIA|الجزائر
+TUNISIA|تونس
+MAKKAH|مكة
+MADINA|المدينة
+MADINAH|المدينة
+CAIRO|القاهرة
+RIYADH|الرياض
+JEDDAH|جدة
+DOHA|الدوحة
+BEIRUT|بيروت
+BAGHDAD|بغداد
+AMMAN|عمّان
+KHARTOUM|الخرطوم
+CASABLANCA|الدار البيضاء
+TUNIS|تونس
+ALEX|الإسكندرية
+ASWAN|أسوان
+SAEED|صعيد
+SAID|صعيد
+SINA|سيناء
+DELTA|دلتا
+# Words that appear in Arabic channel names in Latin letters
+AOULA|الأولى
+OUla|الأولى
+TANITIM|ترويج
+HABER|خبر
+DOROS|دروس
+ARRYADIA|الرياضية
+ASHARQ|الشرق
+ALKHALEEJ|الخليج
+EKHBARIA|إخبارية
+ALKASS|الكأس
+RUDAW|رووداو
+MANOTO|منوتو
+PERSIANA|برسيانا
+ECHOROUK|الشروق
+SAHEL|الساحل
+MIR|مير
+ALWAN|ألوان
+SAMA|سما
+SAWA|سوا
+NOOR|نور
+NOUR|نور
+NILE|نايل
+NILESAT|نايل سات
+ARABSAT|عرب سات
+HOTBIRD|هوت بيرد
+EUTELSAT|يوتلسات
+TURKSAT|تورك سات
+ASTRA|أسترا
+# Brands and broadcasters
+SKY|سكاي
+BEIN|بي إن
+POLSAT|بولسات
+CANAL|قنال
+KANAL|قنال
+BBC|بي بي سي
+MTV|إم تي في
+MBC|إم بي سي
+ROTANA|روتانا
+DISNEY|ديزني
+NICKELODEON|نيكلوديون
+NICK|نيك
+NICKTOONS|نيك تونز
+JIMJAM|جم جم
+HBO|إتش بي أو
+AXN|إيه إكس إن
+FOX|فوكس
+CNN|سي إن إن
+CNBC|سي إن بي سي
+EURONEWS|يورونيوز
+EUROSPORT|يوروسبورت
+DAZN|دازون
+VIASAT|فياست
+TLC|تي إل سي
+AMC|إيه إم سي
+RTL|آر تي إل
+ARTE|آرتي
+DW|دي دبليو
+ZEE|زي
+RAI|راي
+TRT|تي آر تي
+IRIB|إيريب
+CCTV|سي سي تي في
+CGTN|سي جي تي إن
+NTV|إن تي في
+BTV|بي تي في
+RTS|آر تي إس
+RTSH|آر تي إس إتش
+HRT|إتش آر تي
+KLAN|كلان
+PRVA|برفا
+MARKIZA|ماركيزا
+TVP|تي في بي
+TVN|تي في إن
+SVT|إس في تي
+MRT|إم آر تي
+BNT|بي إن تي
+MEDIASET|ميدياست
+COSMOTE|كوزموت
+WARNER|وارنر
+BOOMERANG|بوميرانغ
+MEZZO|ميزو
+STINGRAY|ستينغراي
+DAVINCI|دافنشي
+HGTV|إتش جي تي في
+TGRT|تي جي آر تي
+ATV|إيه تي في
+KABELIO|كابليو
+DISCOVERY|ديسكفري
+OSN|أو إس إن
+SHAHID|شاهد
+SSC|إس إس سي
+DMC|دي إم سي
+CBC|سي بي سي
+SBC|إس بي سي
+SNRT|الشركة الوطنية
+ERTU|التلفزيون المصري
+ALJAZEERA|الجزيرة
+JAZEERA|جزيرة
+# More single words
+CENTRAL|سنترال
+NAT|نات
+KURDISH|كردية
+KURD|كردي
+NASSR|نصر
+HOLY|الكريم
+ON|أون
+AIR|إير
+JADID|جديد
+YEK|يك
+PRIME|برايم
+ARABIYA|عربية
+HABERLER|أخبار
+YILDIZ|يلدز
+ZAMAN|زمان
+# Phrases the dictionary holds as one
+BEIN SPORTS|بي إن سبورت
+BEIN SPORTS NEWS|بي إن سبورت الإخبارية
+HOLY QURAN|القرآن الكريم
+NAT GEO|نات جيو
+NAT GEO WILD|ناشونال وايلد
+SKY SPORTS|سكاي سبورت
+SKY NEWS|سكاي نيوز
+AL JAZEERA|الجزيرة
+AL ARABIYA|العربية
+AL NASSR|النصر
+AL SAEED|الصعيد
+CARTOON NETWORK|كرتون نتورك
+ANIMAL PLANET|أنيمال بلانيت
+DISCOVERY SCIENCE|ديسكفري ساينس
+COMEDY CENTRAL|كوميدي سنترال
+# Words that still fell through to the letter rules, most frequent first
+TV|تي في
+PINK|بينك
+CRIME|جرائم
+ENTERTAINMENT|ترفيه
+INVESTIGATION|تحقيق
+MYSTERY|غموض
+HORROR|رعب
+NOVELAS|دراما
+CONCERTS|حفلات
+KINO|سينما
+SUPER|سوبر
+TOP|توب
+NEW|جديد
+LINE|لاين
+SMILE|سمايل
+PROMO|ترويج
+GRAND|غراند
+MONDE|موند
+CASA|كازا
+PANORAMA|بانوراما
+DIVA|ديفا
+SPORTING|سبورتنج
+URBAN|أوربان
+BLUES|بلوز
+GALICIA|غاليسيا
+ETHIOPIA|إثيوبيا
+SENEGAL|السنغال
+DJIBOUTI|جيبوتي
+TUNISIE|تونس
+IRAN|إيران
+BENGALI|بنغالية
+TRACE|تريس
+PLAYBOY|بلايبوي
+PRO|برو
+TOON|تون
+MINIMAX|مينيماكس
+HOT|هوت
+SAT|سات
+FM|إف إم
+AM|إيه إم
+CHAINE|قناة
+GEM|جيم
+SIC|سيك
+RTP|آر تي بي
+TVE|تي في إي
+TVR|تي في آر
+BLOOMBERG|بلومبرغ
+RT|آر تي
+AGRO|أغرو
+CINEMA PRO|سينما برو
+
+# Added in 4.1 from Arabic channel listings and the well-known channel names
+TRING|ترينغ
+PISHTO|بيشتو
+DUCK|داك
+ACASA|أكاسا
+SYFY|ساي فاي
+NEMA|نيما
+FOXI|فوكسي
+MOTORVISION|موتورفيجن
+ODISSEIA|أوديسيا
+KHOZAMA|خزامى
+SMTV|إس إم تي في
+MANAR|منار
+RADIS|راديس
+ESPORTS|إسبورتس
+ORIGINAL|أوريجينال
+MOWAJAHAT|موجهات
+PESCA|بيسكا
+HOUNA|هنا
+HAPPY|هابي
+AYAZAGA|أيازاغا
+GANJE|غنجة
+GULLI|غولي
+THMANYAH|الثمانية
+EASY|إيزي
+SPEKTRUM|سبكتروم
+SPECTRUM|سبكتروم
+RADIONAMA|راديونما
+DEFF|ديف
+IRANOVA|إيرانوفا
+HUNTING|هانتينغ
+HOZOUR|حضور
+HUSTLER|هسلر
+BACKUP|باك أب
+ANA|آنا
+THIKRAYATT|ذكريات
+HAMSAFAR|همسفر
+PARTY|بارتي
+FISHING|فيشينغ
+ATN|إيه تي إن
+HBB|إتش بي بي
+SONLIFE|صن لايف
+DAYSTAR|داي ستار
+CHILL|تشيل
+LOUNGE|لاونج
+TARAFTAR|طرفدار
+UKRAINE|أوكرانيا
+EPSILON|إبسيلون
+TVMONACO|تي في موناكو
+SINAMO|سينامو
+ANADOLU|أناضول
+SAFINA|سفينة
+TVRUS|تي في روس
+EQUIPE|إيكيب
+KARMA|كارما
+CMTV|سي إم تي في
+VIDEO|فيديو
+GOLDIES|جولدييز
+MODERN|مودرن
+PACIFIC|باسيفيك
+TELENOVELAS|تيلينوفيلاس
+PELICULA|بيليكولا
+EQUIDIA|إيكيديا
+DUGA|دوغا
+TONE|تون
+COMEDIE|كوميدي
+DIEMA|ديما
+DOCU|دوكو
+DUNA|دونا
+SEMERKAND|سمرقند
+RITMOSON|ريتموسون
+ALFA|ألفا
+RAYYAN|الريان
+ARTV|آر تي في
+ECONOMY|إكونومي
+VIXEN|فيكسن
+EXPLORATION|إكسبلوريشن
+AMERICA|أميركا
+BIBLE|بايبيل
+STORY|ستوري
+DREAMY|دريمي
+AFRICA|أفريقيا
+PARLAMENTO|برلمانتو
+FOOTBALL|فوتبول
+RIVER|ريفر
+MELODY|ميلودي
+IFILM|آي فيلم
+KEYF|كيف
+CLASSICS|كلاسيكس
+GLOBO|غلوبو
+WELLE|فيله
+FRANCEINFO|فرانس إنفو
+HEIMATKANAL|هايماتكانال
+ISRAEL|إسرائيل
+SPARK|سبارك
+TELEHIT|تيليهيت
+TAMADON|تمدن
+PAYAM|بايام
+DECOUVERTE|ديكوفيرت
+MASHHAD|مشهد
+METV|مي تي في
+PLUSPLUS|بلس بلس
+TURKHABER|ترك خبر
+LATIN|لاتين
+LEGAL|ليغال
+MAGHRIBIA|المغربية
+IZVESTIYA|إزفيستيا
+MORNING|مورنينغ
+BURAIDAH|بريدة
+ATLANTIC|أتلانتيك
+STUDIO|ستوديو
+KERMAN|كرمان
+BAHORISTON|بحرستان
+TOJIKISTON|طاجيكستان
+KHATLON|ختلون
+KULOB|كولوب
+SUGD|سغد
+SHAHNAVOZ|شهنواز
+BADAKHSHON|بدخشان
+IRANEFARDA|إيرانفردا
+INFOKANAAL|إنفوكانال
+GINX|غينكس
+PIKABOO|بيكابو
+DORCEL|دورسل
+BARELY|بيرلي
+EKIDS|إي كيدز
+BUNGA|بونغا
+SOROZAT|سوروزات
+KARUSEL|كاروسيل
+SLAGER|سلاجر
+REGGAE|ريغي
+BANG|بانغ
+TELEVISIE|تلفيزي
+EURO|يورو
+BARS|بارس
+ATHAQAFIA|الثقافية
+ASSADISSA|السادسة
+ASSENA|أسانا
+SOUT|سوت
+ABONENTOW|أبوننتوف
+ABONENTA|أبوننتا
+
+# Added in 4.3 from channel-name vocabulary: English, Turkish, Spanish, Portuguese and French
+EARTH|الأرض
+EXPLORE|استكشاف
+THRILLER|إثارة
+HOLLYWOOD|هوليوود
+BUSINESS|أعمال
+GENERAL|عامة
+LEAGUE|دوري
+VOICE|صوت
+MUSEUM|متحف
+NAUTICAL|بحري
+BEST|أفضل
+ULTRA|ألترا
+ZOOM|زووم
+EUROPEAN|أوروبية
+FREEDOM|حرية
+HUNGARY|هنغاريا
+TAMAZIGHT|أمازيغية
+BALKAN|البلقان
+BALKANIKA|بلقانيكا
+CULTURE|ثقافة
+ANIMALS|حيوانات
+WOMEN|نساء
+HEALTH|صحة
+COOKING|طبخ
+EDUCATION|تعليم
+UNIVERSITY|جامعة
+SCHOOL|مدرسة
+TEACHERS|معلمون
+STUDENTS|طلاب
+RETRO|ريترو
+SILVER|فضي
+TOTAL|توتال
+CHAMPIONS|أبطال
+LOCAL|محلية
+GERMAN|الألمانية
+SPANISH|الإسبانية
+RUSSIAN|الروسية
+INDIAN|الهندية
+PAKISTANI|الباكستانية
+ASIA|آسيا
+GULF|الخليج
+SUNNA|السنة
+MOSQUE|المسجد
+CHURCH|الكنيسة
+BEAUTY|جمال
+WEDDING|أعراس
+MUSALSALAT|مسلسلات
+INT|دولية
+COCUK|أطفال
+BELGESEL|وثائقية
+HALK|الشعب
+AVRUPA|أوروبا
+TURKCE|تركية
+SINEMA|سينما
+MUZIK|موسيقى
+DUNYA|عالم
+HAYAT|حياة
+KADIN|نساء
+COCUKLAR|أطفال
+EGITIM|تعليم
+SAGLIK|صحة
+YEMEK|طعام
+SEYAHAT|سفر
+TARIH|تاريخ
+DOGA|طبيعة
+BILIM|علوم
+SANAT|فنون
+KULTUR|ثقافة
+TATIL|عطلة
+ALEM|عالم
+GENC|شباب
+YASAM|حياة
+NOTICIAS|أخبار
+HISTORIA|تاريخ
+MUSICA|موسيقى
+DEPORTES|رياضة
+INFANTIL|أطفال
+MUNDO|عالم
+CULTURA|ثقافة
+VIAJES|سفر
+COCINA|طبخ
+PELICULAS|أفلام
+DOCUMENTALES|وثائقيات
+CANALE|قناة
+KRIMI|جريمة
+NACIONAL|وطنية
+EVENTOS|فعاليات
+RELIGIOSO|ديني
+ENFANTS|أطفال
+MUSIQUE|موسيقى
+ACTUALITE|أخبار
+DOCUMENTAIRE|وثائقي
+VOYAGE|سفر
+CUISINE|طبخ
+MODE|أزياء
+SPECTACLE|استعراض
+INFORMATION|أخبار
+JEUNESSE|أطفال
+SANTE|صحة

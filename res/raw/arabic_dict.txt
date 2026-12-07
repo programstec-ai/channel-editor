@@ -1,0 +1,1060 @@
+# Channel name dictionary. Format: latin|arabic|short (short may be empty).
+# Authored for this app from publicly visible channel names. No commercial
+# channel-list database was used.
+MBC 1|إم بي سي ١|
+MBC 2|إم بي سي ٢|
+MBC 3|إم بي سي ٣|
+MBC 4|إم بي سي ٤|
+MBC 5|إم بي سي ٥|
+MBC Drama|إم بي سي دراما|دراما
+MBC Action|إم بي سي أكشن|أكشن
+MBC Max|إم بي سي ماكس|ماكس
+MBC Bollywood|إم بي سي بوليوود|بوليوود
+MBC Masr|إم بي سي مصر|مصر
+MBC Masr 2|إم بي سي مصر ٢|مصر ٢
+MBC Iraq|إم بي سي العراق|العراق
+MBC FM|إم بي سي إف إم|
+Al Jazeera|الجزيرة|
+Al Jazeera English|الجزيرة الإنجليزية|الجزيرة
+Al Jazeera Documentary|الجزيرة الوثائقية|الوثائقية
+Al Jazeera Mubasher|الجزيرة مباشر|مباشر
+Al Arabiya|العربية|
+Al Hadath|الحدث|
+Al Ekhbariya|الإخبارية|
+Sky News Arabia|سكاي نيوز عربية|سكاي نيوز
+BBC Arabic|بي بي سي عربي|بي بي سي
+France 24 Arabic|فرانس ٢٤ عربي|فرانس ٢٤
+DW Arabic|دي دبليو عربي|دي دبليو
+RT Arabic|آر تي عربي|آر تي
+CNN Arabic|سي إن إن عربي|سي إن إن
+Rotana Cinema|روتانا سينما|سينما
+Rotana Clip|روتانا كليب|كليب
+Rotana Khalijia|روتانا خليجية|خليجية
+Rotana Masriya|روتانا مصرية|مصرية
+Rotana Comedy|روتانا كوميدي|كوميدي
+Rotana Drama|روتانا دراما|دراما
+Rotana Classic|روتانا كلاسيك|كلاسيك
+Rotana Music|روتانا موسيقى|موسيقى
+Nile Drama|نايل دراما|دراما
+Nile Cinema|نايل سينما|سينما
+Nile Comedy|نايل كوميدي|كوميدي
+Nile Life|نايل لايف|لايف
+Nile News|نايل نيوز|أخبار
+Nile Family|نايل فاميلي|عائلة
+Nile Educational|نايل التعليمية|تعليمية
+Al Nahar|النهار|
+Al Nahar Drama|النهار دراما|دراما
+Al Nahar Cinema|النهار سينما|سينما
+Al Nahar Sport|النهار رياضة|رياضة
+Al Oula|الأولى|
+Al Thanya|الثانية|
+Al Kahera|القاهرة|
+Al Qanal|القناة|
+Al Askandria|الإسكندرية|
+Saudi TV|السعودية|
+Saudi Quran|السعودية قرآن|قرآن
+Saudi Sunnah|السعودية السنة|السنة
+SBC|إس بي سي|
+Al Ekhbaria Saudi|الإخبارية السعودية|الإخبارية
+Dubai TV|دبي|
+Dubai One|دبي ون|دبي
+Sama Dubai|سمة دبي|سمة
+Abu Dhabi TV|أبوظبي|
+Abu Dhabi Sports|أبوظبي الرياضية|رياضة
+Al Emarat|الإمارات|
+Sharjah TV|الشارقة|
+Ajman TV|عجمان|
+Fujairah TV|الفجيرة|
+Kuwait TV|الكويت|
+KTV 1|كي تي في ١|الكويت
+KTV Sport|كي تي في رياضة|رياضة
+Qatar TV|قطر|
+Al Rayyan|الريان|
+Bahrain TV|البحرين|
+Oman TV|عمان|
+Jordan TV|الأردن|
+Al Mamlaka|المملكة|
+Palestine TV|فلسطين|
+Al Aqsa|الأقصى|
+Libya TV|ليبيا|
+Al Wataniya|الوطنية|
+Tunisia TV|تونس|
+Al Watania 1|الوطنية ١|الوطنية
+Algeria TV|الجزائر|
+SNRT|الشركة الوطنية|الأولى
+2M|دوز ميم|٢ إم
+Al Aoula|الأولى|
+beIN Sports|بي إن سبورت|بي إن
+beIN Sports 1|بي إن سبورت ١|بي إن ١
+beIN Sports 2|بي إن سبورت ٢|بي إن ٢
+beIN Sports News|بي إن سبورت الإخبارية|بي إن
+beIN Movies|بي إن موفيز|موفيز
+MBC Persia|إم بي سي فارس|فارس
+National Geographic|ناشونال جيوغرافك|ناشونال جيو
+Discovery|ديسكفري|
+Discovery Science|ديسكفري ساينس|ساينس
+Animal Planet|أنيمال بلانيت|أنيمال
+Nat Geo Wild|ناشونال جيوغرافك وايلد|ناشونال وايلد
+Cartoon Network|كرتون نتورك|كرتون
+Boomerang|بوميرانج|
+Spacetoon|سبيستون|
+Majid TV|ماجد|
+CN Arabic|سي إن عربي|كرتون
+Nickelodeon|نيكلوديون|نيك
+Disney Channel|ديزني|ديزني
+Movie Action|موفي أكشن|أكشن
+MBC 2 HD|إم بي سي ٢ HD|إم بي سي ٢
+MBC Drama HD|إم بي سي دراما HD|دراما
+Al Jazeera HD|الجزيرة HD|الجزيرة
+Al Arabiya HD|العربية HD|العربية
+Rotana Cinema HD|روتانا سينما HD|سينما
+Dubai Sports|دبي الرياضية|رياضة
+AD Sport|أبوظبي الرياضية|رياضة
+SSC|إس إس سي|
+SSC 1|إس إس سي ١|إس إس سي
+SSC Extra|إس إس سي إكسترا|إكسترا
+On Sport|أون سبورت|أون
+DMC|دي إم سي|
+DMC Drama|دي إم سي دراما|دراما
+CBC|سي بي سي|
+CBC Drama|سي بي سي دراما|دراما
+CBC Sofra|سي بي سي سفرة|سفرة
+Al Hayah|الحياة|
+Al Hayah Drama|الحياة دراما|دراما
+Ten TV|تِن|
+Al Kahera Wal Nas|القاهرة والناس|القاهرة والناس
+Al Nahar Sport 2|النهار رياضة ٢|رياضة ٢
+ERTU|التلفزيون المصري|مصر
+Nile TV|نايل تي في|نايل
+Al Masriya|المصرية|
+Panorama Film|بانوراما فيلم|بانوراما
+Cinema Pro|سينما برو|سينما
+Dubai Zaman|دبي زمان|زمان
+Al Dafrah|الظفرة|
+Wanasah|وناسة|
+Al Resalah|الرسالة|
+Iqraa|اقرأ|
+Al Majd|المجد|
+Al Rahma|الرحمة|
+Peace TV|بيس تي في|بيس
+Huda TV|هدى|
+Ahlulbayt TV|أهل البيت|أهل البيت
+Karbala TV|كربلاء|
+Al Anwar|الأنوار|
+Al Eman|الإيمان|
+Al Nas|الناس|
+Al Saha|الصحة|
+Mekameleen|مكملين|
+Watan TV|وطن|
+Al Sharq|الشرق|
+Al Ghad|الغد|
+Al Ghadeer|الغدير|
+Al Forat|الفرات|
+Dijlah|دجلة|
+Al Sumaria|السومرية|
+Al Baghdadia|البغدادية|
+Al Sharqiya News|الشرقية|
+Rudaw|رووداو|
+Kurdmax|كردماكس|
+
+# Added in 4.3 from real channel names: the Arabic labels of the same channels on Wikipedia and Wikidata.
+4FUN TV|فور فان تي في|
+AB1|أي بي ١|
+ABC|تلفزيون أيه بي سي|أيه بي سي
+AL ARABIYA BUSINESS|قناة العربية بزنس|العربية بزنس
+AL BARLEMANIA|قناة البرلمانية|
+AL JAZEERA BALKANS|الجزيرة البلقان|
+AL JAZEERA MUBASHER 2|قناة الجزيرة مباشر ٢|
+AL MANAR|قناة المنار|
+AL MASHHAD|المشهد|
+AL MAYADEEN|قناة الميادين|
+AL RAHMA TV|قناة الرحمة الفضائية|الرحمة
+AL RAYYAN 2|قناة الريان ٢|
+AL SHARQIYA|قناة الشرقية|
+ALE KINO|ألي كينو|
+ALHURRA|قناة الحرة|
+ALYAUM TV|قناة اليوم|
+AMC|إيه إم سي|
+ANA SOORIA|قناة أنا سوريا|
+ANTENA 3|أنتينا ٣|
+ARRIADIA|قناة الرياضية|
+ARRYADIA|قناة الرياضية|
+ARRYADIA HD1|قناة الرياضية ١|
+ARRYADIA HD2|قناة الرياضية ٢|
+ARRYADIA HD3|قناة الرياضية ٣|
+ARTE|أرتيو|
+ASHARQ DISCOVERY|الشرق ديسكفري|
+ASHARQ DOCUMENTARY|قناة الشرق الوثائقية|الشرق الوثائقية
+ASHARQ NEWS|الشرق|
+ASSADISSA|قناة السادسة|
+ATHAQAFIA|قناة الرابعة|
+ATTESSIA TV|التاسعة تي في|
+ATV|أي تي في|
+AXN|ايه اكس ان|
+B4U BHOJPURI|بي فور يو البوجبورية|بي فور يو
+B4U MOVIES|بي فور يو موفيز|
+B4U MUSIC|بي فور يو ميوزيك|
+BAHRAIN INTERNATIONAL|قناة البحرين إنترناشيونال|البحرين الدولية
+BAHRAIN QURAN|قناة البحرين للقرآن الكريم|البحرين للقرآن
+BAHRAIN SPORT 1|قناة البحرين الرياضية ١|البحرين رياضة ١
+BAHRAIN SPORT 2|قناة البحرين الرياضية ٢|البحرين رياضة ٢
+BBC EARTH|بي بي سي إيرث|
+BBC NEWS|بي بي سي نيوز|
+BBC PERSIAN|بي بي سي الفارسية|بي بي سي فارسي
+BELARUS 24|بيلاروسيا ٢٤|
+BET|بي إي تي|
+BIBEL TV|بيبيل تي في|
+BOING|بوينغ|
+C8|سي ٨|
+CANAL|كنال بلس|
+CANAL ALGERIE|كنال ألجيري|
+CANAL CINEMA S|كنال سينما|
+CANAL DOMO|كنال دومو|
+CANAL FAMILY|كنال فاميلي|
+CANAL J|قنال جي|
+CANAL KIDS|قنال كيدز|
+CANAL KUCHNIA|كنال كوتشنيا|
+CANAL PREMIUM|كنال بريميوم|
+CANAL SERIES|كنال سيريز|
+CANAL SPORT|كنال سبورت|
+CANAL SPORT 2|كنال سبورت ٢|
+CARTHAGE|قرطاج|
+CARTOON NETWORK HD|كرتون نتورك إتش دي|كرتون نتورك
+CARTOONITO|كارتونيتو|
+CGTN|سي جي تي إن|
+CGTN ARABIC|قناة سي جي تي إن العربية|سي جي تي إن عربي
+CGTN DOCUMENTARY|سي جي تي إن الوثائقية|سي جي تي وثائقي
+CHANNEL 14|قناة ١٤|
+CHANNEL 33|قناة ٣٣|
+CHANNEL 9|القناة ٩|
+CHANNEL ONE RUSSIA|القناة الأولى الروسية|القناة الأولى
+CINE CLASSIC|سين كلاسيك|
+CINEMAX|سينماكس|
+CNBC|سي إن بي سي|
+CNEWS|سي نيوز|
+CNN|سي إن إن|
+CNN TURK|سي أن أن تورك|
+COMEDY CENTRAL|كوميدي سنترال|
+CSTAR|سي ستار|
+DD NATIONAL|دي دي ناشونال|
+DEUTSCHE WELLE|دويتشه فيله|
+DIEMA FAMILY|ديما فاميلي|
+DISCOVERY CHANNEL|قناة ديسكفري|
+DISNEY XD|ديزني إكس دي|
+DIYANET TV|ديانت تي في|
+DMAX|ديسكفري ماكس|
+DORCEL TV|دورسيل تيفي|
+DUBAI RACING 2|قناة دبي ريسينج ٢|دبي ريسينج ٢
+DUBAI SPORTS 1|قناة دبي الرياضية ١|دبي الرياضية ١
+DUBAI SPORTS 2|قناة دبي الرياضية ٢|دبي الرياضية ٢
+ECHOROUK NEWS|الشروق الإخبارية|
+ECHOROUK TV|الشروق تي في|
+EL MAHADRA|قناة المحظرة|
+ENA|إي إن أ|
+ERI TV|إيري-تي في|
+ESKA TV|إسكا تي في|
+ESPN|إي إس بي إن|
+EURONEWS|يورونيوز|
+EUROSPORT|يوروسبورت|
+EUROSPORT 1|يوروسبورت|
+FOX|فوكس|
+FOX BUSINESS|فوكس بيزنس|
+FOX LIFE|فوكس لايف|
+FOX MOVIES|فوكس موفيز|
+FOX NEWS|فوكس نيوز|
+FRANCE 2|فرانس ٢|
+FRANCE 24|فرانس ٢٤|
+FRANCE 3|فرنسا ٣|
+FRANCE 4|فرنسا ٤|
+FRANCE 5|فرنسا ٥|
+FRANCEINFO|فرانس إنفو|
+FX|إف إكس|
+GHIMEM TV|قناة قمم|
+GOD TV|قناة الله|
+GULLI|جولي|
+HABER GLOBAL|الخبر العالمي|
+HBO|إتش بي أو|
+HGTV|إتش جي تي في|
+HISTORY|قناة التاريخ|
+HOD HOD|قناة هدهد|
+IEN DOROS 01|قناة عين دروس ٠١|
+IEN DOROS 02|قناة عين دروس ٠٢|
+IEN DOROS 03|قناة عين دروس ٠٣|
+IEN DOROS 04|قناة عين دروس ٠٤|
+IEN DOROS 05|قناة عين دروس ٠٥|
+IEN DOROS 06|قناة عين دروس ٠٦|
+IEN DOROS 07|قناة عين دروس ٠٧|
+IEN DOROS 08|قناة عين دروس ٠٨|
+IEN DOROS 09|قناة عين دروس ٠٩|
+IEN DOROS 10|قناة عين دروس ١٠|
+IEN DOROS 11|قناة عين دروس ١١|
+IEN DOROS 12|قناة عين دروس ١٢|
+IEN DOROS 13|قناة عين دروس ١٣|
+IEN DOROS 14|قناة عين دروس ١٤|
+IEN DOROS 15|قناة عين دروس ١٥|
+IEN DOROS 16|قناة عين دروس ١٦|
+IEN DOROS 17|قناة عين دروس ١٧|
+IEN DOROS 18|قناة عين دروس ١٨|
+IEN DOROS 19|قناة عين دروس ١٩|
+IEN DOROS 20|قناة عين دروس ٢٠|
+IEN DOROS 21|قناة عين دروس ٢١|
+IEN DOROS 22|قناة عين دروس ٢٢|
+IEN DOROS 23|قناة عين دروس ٢٣|
+IEN RAWDATI|قناة عين روضتي|
+IEN TV|قناة عين|
+IFILM ARABIC|قناة آي فيلم العربية|آي فيلم العربية
+INTER TV|تلفزيون إنتر|
+IRAN INTERNATIONAL|إيران انترناشيونال|إيران دولية
+IRAQIA NEWS|قناة العراقية الإخبارية|العراقية نيوز
+IRIB VARZESH|قناة الرياضية الإيرانية|
+JAWHARA FM TV|قناة جوهرة إف إم تي في|جوهرة إف إم
+JEDDAH RADIO|إذاعة جدة|
+JIMJAM|جيم جام|
+KAN 11|كان ١١|
+KANA TV|كانا تي في|
+KANAL 7|كنال ٧|
+KANAL D|كانال دي|
+KESHET 12|القناة ١٢|
+KIDSY TV|قناة كيدزي|
+KRAL TV|كرال تي في|
+KURDSAT|كوردسات|
+KURDSAT NEWS|قناة كرودسات نيوز|كرودسات نيوز
+LA UNE|لا أون|
+LAAYOUNE TV|العيون الجهوية|
+LBC|إل بي سي|
+LIBYA SPORT 1|قناة ليبيا الرياضية ١|ليبيا الرياضية ١
+LIBYA SPORT 2|قناة ليبيا الرياضية ٢|ليبيا الرياضية ٢
+M6|إم ٦|
+MAJAN TV|قناة مجان|
+MAKAN 33|قناة مكان|
+MAKKAH TV|قناة مكة|
+MANGAS|مانغاز|
+MANOTO|منوتو|
+MILAN TV|قناة إيه سي ميلان|ميلان
+MISK SYRIA TV|قناة مسك|
+MTV|إم تي في|
+MTV 00S|إم تي في الألفينيات|إم تي في ٠٠
+MTV 80S|إم تي في الثمانينيات|إم تي في ٨٠
+MTV 90S|إم تي في التسعينيات|إم تي في ٩٠
+MTV LIVE|إم تي في لايف إتش دي|إم تي في لايف
+MTV MUSIC|إم تي في ميوزك|
+MTV POLSKA|إم تي في بولندا|
+MUSAWA|مساواة|
+NASA TV|تلفزيون ناسا|
+NATIONAL GEOGRAPHIC CHANNEL|ناشونال جيوغرافك|ناشونال جيو
+NBA TV|إن بي إيه تي في|
+NICK JR|نيك جونيور|
+NICKELODEON JUNIOR|نيكلوديون جونيور|
+NICKTOONS|نيك تونز|
+NOVA|نوفا|
+NOW|ناو|
+NTV|إن تي في|
+OMAN TV LIVE|قناة عُمان مباشر|
+OMAN TV SPORT|قناة عمان الرياضية|عمان الرياضية
+OTV|أو تي في|
+PALESTINE|قناة فلسطين|
+PALESTINE EDU|قناة فلسطين التعليمة|فلسطين تعليمية
+PALESTINE LIVE|قناة فلسطين مباشر|فلسطين مباشر
+PALESTINE NEWS|قناة فلسطين الإخبارية|فلسطين الإخبارية
+PALESTINE SPORT|قناة فلسطين الشباب والرياضة|فلسطين رياضة
+PANORAMA FM|بانوراما إف إم|
+PARAMOUNT NETWORK|باراماونت نتورك|
+PIWI|بيوي|
+PLANETE|بلانيت|
+POLAR|بولار|
+POLSAT|بولسات|
+PRESS TV|برس تي في|
+QATAR 2|قناة قطر ٢|
+QATAR RADIO|إذاعة قطر|
+QVC|كيو في سي|
+RADIO 2M|راديو دوزيم|
+RADIO AMAZIGH|الإذاعة الأمازيغية المغربية|
+RADIO DAMASCUS|إذاعة دمشق|
+RADIO FARDA|إذاعة فاردا|
+RADIO LAAYOUNE|الإذاعة والتلفزة الجهوية للعيون|إذاعة العيون
+RADIO MAURITANIE|إذاعة موريتانيا|
+RAI 1|راي ١|
+RAI 2|راي ٢|
+RAI 3|راي ٣|
+RAI 4|راي ٤|
+RAI 5|راي ٥|
+RAI MOVIE|راي موفي|
+RAI PREMIUM|راي بريميوم|
+RASD TV|تلفزيون الصحراء الغربية|الصحراء الغربية
+RED TV|قناة ريد تي في|
+RIYADH RADIO|إذاعة الرياض|
+RONAHI TV|فضائية روناهي|
+ROYA KIDS|رؤيا كيدز|
+ROYA NEWS|رؤيا الإخباري|
+ROYA TV|قناة رؤيا الفضائية|رؤيا
+RSI LA 1|إر إس إي لا ١|
+RSI LA 2|إر إس إي لا ٢|
+RT|آر تي|
+RT DE|آر تي الألمانية|
+RTL|آر تي إل|
+RTL9|أر تي إل ٩|
+RTV21|قناة أر تي في ٢١|
+RUSSIA 24|روسيا ٢٤|
+SALAM TV|تلفزيون السلام|
+SHARQIYA FROM KALBA|قناة الشرقية من كلباء|الشرقية كلباء
+SHOW TV|شو تي في|
+SIC|إس آي سي|
+SIMAYE AZADI|سيماي آزادي|
+SKY ATLANTIC|سكاي أتلانتيك|
+SKY NEWS|سكاي نيوز|
+SKY ONE|سكاي وان|
+SPORT 1|سبورت ١|
+SPORT TV|سبورت تي في|
+SRF 1|إس إف آر ١|
+SRF INFO|إس إر إف إنفو|
+STAR|ستار|
+STAR MOVIES|ستار موفيز|
+STAR TV|ستار تي في|
+STERK TV|قناة ستيرك|
+SUDAN TV|تلفزيون السودان|
+SUPER RTL|سوبر آر تي إل|
+SURYOYO SAT|سوريويو سات|
+SYFY|سايفاي|
+SYRIA TV|تلفزيون سوريا|
+TAYBA TV|قناة طيبة الفضائية|طيبة
+TEENNICK|تين نيك|
+TELESUR|تيليسور|
+TELETOON|تيل تون|
+TELMA|تيلما|
+TELVZA TV|تلفزة تي في|
+TF1|تي أف ١|
+THIKRAYAT|قناة ذكريات|
+TLC|تي إل سي|
+TOGGO PLUS|توغو بلاس|
+TRAVEL CHANNEL|قناة السفر|
+TRT 1|تي أر تي ١|
+TRT BELGESEL|تي آر تي الوثائقية|تي آر تي وثائقي
+TRT COCUK|تي آر تي الأطفال|
+TRT HABER|تي أر تي هابير|
+TRT KURDI|تي آر تي كردي|
+TRT MUZIK|تي آر تي الموسيقى|تي آر تي موسيقى
+TRT SPOR|تي آر تي سبورت|
+TRT SPOR YILDIZ|تي آر تي سبورت يلدز|تي آر تي يلدز
+TRT WORLD|تي آر تي العالمية|تي آر تي عالمية
+TV3|تي في ٣|
+TV5|تي في ٥|
+TV5 MONDE|تي في ٥ موند|
+TV8|تي في ٨|
+TVE INTERNACIONAL|التلفزيون الإسباني الدولي|التلفزيون إسباني
+TVN|تي في إن|
+VH1|في إتش ١|
+VIASAT EXPLORE|فياسات إكسبلور|
+VIN TV|قناة فين الفضائية|فين
+VOICE OF PALESTINE|صوت فلسطين|
+VOX|فوكس|
+W9|دابليو ٩|
+WELT|فيلت|
+YEMEN TV|الفضائية اليمنية|
+ZAD TV|قناة زاد الفضائية|زاد
+ZDF|زد دي إف|
+ZEE ALWAN|زي ألوان|
+ZEE ANMOL|زي أنمول|
+ZEE NEWS|زي نيوز|
+ZEE PUNJABI|زي البنجابية|
+National Geographic Wild|ناشونال جيوغرافك وايلد|ناشونال وايلد
+NAT GEO|ناشونال جيوغرافك|ناشونال جيو
+NATIONAL GEO|ناشونال جيوغرافك|ناشونال جيو
+NAT GEOGRAPHIC|ناشونال جيوغرافك|ناشونال جيو
+Nat Geo People|ناشونال جيوغرافك بيبول|ناشونال بيبول
+# Added in 4.4 from real channel names in his own file: Egyptian regional and local names.
+CAIRO|القاهرة|
+AL QAHERA|القاهرة|
+EL QAHERA|القاهرة|
+KAHERA|القاهرة|
+CAIRO NEWS|القاهرة إخبارية|
+CAIRO WAL NAS|القاهرة والناس|
+AL QAHERA WAL NAS|القاهرة والناس|
+GREATER CAIRO|القاهرة الكبرى|
+DELTA|الدلتا|
+AL DELTA|الدلتا|
+EL DELTA|الدلتا|
+AL SAEED|الصعيد|
+EL SAEED|الصعيد|
+UPPER EGYPT|الصعيد|
+AL SAEEDA|الصعيدة|
+ALEXANDRIA|الإسكندرية|
+MINYA|المنيا|
+ASWAN|أسوان|
+MATRUH|مطروح|
+NORTH SINAI|شمال سيناء|
+SOUTH SINAI|جنوب سيناء|
+SOUT MASR|صوت مصر|
+MASR EL BALAD|مصر البلد|
+AL MASRAWYA|المصراوية|
+# Dec 5, 2026: verified against the iptv-org open dataset and LyngSat.
+Aflam|أفلام|
+ALALAM|العالم|
+El Mouritania|الموريتانية|
+El Mouritania 2|الموريتانية ٢|
+IRINN|شبكة خبر|
+Sahara24|صحراء ٢٤|
+AlKawthar|قناة الكوثر|
+AlThaqafeya|الثقافية|
+Star World|ستار ورلد|
+2M MAROC|دوزيم المغرب|
+AL ARABY 2HD|العربي ٢ HD|
+ALIKHBARIYA.SY|الإخبارية السورية|الإخبارية
+Aghani|أغاني|
+Al Taghier|التغيير|
+Arabica|أرابيكا|
+Athagaviya|الثقافية|
+Awdeh|عودة|
+Bangali|بنغالي|
+Bedaya|بداية|
+CNNi|سي إن إن|
+Chinguit|شنقيط|
+El Medina|المدينة|
+El Mourabitoune|المرابطون|
+El Ousra|الأسرة|
+El Wataniya|الوطنية|
+MBCFM SPLIT1|إم بي سي إف إم ١|
+MBCFM SPLIT2|إم بي سي إف إم ٢|
+MCD - Monte Carlo Doualiya|مونت كارلو الدولية|مونت كارلو
+Mawtiny|موطني|
+Mowajhat|موجات|
+NBN|إن بي إن|
+Nessma Ejdida|نسمة الجديدة|
+RFI Francais|آر إف آي الفرنسية|
+RTI 1|آر تي آي ١|
+Ressala|الرسالة|
+Tunisna|تونسنا|
+WRN (Sawt Al Alam)|صوت العالم|
+ALKAFEEL|الكفيل|
+Arirang|أريرانغ|
+BAYYINAT|بينات|
+DreamWorks|دريم وركس|
+Hidabrut|هيدبروت|
+Kurdistan 24|كردستان ٢٤|
+LFCTV|نادي ليفربول|
+NPO1|إن بي أو ١|
+ORF1|أو أر أف ١|
+Sportklub|سبورت كلوب|
+Tolo|طلوع|
+Ushuaia|أوشويا|
+Vesti|فيستي|
+Anewz|إيه نيوز|
+Hona AlAzim|هنا العظيم|
+M24 MAROC|إم ٢٤ المغربية|
+Parole di Vita|باروله دي فيتا|
+Turkmeneli|تركمان إيلي|
+Zagros 24|زاغروس ٢٤|
+# source: mediafire, E-Magic StarNet Hero V3 channel lists (Messiah/Muslim, 15-11-2026)
+AL ARABY TV|العربي|
+Al Alam Syria|العالم سورية|
+Al-Arabiya Alhadath|العربية الحدث|
+Almamlaka TV|المملكة|
+Alwaqie TV|الواقع|
+atv-ALADALAH|العدالة|
+CIRA TV|كيرا|
+Home TV|هوم|
+HADRAMAUT TV|حضرموت|
+JIN TV|جين|
+Libya Alrasmia|ليبيا الرسمية|
+Libya Alwataniya|ليبيا الوطنية|
+Oman TV Culture|عمان الثقافية|
+ON E|أون إي|
+Qatar R Quran|قطر قرآن|
+SPACETOON ARABIC|سبيستون|
+Saudia Alaan TV|السعودية الآن|
+TANASUH TV|التناصح|
+Wedo TV|ويدو|
+# source: Sabri's own ruling (via main, 05-12-2026): Saudi sports group written السعودية الرياضية with Arabic-Indic digits; short form fits the 32-byte field
+KSA SPORTS 1|السعودية الرياضية ١|السعودية رياضة ١
+KSA SPORTS 2|السعودية الرياضية ٢|السعودية رياضة ٢
+KSA SPORTS 3|السعودية الرياضية ٣|السعودية رياضة ٣
+KSA SPORTS 4|السعودية الرياضية ٤|السعودية رياضة ٤
+KSA SPORT2|السعودية الرياضية ٢|السعودية رياضة ٢
+KSA SPORT1|السعودية الرياضية ١|السعودية رياضة ١
+# source: iptv-org channel index (alt_names), stripped of tatweel
+SAHEL TV|قناة الساحل|
+Shams tv|شمس|
+# source: Drive folder ملفات القنوات, AR/EN .chl pair (AR_ثابت + EN_ثابت), tatweel stripped
+Salvation TV MENA|الخلاص|
+
+# source: Sunplus AR/EN db15 pair, sat-301 blog 31-12-2023 and on500 blog 01-11-2023, kashida stripped
+AD Nat Geo HD|ناشونال أبوظبي|
+AL NADA TV|الندى|
+AL RAHMA Nasaem|نسائم الرحمة|
+AL Resala|الرسالة|
+AL SABAH|الصباح|
+AL SALAM|السلام|
+AL SHASHA ALWAN|الشاشة ألوان|
+AL SHASHA DRAMA|الشاشة دراما|
+AL SHASHA FILM|الشاشة فيلم|
+AL SHASHA HEKAYAT|الشاشة حكايات|
+AL SHASHA MOSLSLAT|الشاشة مسلسلات|
+AL Shams|الشمس|
+AL-Quran AL_Karem|قرآن كريم|
+ALASSEMA TV|العاصمة|
+ALISTIQAMA TV|الاستقامة|
+ALKANAL|القنال|
+ALKOFIYA HD|الكوفية|
+ALNAHAR ALJADID|النهار الجديد|
+ALQUDS TODAY TV|القدس اليوم|
+ALS3YDA MADEEH|الصعايدة مديح|
+ALSA3EED|الصعيد|
+ALSHASHA CIMA|الشاشة سيما|
+ALSeha Waljamal|الصحة والجمال|
+APPLE DRAMA|آبل دراما|
+Africa TV 1 Quran|إفريقيا قرآن|
+Al Ahly HD|الأهلي|
+Al Dawaar|الدوار|
+Al Ekhbaria|الإخبارية|
+Al Emarat TV HD|الإمارات|
+Al Fath Atfal|الفتح أطفال|
+Al Hiwar TV|الحوار|
+Al Masryia HD|المصرية|
+Al Mustafa|المصطفى|
+Al Ons TV|الأنس|
+Al Qahera News|القاهرة أخبار|
+Al Sukariya Classic|السكرية كلاسيك|
+Al Wathaeqya|الوثائقية|
+Al-Ma'aly|المعالي|
+Al-Majd3|المجد قرآن|
+Al-Nahar Nour|نور النهار|
+Al-Nahar One|النهار الأولى|
+Al3ylh TV|العيلة|
+AlHadath Alyoum|الحدث اليوم|
+AlHayat HD|الحياة|
+AlShaoub TV|الشعوب|
+Alerth-Alnbawi|الإرث النبوي|
+HYA|هي|
+Iraqi Drama|العراق دراما|
+Iraqia Sport HD|العراق سبورت|
+Jeel Altaybeen|جيل الطيبين|
+Jeel Dz TV HD|جيل تي في|
+JORDAN SAMA|سما الأردن|
+Kaifa|كيف|
+Karameesh TV|كراميش|
+Kuwait Drama|الكويت دراما|
+Kuwait Sports|الكويت سبورت|
+LIBYA LEBDA TV|ليبيا تي في|
+Madh Al nabi|مدح النبي|
+Mahaba TV|المحبة|
+Majd Kids TV HD|ماجد|
+Maspero Zaman|ماسبيرو زمان|
+Mawal|موال|
+Mazzika|مزيكا|
+MDEEH|المديح|
+MEKAMELEEN TV|مكملين|
+Misr Al Zera3eya|مصر الزراعية|
+Misr ElBald|مصر البلد|
+Misr Quran Kareem|مصر قرآن|
+Mosar3a 1|المصارعة|
+Nemo Kids HD|نيمو أطفال|
+Nile Culture|النيل الثقافية|
+Nile Sport|النيل سبورت|
+Nogoum FM TV|نجوم إف إم|
+Nojoom masr Channel|نجوم مصر|
+orpit plus drama|أوربيت دراما|
+orpit plus elyoum|أوربيت اليوم|
+orpit plus hekayat|أوربيت حكايات|
+Panorama Food|بانوراما فود|
+Programe National HD|الجزائر الأرضية|
+Qudsuna TV|قدسنا|
+SAFA TV|صفا|
+Salahden TV|صلاح الدين|
+Saltana TV|سلطنة|
+SAMARRA TV|سامراء|
+Samira TV|سميرة تي في|
+Saudi 1|السعودية|
+Saudi Ch For Quran|السعودية قرآن|
+Saudi Ch for Sunnah|السعودية سنة|
+Sharjah Sport HD|الشارقة سبورت|
+Sout Masr AlEmami TV|صوت مصر|
+Sukariya cinema|السكرية سيما|
+Sukariya Classic|السكرية|
+Sukariya drama|السكرية دراما|
+Sukariya hekayat|السكرية حكايات|
+Sukariya zaman|السكرية زمان|
+Syria Drama|سوريا دراما|
+TEBA|طيبة|
+Top Drama|توب دراما|
+TOP Zaman|توب زمان|
+Toyor Aljanah|طيور الجنة|
+Trend sha3by|تريند شعبي|
+Wanasat Baby|وناسة أطفال|
+West Elbalad Zaman|وسط البلد زمان|
+WST ALBLD|وسط البلد|
+Yarmouk TV|اليرموك|
+Yemen Documentary|اليمن الوثائقية|
+Zamalek Sports|الزمالك|
+ZAYTOONA|الزيتونة|
+# source: MediaFire Sunplus AR/EN pair, mobiisat.com 2024 pages (1506T/1506F/1507G family) joined to Sunplus EN lists from sat-301/on500 (2023), kashida stripped; names with broken spacing or stray digits left out
+AAlie Albehaar|أعالى البحار|
+Abu Dhabi FM|أبوظبى إف إم|
+Abu Dhabi TV HD|أبو ظبى|
+Aden Almustakilla|عدن المستقلة|
+ADEN TV|عدن|
+AL AYAM HD|الأيام|
+AL DAFRA HD|الضفرة|
+AL HAQEQA AL DAWLIAH|الحقيقة الدولية|
+Al Qahera News SD|القاهرة نيوز|
+AL RASHEED TV HD|الرشيد|
+Al Rayyan Al Qadeem HD|الريان القديم|
+Al Seraj TV|السراج|
+AL SHARQIYA NEWS HD|الشرقية نيوز|
+Al Wousta from Al Dhaid HD|الوسطى|
+AL-Aghani|الاغانى|
+Al-Bawadi|البوادى|
+AL-bernameg AL-aam|البرنامج العام|
+Al-Falloja|الفلوجة|
+AL-MUSTAKILA|المستقلة|
+Al-Nahar Sport|النهار سبورت|
+AL-shabab W Al-reyadah|الشباب والرياضة|
+Al-Shahed TV HD|الشاهد|
+AL-Sharg AL-awsat|الشرق الاوسط|
+ALAAN FM|الان إف إم|
+Alhurra Iraq HD|الحرة عراق|
+Almagharibia TV|المغاربية|
+Almahriah HD|المهرية|
+ALMAJLIS|المجلس|
+AlSaeedah|السعيدة|
+ALWadi ALGaded|الوادى الجديد|
+Alzrga|الزرقاء|
+Asharq Documentary HD|الشرق الوثائقية|
+Ashorooq TV|شروق|
+Atfal Mawaheb|أطفال ومواهب|
+Azhari|أزهرى|
+BELQEES|بلقيس|
+BERBERE TV|بيربيرى|
+CGTN-Arabic|الصين عربى|
+CHADA TV|شدى|
+CN ARABIA|كارتون نتورك|
+CSAT|سى سات|
+CTV|سى تى فى|
+Dabanga TV|دبنقا|
+Dijlah Zaman TV HD|دجلة زمان|
+Dubai TV HD|دبى|
+DW Arabia HD|ألمانيا عربية|
+EL BILAD|البلاد|
+EL HAYAT TV ALGERIE|حياة الجزائر|
+EL HEDDAF TV|الهداف سبورت|
+ELMEHWAR|المحور|
+ELMOLED|المولد|
+Elwatania Algerie|وطنية جزائرية|
+Emarat FM|الامارات إف إم|
+Energy FM|إنرجى إف إم|
+etc|أى تى سى|
+ETIHAD TV|الإتحاد|
+Extra Live|اكسترا لايف|
+Extra News HD|اكسترا نيوز|
+Falastini.tv|فلسطينى|
+falestinona TV|فلسطيننا|
+Febrauary TV|ليبيا فبراير|
+Fujairah FM|الفجيرة إف إم|
+Gali Kurdistan HD|جالى كردستان|
+Halab Today HD|حلب اليوم|
+HAQ TV|الحق|
+Iraqia News HD|العراقية نيوز|
+JORDAN NOW|الأردن ناو|
+Kanon TV Sudan|كانون|
+KBS WORLD|كوريا|
+Khartoum-TV|الخرطوم|
+Kirkuk TV HD|كركوك|
+Kunuz Altabia TV|كنوز الطبيعة|
+Kuwait Al-Arabi|كويت العربى|
+Kuwait Ethraa|كويت إثراء|
+Kuwait HolyQuran|الكويت قرآن|
+Kuwait Qurain|كويت قرين|
+Lebanon TV|لبنان|
+Libya al Ahrar HD|ليبيا الأحرار|
+LIBYA ALHADATH HD|ليبيا الحدث|
+LIBYA ALMASAR TV|ليبيا المسار|
+Libya Almustaqbal TV|ليبيا المستقبل|
+Libya Education|ليبيا تعليمية|
+Libya Ifta TV|ليبيا الإفتاء|
+LTV|إل تى فى|
+Maan TV|معا|
+Marina TV HD|مارينا|
+Maspero FM & Thakafy|ماسبيرو إف إم|
+Mega FM|ميجا إف إم|
+Minbij TV|منبج|
+MODERN FUTURE|المستقبل مودرن|
+MODERN STUDIOS|إستوديوهات مودرن|
+MUSIC IRAQ|ميوزك العراق|
+Nagham FM|نغم إف إم|
+Nedaa El Islam|نداء الاسلام|
+Nesiha TV|نصيحة|
+NEW LIBYA|ليبيا الجديدة|
+Nile FM|النيل إف إم|
+Nile News HD|النيل نيوز|
+Nour Elsham|نور الشام|
+Oman TV Live HD|عمان مباشر|
+Oman TV Sport HD|عمان سبورت|
+ON E HD|أون إيى|
+Oyoun AlWatan|عيون الوطن|
+Palestine Live HD|فلسطين مباشر|
+Palestine News HD|فلسطين أخبار|
+Palestine Today|فلسطين اليوم|
+Quran Kareem Jordan|الاردن قرآن|
+Radio Masr|راديو مصر|
+Rotana FM KSA|روتانا إف إم|
+Rotana Tarab Jordan|روتانا طرب|
+ROYA|رؤيا|
+RT ARABIC HD|روسيا اليوم|
+RUDAW TV|روداويه|
+SALAM|سلام|
+Sama Baghdad|سما بغداد|
+Sha3by FM|شعبى إف إم|
+Sham FM TV|شام|
+Sharjah Quran|الشارقة قرآن|
+Sharqiya from Kalba HD|شرقية|
+Sharqiya from Kalba SD|شرقية من كلباء|
+Sky News Arabia HD|سكاى نيوزعربية|
+Souryana|سوريانا|
+Sout AL-arab|صوت العرب|
+Sout Al-Islam Doha|صوت الإسلام|
+Star FM|ستار إف إم|
+SUHAIL TV|سهيل|
+Syria Education|سوريا التعليمية|
+Tanasuh Education TV|تناصح التعليمية|
+TCHAD TV HD|تشاد|
+The little investor|المستثمر الصغير|
+TURKMENELI HD|تركمانية|
+WION HD|الهند أخبار|
+YAS Sports HD|ياس سبورت|
+Yemen|اليمن|
+YEMEN SHABAB|يمن شباب|
+Zayed Quran|زايد قرآن|
+AL ARABY TV HD|العربى|
+# source: MediaFire Sunplus DK AR/EN db15 pair (Islamic + Christian, 2024/2025 posts on mobiisat.com), joined by frequency+SID, kashida stripped; names with stray digits or a spelling that disagrees with the Latin name left out
+4G AFLAM|فورجى أفلام|
+4G CIMA|فورجى سيما|
+4G CINEMA|فورجى سينما|
+4G CLASSIC|فورجى كلاسيك|
+4G DRAMA|فورجى دراما|
+4G FILM|فورجى فيلم|
+7EBESHA|حبيشة سيما|
+AGHAPY TV|أغابى|
+Al Horreya|الحرية|
+AL MAYADEEN TV|الميادين|
+AL Ngoom|النجوم|
+AL Oula HD|الأولي|
+ALBAYT BAYTUK|البيت بيتك|
+ALFATH SONH|الفتح سنة|
+ALFATH TV|الفتح قرآن|
+Algerian 4Kids|جزائر أطفال|
+Alghad ALmoshriq|الغد المشرق|
+ALI BABA|على بابا سيما|
+ALYOM ZAMAN|اليوم زمان|
+BEIRUT AFLAM|بيروت أفلام|
+BEIRUT ALYOOM|بيروت اليوم|
+BEIRUT CINEMA|بيروت سينما|
+BEIRUT CLASSIC|بيروت كلاسيك|
+BEIRUT DRAMA|بيروت دراما|
+BELODY AFLAM|بليود أفلام|
+CIMA TUBE|تيوب سيما|
+CINEMA TUBE|تيوب سينما|
+COOKIES KIDS|كوكيز كيدز|
+DAWAAH TV|دعوة|
+DREAM 7KAYAT|دريم حكايات|
+DREAM AFLAM|دريم أفلام|
+DREAM CINEMA|دريم سينما|
+DREAM EL YOUM|دريم اليوم|
+DREAM TURKY|دريم تركى|
+DREAM ZAMAN|دريم زمان|
+EDUC 1|التعليمية|
+EGY AFLAM|إيجى أفلام|
+EGY CIMA|إيجى سيما|
+EGY COMEDY|إيجى كوميدى|
+EGY DRAMA|إيجى دراما|
+egybest today|إيجى اليوم|
+Extra News|إكسترا نيوز|
+HEKAYA|حكاية|
+libya educational|ليبيا التعليمية|
+Libya Sport Channel|ليبيا سبورت|
+Logos TV|لوجوس|
+M AFLAM|مصراوية أفلام|
+M CINEMA|مصراوية سينما|
+M MOSLSLAT|مصراوية مسلسلات|
+Mawda TV|مودة|
+Miracle TV|معجزة|
+National Geographic Abu Dhabi|ناشونال جرافيك|
+Nour Koddass|نور القداس|
+NourSat|نور سات|
+Noursat Alchabab|نور الشباب|
+Noursat English|نور انجليزى|
+Noursat Kids|نور كيدز|
+ONTIME SPORTS HD|أون تايم سبورت|
+OSCAR|أوسكار|
+PLAY DRAMA|بلاى دراما|
+PLAY TODAY|بلاى اليوم|
+QUEEN ALWAN|كوين ألوان|
+QUEEN DRAMA|كوين دراما|
+Resalet Alsalam|رسالة السلام|
+Sada El Balad|صدى البلد|
+Sada ElBalad 3|صدى البلد دراما|
+Sama Al-Ain|سما العين|
+Saudi Radio 2|المرساوى سات|
+SHOOF AFLAM|شوف أفلام|
+shoof cinema|شوف سينما|
+SHOOF DRAMA|شوف دراما|
+SHOOF MIX|شوف ميكس|
+SHOOF MOSALSALAT|شوف مسلسلات|
+SKY ACTION|سكاى أكشن|
+SKY HKAYAT|سكاى حكايات|
+syria news|سوريا أخبار|
+Tasty Food|تاستى فود|
+YALLA MOSAR3A|يلا مصارعة|
+ZILZAL CLASSIC|زلزال كلاسيك|
+
+# source: MediaFire Sunplus 90% AR/EN db15 pair (AR-90%AS.rar + EN-90%AS-.rar, ملفات القنوات label), aligned by channel order with frequency+SID, kashida stripped; names with stray digits, mixed script or a spelling that disagrees with the Latin name left out
+4Kids TV|فور كيدز|
+7lim BIGOTV|حليم بيجو|
+A-ELSMAN|السمان|
+AL AHAD|العهد|
+AL ESHRAQ TV|الإشراق|
+AL Masryia|المصريه|
+AL NOJABA TV|النوجباء|
+AL QAMAR|القمر|
+AL SHASHA CINEMA|الشاشه سينما|
+AL SIRAT TV|الصراط|
+AL THAQALAYN TV|الثقلين|
+AL-Anbar|الأنبار|
+ALAAN TV|الأن تى فى|
+ALBASRA 1 TV|البصره|
+ALHAQIQA|الحقيقه|
+ALHAWYAH TV|الهويه|
+ALLAHDAH TV|اللحظه|
+ALMASIRAH TV|المسيره|
+ALMAWQEF TV|الموقف|
+ALMAYADEEN PLUS|الميادين بلص|
+ALNAEEM TV|النعيم|
+ALSHABAB|الشباب|
+ALSahraa|الصحراء|
+ALhayat|الحياه|
+Africa TV 1|إفريقيا|
+Al Basira|البصيره|
+Al Fath Sonnah TV|الفتح سنه|
+Al Karama News|الكرامه نيوز|
+Al Mawsleya|الموصليه|
+Al Rabiaa TV|الرابعه|
+Al Rafidain TV|الرافدين|
+Al Sahat|الساحات|
+Al TALEAA|الطليعه|
+Al-7ara|الحاره|
+Al-Ahvaz|الأهواز|
+Al-Aqila TV|العقيله|
+Al-Etejah TV|الإتجاه|
+Al-Harifa Drama|الحريفه دراما|
+Al-Khabar TV|الخبر|
+Al-Shaaer TV|الشعائر|
+AlKass three|الكاس الثالثه|
+Alamandara TV|المندره|
+Alanes TV|الأنيس|
+Alatawla zaman|العتاوله زمان|
+Alatwla Classic|العتاوله كلاسيك|
+Alatwla Drama|العتاوله دراما|
+Alawla Iraq TV|الأولى عراق|
+Albaghdadiya|البغداديه|
+Alhayat Muslsalat|الحياه مسلسلات|
+Alhujja TV|الحجه|
+Aljanub TV|الجنوب|
+Alkass four|الكاس الرابعه|
+Alkass one|الكاس الأولى|
+Alkass two|الكاس الثانيه|
+Alking Aflam|الكينج آفلام|
+Alking Drama TV|الكينج دراما|
+Almahriah|المهريه|
+Almajd General|المجد جنرال|
+Almasalah|المصالح|
+Almasirah Mubashar|المسيره مباشر|
+Almawakab|المواكب|
+Alnajaf Alashraf tv|النجف الأشراف|
+Alrai TV|الرأى|
+Alsakhra|الصخره|
+Alsay3da|الصعايده|
+Altahoona|الطاحونه|
+Alwilayah TV|الولايه|
+Amou Yazid TV|عمو يزيد|
+Asharq News Channel|الشرق أخبار|
+B4U PLUS|بى فور بلص|
+BIN OTHAIMEEN|إبن عثيمين|
+Babel TV|بابل|
+Badia Drama|الباديه دراما|
+Baynounah TV|بينونه|
+Cima Cinema|سيما سينما|
+DAEWA TV|دعوه|
+DAHAB Drama|دهب دراما|
+Dar Alshefa|دار الشفاء|
+Dijlah TV|دجله|
+Diwan|ديوان|
+Dolly Mosalsalat|دوللي مسلسلات|
+Drama Alyoom|دراما اليوم|
+Drama Turky|دراما تركى|
+Dzair 7 Rokya|دزاير رقيه|
+Dzair Jannah|دزاير جنه|
+EL MAHROUSA TV|المحروسه|
+ELIKTISSADIA OULA|الإقتصاديه|
+Echourouk NEWS|الشروق أخبار|
+Egyptian TV|إيجبشن|
+El Haddaf TV|الهداف الرياضيه|
+El Omda Al yom|العمده اليوم|
+El Omda Drama|العمده دراما|
+El Watania TV|الوطنيه|
+Elfadjer drama Dz|الفجر دراما|
+Elzaeem Drama|الزعيم دراما|
+Eriteria TV|إرتريا|
+Fox Be Elaraby TV|فوكس بالعربى|
+Fox hikayat|فوكس حكايات|
+France 24 Eng|فرنسا إنجلش|
+Free TV|فرى أغانى|
+Fursan Aliraq TV|فرسان العراق|
+Hala London|هلا لندن|
+Hala mosr3a|هلا مصارعه|
+Hawa Baghdad|هوى بغداد|
+Hikayh TV|حكايه|
+Hogan TV|هوجان مصارعه|
+I Film Arabic|أي فيلم عربى|
+Jordan|الأردنى|
+Jordan Sport|الأردن الرياضيه|
+KNN|كى إن إن|
+KURDISTAN TV|كردستان|
+Kalimat tv|كلمات|
+Karbala Documentary|كربلاء وثائقيه|
+Kunuz Al-Jannah|كنوز الجنه|
+Kuwait Sport Plus|الكويت رياضيه|
+LBC SAT|إل بى سى|
+Libya WTV|ليبيا دبليو تى|
+Lualua TV|لؤلؤه|
+MANU CHAT|مانيو شات|
+MASSAYA TV|مسايا|
+MBH|إم بى إتش|
+MarjaeyatTV 2|مرجعيه|
+Med Music|ميد ميوزيك|
+Medan TV|ميدان|
+Medi1 TV Arabic|ميديا عربى|
+Melody Aflam|ميلودى أفلام|
+Melody Drama|ميلودى دراما|
+Menhag Alnabowe|منهاج النبوه|
+Mix Bel Araby|ميكس بالعربى|
+Mix Movies|ميكس موفيز|
+NABA TV|نبأ|
+NHK World Japan|اليابان|
+Neu TV|نيو|
+ON Drama|أووون دراما|
+Oscar TV|أوسكار أفلام|
+SAMA TV|سما|
+SHAM FM PLUS|شام بلص|
+SSad TV|صاد|
+Sahar Kurdi|سهركردى|
+Sharjah|الشارقه|
+Sheba TV|سبأ|
+Sman TV|سمان|
+Speda TV|سبيدا|
+Sudan Basic Edu|سودان تعليميه|
+Sudan Bukra|سودان بكره|
+Syria Satellite|السوريه|
+Time Zaman TV|تايم زمان|
+West Elbalad Drama|وسط البلد دراما|
+Yemen Today|اليمن اليوم|
+ZAROK TV|زاروك كيدز|
+ZEE AFLAM|زي أفلام|
+Zahra TV|زهره فود|
+alafasy|العفاسى قرأن|

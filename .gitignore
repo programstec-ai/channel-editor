@@ -1,0 +1,13 @@
+*.apk
+*.aab
+*.p12
+*.jks
+*.keystore
+*password*
+*secret*
+*.token
+*.class
+*.jar
+build/
+.gradle/
+local.properties

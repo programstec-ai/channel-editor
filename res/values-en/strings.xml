@@ -1,0 +1,620 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Channel Editor</string>
+    <string name="app_title_full">Satellite Devices — Channel Editor</string>
+
+    <string name="main_hint">Open a channel file or a settings file from a supported receiver to start.</string>
+    <string name="btn_open">Open file</string>
+    <string name="btn_add_file">Add a file</string>
+    <string name="btn_last">Last file</string>
+    <string name="btn_about">About</string>
+    <string name="btn_lang">Language</string>
+    <string name="btn_font_size">Text size</string>
+    <string name="font_now">Text size: %1$s</string>
+    <string name="font_small">Small</string>
+    <string name="font_normal">Normal</string>
+    <string name="font_large">Large</string>
+    <string name="font_xlarge">Extra large</string>
+    <string name="btn_digits">Arabic-Indic digits</string>
+    <string name="digits_now">Arabic-Indic digits: %1$s</string>
+    <string name="digits_on">on</string>
+    <string name="digits_off">off</string>
+    <string name="digits_done">Arabic-Indic digits: %1$s.</string>
+    <string name="btn_backup">Backup before saving</string>
+    <string name="backup_now">Backup before saving: %1$s</string>
+    <string name="backup_done">Backup before saving: %1$s.</string>
+    <string name="jump_none">No channel with that number.</string>
+    <string name="btn_search">Search by name</string>
+    <string name="search_hint">Channel name</string>
+    <string name="btn_search_num">Search by channel number</string>
+    <string name="search_num_hint">Channel number</string>
+    <string name="search_none">No channel with this name.</string>
+    <string name="search_clear">Clear search</string>
+    <string name="progress_percent">Progress: %1$s%%</string>
+    <string name="progress_done">Done.</string>
+    <string name="sel_status">Selected: %1$s of %2$s</string>
+    <string name="lang_title">Language</string>
+    <string name="save_before_lang">You have unsaved changes. Save them first so they are not lost when the language changes.</string>
+    <string name="about_text">Satellite Devices — Channel Editor.\nOpens the channel file (nsvc) and the settings file (ngz) of the iCon Iron Pro receiver, and the settings file (presetdata) of the Hello Box 8, the channel list of the Magic Lantern T21 Pro Max, and the channel lists of the Hero V3, StarNet 4000 Twin Plus and StarNet 5000, and the CHL channel file for Bego receivers, saved after editing, and will take other receivers in later versions.\nBy Sabri Salman.</string>
+    <string name="picker_title">Choose the channel file or the settings file</string>
+    <string name="opening">Opening the file…</string>
+    <string name="opened_nsvc">Channel file opened.</string>
+    <string name="opened_ngz">Settings file opened.</string>
+    <string name="opened_hb8">Hello Box 8 settings file opened.</string>
+    <string name="opened_xml">Magic Lantern T21 Pro Max channel list opened.</string>
+    <string name="opened_sqlbox">Channel list for the Hero V3, StarNet 4000 Twin Plus or StarNet 5000 opened.</string>
+    <string name="version_label">Version %1$s</string>
+    <string name="open_failed">Could not open the file. Make sure it is a valid channel file or settings file.</string>
+    <string name="open_started">Opening the file.</string>
+    <string name="no_last_file">No previous file.</string>
+
+    <string name="channels_title">Channels</string>
+    <string name="tab_sec_channels">Channels</string>
+    <string name="tab_sec_sat">Satellites</string>
+    <string name="tab_sec_fav">Favourites</string>
+    <string name="tab_sec_file">File</string>
+    <string name="tab_sec_settings">Settings</string>
+    <string name="need_open_first">Open a file first.</string>
+    <string name="tab_list">Channel list</string>
+    <string name="tab_moved">Move list</string>
+    <string name="view_label">View: %1$s</string>
+    <string name="sat_btn_plain">%1$s</string>
+    <string name="sat_btn_pos">%1$s, %2$s</string>
+    <string name="sat_east">E</string>
+    <string name="sat_west">W</string>
+    <string name="tp_label">Transponder: %1$s</string>
+    <string name="view_tv_all">All TV channels</string>
+    <string name="view_radio_all">All radio channels</string>
+    <string name="view_tv_free">Open TV channels</string>
+    <string name="view_tv_enc">Encrypted TV channels</string>
+    <string name="view_radio_free">Open radio channels</string>
+    <string name="view_radio_enc">Encrypted radio channels</string>
+    <string name="view_sat_tv">Satellite channels, TV</string>
+    <string name="view_sat_radio">Satellite channels, radio</string>
+    <string name="view_tp_tv">Transponder channels, TV</string>
+    <string name="view_tp_radio">Transponder channels, radio</string>
+    <string name="choose_view">Choose the view</string>
+    <string name="choose_sat">Choose the satellite</string>
+    <string name="choose_tp">Choose the transponder</string>
+    <string name="no_satellites">No satellites in this file.</string>
+    <string name="no_transponders">No transponders for this satellite.</string>
+    <string name="count_channels">Channels: %1$s</string>
+    <string name="empty_list">No channels in this view.</string>
+    <string name="empty_moved">No channels in the move list.</string>
+
+    <string name="state_free">open</string>
+    <string name="state_enc">encrypted</string>
+    <string name="state_hd">HD</string>
+    <string name="state_sel">in the move list</string>
+    <string name="sel_on">Added to the move list: %1$s</string>
+    <string name="sel_off">Back in the channel list: %1$s</string>
+    <string name="sel_count">Channels in the move list: %1$s</string>
+    <string name="sel_all">Select all</string>
+    <string name="sel_none">Clear selection</string>
+    <string name="sel_all_done">Selected all: %1$s channels.</string>
+    <string name="sel_none_done">Selection cleared: %1$s channels.</string>
+    <string name="sel_all_empty">No channels in this view.</string>
+
+    <string name="btn_move">Move</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_rename">Rename</string>
+    <string name="btn_favorite">Favourite</string>
+    <string name="btn_lock">Lock</string>
+    <string name="btn_skip">Skip</string>
+    <string name="state_locked">locked</string>
+    <string name="state_skipped">skipped</string>
+    <string name="lock_none">The move list is empty.</string>
+    <string name="lock_title">Lock channels</string>
+    <string name="lock_message">Lock the channels in the move list? There are %1$s.</string>
+    <string name="btn_unlock">Unlock</string>
+    <string name="unlock_title">Unlock channels</string>
+    <string name="unlock_message">Unlock the channels in the move list? There are %1$s.</string>
+    <string name="skip_title">Skip channels</string>
+    <string name="skip_message">Skip the channels in the move list? There are %1$s.</string>
+    <string name="btn_unskip">Unskip</string>
+    <string name="unskip_title">Unskip channels</string>
+    <string name="unskip_message">Unskip the channels in the move list? There are %1$s.</string>
+    <string name="skip_none">The move list is empty.</string>
+    <string name="lock_set">Locked %1$s channels.</string>
+    <string name="lock_set_one">Locked one channel.</string>
+    <string name="lock_clear">Removed the lock from %1$s channels.</string>
+    <string name="lock_clear_one">Removed the lock from one channel.</string>
+    <string name="skip_set">Marked %1$s channels as skipped.</string>
+    <string name="skip_set_one">Marked one channel as skipped.</string>
+    <string name="skip_clear">Removed the skip mark from %1$s channels.</string>
+    <string name="skip_clear_one">Removed the skip mark from one channel.</string>
+    <string name="btn_scan">Check encrypted</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_view">View</string>
+    <string name="btn_save_as">Save as</string>
+    <string name="btn_share">Share file</string>
+    <string name="share_failed">Could not prepare the file to share.</string>
+    <string name="share_none">No app on the phone can receive the file.</string>
+    <string name="save_as_done">Saved to a new file: %1$s</string>
+    <string name="save_as_failed">Could not save to the new file.</string>
+    <string name="stored_files_restore_btn">Restore to phone storage or external storage</string>
+    <string name="stored_files_warning">Files saved inside the app are deleted when the app is removed from the device. To keep them, restore them to phone storage or external storage.</string>
+    <string name="overwrite_title">File exists</string>
+    <string name="overwrite_message">That file already exists. Replace it?</string>
+
+    <string name="move_title">Move channels</string>
+    <string name="move_message">Moves %1$s channels. Type the channel number, then press OK.</string>
+    <string name="move_hint">Channel number</string>
+    <string name="move_none">The move list is empty. Select channels first.</string>
+    <string name="move_bad">Type a valid number.</string>
+    <string name="move_notfound">No channel with that name.</string>
+    <string name="move_done">Moved %1$s channels to channel number %2$s.</string>
+    <string name="move_one_done">Moved the channel to channel number %1$s.</string>
+    <string name="move_same">The channels are already there.</string>
+
+    <string name="delete_title">Delete channels</string>
+    <string name="delete_message">Delete the channels in the move list? There are %1$s.</string>
+    <string name="delete_none">The move list is empty.</string>
+    <string name="delete_done_one">Deleted one channel.</string>
+    <string name="move_done_one">Moved one channel to channel number %1$s.</string>
+    <string name="delete_done">Deleted %1$s channels.</string>
+
+    <string name="rename_title">Rename</string>
+    <string name="rename_message">Type the new name for the channel.</string>
+    <string name="rename_hint">New name</string>
+    <string name="rename_none">Select one channel first.</string>
+    <string name="rename_empty">The name is empty.</string>
+    <string name="rename_long">The name is longer than this file allows: %1$s bytes, and an Arabic letter counts as two.</string>
+    <string name="rename_long_1b">The name is longer than this file allows: %1$s bytes, and an Arabic letter counts as one.</string>
+    <string name="rename_done">The channel is now named: %1$s</string>
+
+    <string name="fav_title">Favourite</string>
+    <string name="fav_message">Choose the favourite group.</string>
+    <string name="fav_ask">Do you want to add the channel to favourites?</string>
+    <string name="fav_done">Added %1$s to the group %2$s.</string>
+    <string name="fav_already">The channel is already in this group.</string>
+    <string name="fav_none">No favourite groups in this file.</string>
+
+    <string name="scan_message">Encrypted channels in this view: %1$s. Delete them?</string>
+    <string name="scan_none">No encrypted channels in this view.</string>
+    <string name="scan_done">Deleted %1$s encrypted channels.</string>
+
+    <string name="save_done">File saved.</string>
+    <string name="save_failed">Could not save the file.</string>
+    <string name="save_started">Saving.</string>
+    <string name="save_undo_cleared">Undo is no longer available after saving.</string>
+    <string name="save_failed_name">Save failed: the name of channel %1$s is longer than this file allows.</string>
+    <string name="save_nothing">Nothing to save.</string>
+    <string name="unsaved_exit">There are unsaved changes. Save them before going back?</string>
+
+    <string name="quick_title">%1$s</string>
+
+
+    <string name="options">Options</string>
+
+    <string name="all_satellites">All satellites</string>
+    <string name="sat_row_plain">%1$s, number %2$s</string>
+    <string name="sat_row_pos">%1$s, %2$s, number %3$s</string>
+    <string name="delete_done_scope">Deleted %1$s, %2$s left in the moved list.</string>
+
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="menu">Menu</string>
+    <string name="restore_title">Restore the original</string>
+    <string name="restore_message">Put the file back to how it was before editing?</string>
+    <string name="restore_done">The original file is back.</string>
+    <string name="restore_failed">Could not restore.</string>
+    <string name="restore_none">No original copy is saved.</string>
+    <string name="btn_restore">Restore original</string>
+
+    <string name="btn_ok">OK</string>
+    <string name="fav_menu">Favourites</string>
+    <string name="fav_groups_title">Favourite groups</string>
+    <string name="fav_channels">Channels in a group</string>
+    <string name="fav_up">Up</string>
+    <string name="fav_down">Down</string>
+    <string name="fav_move_num">Move to a number</string>
+    <string name="fav_rename">Rename</string>
+    <string name="fav_new_group">New group</string>
+    <string name="fav_ask_name">Group name</string>
+    <string name="fav_ask_pos">To which position?</string>
+    <string name="fav_moved">%1$s moved to position %2$s.</string>
+    <string name="fav_renamed">Group renamed to %1$s.</string>
+    <string name="fav_saved_hint">Save the file to keep the change.</string>
+    <string name="fav_none_left">Every group is already in use.</string>
+    <string name="fav_no_groups">This file does not store favourite group names or their order.</string>
+    <string name="fav_group_empty">No channels in this group.</string>
+    <string name="fav_no_move">Nothing changed.</string>
+    <string-array name="changelog">
+        <item>3.9.13|The list name is now the same in the guide and in the what\'s new page: The program\'s list</item>
+        <item>4.0|Importing transponders now starts with a satellite page: no satellite starts chosen, and only the ones you choose are merged</item>
+        <item>4.2|The settings page now shows the settings alone and has a back button, with no section bar.</item>
+        <item>4.2|The page background is now a dark night sky with faint stars and a small dish in the corner.</item>
+        <item>4.2|The app now has one icon on every Android version: a dish and a satellite on a night sky.</item>
+        <item>4.2|An undo button was added: it takes back the last action in the working copy before saving.</item>
+        <item>4.2|A duplicate channels list was added: it gathers the repeated names in the file, shows their numbers, and replaces two channels from it.</item>
+        <item>4.2|The channel actions now include replacing two channels by number, with an option to delete the replaced channel.</item>
+        <item>4.2|Arabizing names now translates each word on its own and knows the definite article al, and there is a box to choose the arabization method, then Run.</item>
+        <item>4.3|The arabization dictionary now knows whole channel names, and works on names that end with HD or SD.</item>
+        <item>4.5|A satellite picker page when a file opens, repair of channel names stored in an old Arabic encoding, a dictionary grown with new Egyptian and Arabic channel names, a fix for reading satellite positions above 100 degrees, and a fix for the Replace two channels button label.</item>
+        <item>4.6|The arabization dictionary gained new channel names from Badr 26 and from open databases.</item>
+        <item>4.6|The app now reads Turkish channel names stored in an old encoding and writes them in Arabic.</item>
+        <item>4.8|Channel names are now read from receiver files without kashida padding, and search finds them by their plain names. CHL channel files from Bego receivers now open for reading only.</item>
+        <item>4.9|Arabic channel names now read correctly from Sunplus files, and new channel names have been added to the dictionary.</item>
+        <item>4.10|The app now opens newer Sunplus files that use the new transponder and channel record sizes, and new channel names have been added to the dictionary.</item>
+        <item>4.11|The app now opens newer Sunplus files that carry country and language tables, and new channel names have been added to the dictionary.</item>
+        <item>5.0|Choosing a satellite now starts the list at its first channel instead of the last channel of the one before it.</item>
+        <item>5.0|The satellite list on the channels screen now shows only the satellites that hold channels, and every satellite is still there on the transponders page.</item>
+        <item>5.0|The app now opens db15S channel files, and new channel names have been added to the dictionary.</item>
+        <item>5.4|The CHL channel file of Bego receivers can now be saved after editing: renaming, order, favourites, lock and skip, and deleting or adding channels, transponders and satellites. What was not edited stays byte for byte as it was.</item>
+        <item>5.4|The supported devices screen shows the devices whose files the app really opens, one device per line.</item>
+        <item>5.4|After saving, the app says that undo is no longer available.</item>
+        <item>5.4|If the file is not saved because a channel name is longer than the limit, the app says the channel number.</item>
+        <item>5.4|If the satellite you are working on disappears, the app moves to a satellite that holds channels and says its name.</item>
+        <item>5.4|Opening, saving and arabizing say they started and work in the background, then say they finished.</item>
+        <item>5.4|Adding transponders says how many were not added because their satellite is not in the file.</item>
+        <item>5.4|When a file with many satellites is opened, a dropdown appears to choose the satellite from, then confirm.</item>
+        <item>5.4|Choosing a satellite starts at its first channel.</item>
+        <item>5.4|The satellite list on the channel screen shows only the satellites that hold channels, and every satellite stays on the transponders page.</item>
+        <item>5.4|The east and west direction of a satellite is read from the right bit, and satellites with an empty name no longer disappear from the list.</item>
+        <item>5.4|153 new channel names were added to the dictionary.</item>
+        <item>5.4|The app opens db15S channel files, and they are opened and saved exactly as they are, byte for byte.</item>
+        <item>5.6|Names that do not fit the space in the file are listed on their own with shorter suggestions, and a name longer than the limit is never saved.</item>
+        <item>5.6|The sections bar now disappears completely while a dialog is open and returns as it was when it closes.</item>
+        <item>5.8|Channel numbers follow the view: each satellite starts at one, encrypted only starts at one, radio too, and the numbering inside the file stays as it is.</item>
+        <item>5.8|A long press on a channel opens its actions on that channel: move, delete, rename, favourite, lock, skip, while the bar keeps working on the selection.</item>
+        <item>5.9|Look: one icon on every Android version, a dark night-sky background with faint stars, a settings page with only the settings and a back button, a sections bar that disappears while a dialog is open and returns as it was when it closes, and one name for the list in the guide and in the what-is-new page.</item>
+        <item>5.9|Saving and waiting: opening, saving and arabizing say they started and work in the background, then say they finished.</item>
+        <item>5.9|Transponders: importing starts with a satellite page, so only what you choose is merged, and adding transponders says how many were not added because their satellite is not in the file.</item>
+        <item>5.9|Satellites: a picker page when a file opens, with a dropdown to choose the satellite and then confirm. The satellite list on the channels screen shows only the satellites that hold channels, and every satellite stays on the transponders page. Choosing a satellite starts at its first channel, and if the one you are working on disappears the app moves to a satellite that holds channels and says its name. The east and west direction is read from the right bit, satellites with an empty name no longer disappear, and positions above 100 degrees read correctly.</item>
+        <item>5.9|Channel numbers: they follow the view, so each satellite starts at one, encrypted only starts at one, radio too, and a channel takes the number of the place it lands in after a move, while the numbering inside the file stays as it is.</item>
+        <item>5.9|Channel actions: replacing two channels by number with an option to delete the replaced channel, a duplicates list that gathers repeated names, shows their numbers and replaces two of them, and an undo button that takes back the last action in the working copy before saving, with the app saying after a save that undo is gone. A long press on a channel opens its actions, move, delete, rename, favourite, lock and skip, on the channel you are standing on, while the bar keeps working on the selection.</item>
+        <item>5.9|Channel names: they are read without kashida padding and search finds them by their plain names. Names that do not fit the space in the file are listed on their own with shorter suggestions, a name longer than the limit is never saved, and when a save is refused for a long name the app says the channel number.</item>
+        <item>5.9|Arabizing: it translates each word on its own and knows the definite article, has a box to choose the method and then Run, knows whole channel names and works on names ending with HD or SD, reads Turkish names stored in an old encoding and writes them in Arabic, and repairs names stored in an old Arabic encoding. The dictionary grew with Egyptian and Arabic names, names from Badr 26 and from open databases.</item>
+        <item>5.9|Files and devices: the app opens and saves new families of receiver files, including newer Sunplus files with country and language tables and the newer record sizes, db15S files, and the CHL channel file of Bego receivers after editing: renaming, order, favourites, lock and skip, and deleting or adding channels, transponders and satellites, while what was not edited stays byte for byte as it was. The supported devices screen shows the devices whose files the app really opens, one device per line.</item>
+        <item>5.10|The hint line on the main screen now appears once, and the dish drawing sits inside the page above the tab strip.</item>
+        <item>6.0|The app now opens a channel file from any other app, through Open with and through Share, and the file opens just as it does from inside the app.</item>
+        <item>6.0|The buttons under the list are now one Actions button that opens a full screen holding every action, so the channel list gets the whole screen.</item>
+        <item>6.1|The notes page is now one continuous list showing every change from the start, with no version numbers.</item>
+        <item>6.2|The exit box now offers save, do not save, and cancel, and the same three appear when opening another file with unsaved changes. The satellite actions include a move to a number. Every action the open file cannot do is now left out of the menus instead of being shown greyed: satellite and transponder actions, locking and skipping a channel, undo, the source and destination of a transponder download, and select all on the long names screen. When a screen is left with no action, it says the file keeps nothing to change here.</item>
+        <item>6.3|The exit box and the open-another-file box now read save, then do not save, then cancel last.</item>
+        <item>6.4|Satellite names in XML files are read as they are, so no encoding symbols stand in front of the name.</item>
+        <item>6.5|The Files button on the main screen opens a screen with the last file, the saved files, delete file and rename file. The program keeps the last ten files opened, and their screen shows each file\'s name, size and date, with restore to a folder you choose, rename or delete for each one, and above the list a restore of all ten into one folder.</item>
+        <item>6.5.1|The back button on the Files and saved files screens is now clear of the list, and the last row shows in full above it.</item>
+        <item>6.5.2|The name under the icon follows the device language: Channel Editor on a non-Arabic device, and the Arabic name on an Arabic one. The title inside the program stays the full one.</item>
+        <item>6.5.3|The bottom section bar is gone from the inner screens: files, saved files, satellite and transponder management, the guide, the join screen and the file actions screen. Each of them now has a visible back button that returns to the screen before it, and the bar stays in the three sections: channels, satellites and favourites.</item>
+        <item>6.5.4|The start screen has no section bar and carries a direct settings button, and the bar shows on the channels screen once a file is open.</item>
+        <item>6.7|A program backup button was added to the settings, making a backup of the whole program or of the saved files only into a folder you choose, with a restore backups button that restores it at any time after a warning, the program asks on the first launch after a reinstall whether to restore a backup, and a line warns that the saved files are deleted when the program is uninstalled.</item>
+        <item>6.8|Tapping a file in the saved files screen now opens it and goes straight to satellite and transponder management, and the file stays loaded until it changes on disk.</item>
+        <item>6.8|The settings now hold one button, Backup and restore, with backing up the settings, backing up the whole program, backing up the saved files and restoring a backup.</item>
+        <item>6.9|Search and move: the rows of a search result are numbered in one run, a moved channel lands on the exact row whose number was typed, and after a move the screen returns to the full channel list with the moved channel in view.</item>
+        <item>6.9|Backup and restore: backups are saved automatically in a ChannelEditor folder inside Downloads without picking a place, restore lists the backups in that same folder, and a backup file opens in the app when tapped in a file manager.</item>
+        <item>6.9|Replace two channels: the item is in the long-press menu on a channel when its name repeats on the satellite being shown, the dialog opens with the first channel\'s number filled in and the cursor in the second field, and the delete box stays unchecked until it is ticked.</item>
+    </string-array>
+    <string name="changelog_title">What changed</string>
+    <string name="actions_title">Actions</string>
+    <string name="actions_btn">Actions</string>
+    <string name="back">Back</string>
+
+    <string name="btn_close">Close</string>
+    <string name="devices_title">Supported receivers</string>
+    <string name="section_guide">User guide</string>
+    <string name="guide_back">Back to the sections</string>
+    <string name="devices_intro">These are the receivers whose files the app opens, and the file type is read from its content, not from its name.</string>
+    <string name="dev_head_icon">nsvc and ngz files</string>
+    <string name="dev_icon">Icon Iron Pro: the nsvc channel file and the ngz settings file.</string>
+    <string name="dev_sqlbox">Messiah V3 and Muslim V3 with the ALI chip: a sqlite channel file.</string>
+    <string name="dev_twin">Twin 4000: a sqlite channel file.</string>
+    <string name="dev_starnet">StarNet 2080 and 2090: a sqlite channel file.</string>
+    <string name="dev_head_sqlbox">sqlite files</string>
+    <string name="dev_db15s">Top Star 999 SunPlus: a db15S channel file.</string>
+    <string name="dev_head_db15s">db15S files</string>
+    <string name="dev_head_chl">chl files</string>
+    <string name="dev_head_db">db files</string>
+    <string name="dev_icon_d20">Icon D20: a db channel file.</string>
+    <string name="dev_chl">Chmax: a chl channel file.</string>
+    <string name="dev_head_sunplus">db15 files</string>
+    <string name="dev_sunplus">SunPlus DK: a db15 channel file.</string>
+    <string name="devices_hint">Pick your receiver, then open its file. The type is read from the file itself.</string>
+    <string name="flash_refused">This is a full flash image, not a channel list. Writing to it could stop the receiver.</string>
+
+    <!-- 1.5: transponder list download, compare and merge -->
+    <string name="tp_dl_button">Download a transponder file</string>
+    <string name="tp_import_button">Import a transponder file</string>
+    <string name="tp_dl_title">Download a transponder file</string>
+    <string name="tp_src_title">Source</string>
+    <string name="tp_src_own">The program\'s list</string>
+    <string name="tp_src_site">A public site</string>
+    <string name="tp_dest_title">Destination</string>
+    <string name="tp_dest_mem">In the app only</string>
+    <string name="tp_dest_mem_hint">Kept in the app until it closes; nothing is written to the device.</string>
+    <string name="tp_dest_file">Save a file on the device</string>
+    <string name="tp_btn_download">Download</string>
+    <string name="tp_downloading">Downloading…</string>
+    <string name="tp_loaded">Downloaded. Date: %1$s. Source: %2$s. Transponders: %3$s.</string>
+    <string name="tp_unchanged">The list has not changed since the last download. Date: %1$s.</string>
+    <string name="tp_failed">The download failed. You can carry on editing your file offline.</string>
+    <string name="tp_bad_response">The site\'s response was not valid, so the download was cancelled.</string>
+    <string name="tp_saved">File saved: %1$s</string>
+    <string name="tp_source_line">Source: %1$s. Date: %2$s.</string>
+    <string name="tp_merge_button">Merge transponders</string>
+    <string name="tp_merge_title">Merge transponders</string>
+    <string name="tp_merge_summary">New: %1$s. Changed: %2$s. In your file only: %3$s.</string>
+    <string name="tp_sec_new">New transponders</string>
+    <string name="tp_sec_changed">Changed transponders</string>
+    <string name="tp_sec_extra">In your file but not in the list</string>
+    <string name="tp_change_line">%1$s: from %2$s to %3$s</string>
+    <string name="tp_btn_merge">Merge</string>
+    <string name="tp_merge_done">%1$s added, %2$s updated.</string>
+    <string name="tp_merge_skipped">%1$s not added: their satellite is not in this file.</string>
+    <string name="tp_merge_nothing">Nothing new and nothing changed.</string>
+    <string name="tp_no_position">%1$s cannot be matched because its position is not known in your file.</string>
+    <string name="tp_cannot_add">This kind of file does not take new transponders.</string>
+    <string name="tp_services_note">Channels are not changed and nothing is deleted.</string>
+    <string name="tp_pick_title">Choose satellites</string>
+    <string name="tp_sat_row">%1$s, %2$s, %3$s</string>
+    <string name="tp_pick_go">Continue</string>
+    <string name="tp_pick_none">No satellite selected. Select at least one.</string>
+    <string name="tp_selected_sats">Selected satellites: %1$s</string>
+    <string name="filter_test">Test channels</string>
+    <string name="filter_broken">Broken channels</string>
+    <string name="broken_no_pids">No audio and no video</string>
+    <string name="broken_dup_sid">Service ID repeated on the same transponder</string>
+    <string name="broken_empty_tp">On an empty transponder</string>
+    <string name="update_channels">The channel list has been updated</string>
+    <string name="update_satellites">The satellite list has been updated</string>
+    <string name="update_both">The channel list and the satellite list have been updated</string>
+    <string name="update_detail">Version %1$s, dated %2$s. Download it with the \"Download a transponder file\" button.</string>
+    <string name="tp_import_added">%1$s added to the app\'s list.</string>
+    <string name="section_files">Files</string>
+    <string name="section_help">Help</string>
+    <string name="section_settings">Settings</string>
+    <string name="section_view">View</string>
+    <string name="section_edit">Editing</string>
+    <string name="section_names">Names</string>
+    <string name="section_tp">Transponders</string>
+    <string name="section_save">Saving</string>
+    <string name="arabize">Arabize names</string>
+    <string name="arabize_title">Arabize channel names</string>
+    <string name="arabize_dict">Built-in dictionary</string>
+    <string name="arabize_dict_desc">Works without an internet connection.</string>
+    <string name="arabize_online">Online translation</string>
+    <string name="arabize_online_desc">Needs an internet connection, and sends only the names it does not know.</string>
+    <string name="arabize_count">%1$s names will be sent online.</string>
+    <string name="arabize_ask_online">Use online translation?</string>
+    <string name="arabize_start">Start</string>
+    <string name="arabize_running">Arabizing…</string>
+    <string name="arabize_working">Working out the names.</string>
+    <string name="arabize_online_failed">The online translation failed. What the dictionary could translate has been applied, and the rest is unchanged.</string>
+    <string name="arabize_none">There are no Latin names that need Arabizing.</string>
+    <string name="arabize_review">Review the names</string>
+    <string name="arabize_summary">%1$s ready, %2$s without a translation, %3$s not saved because the name is longer than the limit, %4$s edited by hand, %5$s selected.</string>
+    <string name="arabize_toggle">Arabize the names</string>
+    <string name="arabize_none_chosen">No name was selected, so nothing was applied.</string>
+    <string name="arabize_src_dict">Source: dictionary</string>
+    <string name="replace_one_sat">Replacing works when one satellite is shown. Press the satellite button, choose a satellite, then try again.</string>
+    <string name="replace_two">Replace two channels</string>
+    <string name="replace_title">Replace two channels</string>
+    <string name="replace_first_label">Number of the replaced channel</string>
+    <string name="replace_second_label">Number of the replacement channel</string>
+    <string name="replace_at_number">At this number: %1$s</string>
+    <string name="replace_delete">Delete the replaced channel</string>
+    <string name="replace_review_swap">%1$s will take position %2$s, and %3$s will take position %4$s.</string>
+    <string name="replace_review_delete">%1$s will be deleted from position %2$s, %3$s will move from position %4$s to position %2$s, and the numbers of %5$s channels will change.</string>
+    <string name="replace_same_name">Both channels carry the same name.</string>
+    <string name="replace_swapped">The two positions were swapped.</string>
+    <string name="replace_deleted">One channel was deleted, and the numbers of %1$s channels changed.</string>
+    <string name="replace_same_number">The two numbers are the same. Write two different numbers.</string>
+    <string name="replace_no_channel">There is no channel at this number.</string>
+    <string name="dup_button">Duplicate channels</string>
+    <string name="dup_title">Duplicate channels list</string>
+    <string name="dup_hint">Tick two channels: the first will be deleted and the second will take its place. If you do not tick delete, the two swap places.</string>
+    <string name="dup_row">%1$s — position %2$s — %3$s</string>
+    <string name="dup_group">%1$s — %2$s copies</string>
+    <string name="dup_none_file">No duplicate channels in this file.</string>
+    <string name="dup_two_only">Tick two channels only.</string>
+    <string name="undo_button">Undo</string>
+    <string name="undo_done">The last action was undone.</string>
+    <string name="undo_none">There is nothing to undo.</string>
+    <string name="arabize_src_rules">Source: rules</string>
+    <string name="arabize_src_words">Source: word dictionary</string>
+    <string name="arabize_method">Arabization method</string>
+    <string name="arabize_method_words">Words and rules</string>
+    <string name="arabize_method_dict">Dictionary only</string>
+    <string name="arabize_method_rules">Rules only</string>
+    <string name="arabize_method_done">Arabized again with %1$s.</string>
+    <string name="arabize_untranslated">No translation</string>
+    <string name="arabize_shortened">shortened</string>
+    <string name="arabize_edit_title">Edit the Arabic name</string>
+    <string name="arabize_edit_hint">Arabic name</string>
+    <string name="arabize_accept">Apply the selected names and save a new copy</string>
+    <string name="arabize_saved">A new copy was saved: %1$s</string>
+    <string name="arabize_verify_failed">The new copy did not pass the check, and was not saved.</string>
+    <string name="rename_too_long">The name is longer than the device accepts.</string>
+    <string name="rename_limit">The limit is 32 bytes, and an Arabic letter counts as two.</string>
+    <string name="section_sat">Satellites</string>
+    <string name="sat_manage">Manage satellites</string>
+    <string name="sat_manage_hint">Pick a satellite from the list, then the action, then press Run.</string>
+    <string name="sat_action">Action</string>
+    <string name="btn_run">Run</string>
+    <string name="chan_action_now">Action: %1$s</string>
+    <string name="chan_actions_btn">Channel actions</string>
+    <string name="sat_act_up">Move the satellite up one place</string>
+    <string name="sat_act_down">Move the satellite down one place</string>
+    <string name="sat_act_num">Move the satellite to a number</string>
+    <string name="sat_act_rename">Rename the satellite</string>
+    <string name="sat_act_delete">Delete the satellite</string>
+    <string name="sat_moved">%1$s is now at position %2$s.</string>
+    <string name="sat_top">%1$s is already at the top.</string>
+    <string name="sat_bottom">%1$s is already at the bottom.</string>
+    <string name="sat_num_title">Move the satellite to a number</string>
+    <string name="sat_num_ask">Type the new satellite number, from 1 to %1$s, then press OK.</string>
+    <string name="sat_num_hint">Satellite number</string>
+    <string name="sat_num_bad">Type a number from 1 to %1$s.</string>
+    <string name="sat_sel_off">Cleared: %1$s</string>
+    <string name="sat_sel_count">Satellites selected: %1$s</string>
+    <string name="sat_group_ask">%1$s satellites will be moved. Type the satellite number, then press OK.</string>
+    <string name="sat_one_moved">Moved the satellite to satellite number %1$s.</string>
+    <string name="sat_group_moved">Moved the satellites to satellite number %1$s.</string>
+    <string name="sat_group_move">Move the selected to a number</string>
+    <string name="sat_same">The satellite is already in that position.</string>
+    <string name="sat_rename_title">Rename the satellite</string>
+    <string name="sat_rename_hint">Satellite name</string>
+    <string name="sat_rename_done">The satellite is now named %1$s.</string>
+    <string name="sat_del_title">Delete the satellite</string>
+    <string name="sat_del_ask">%1$s will be removed from this file with its transponders and channels, and this cannot be undone after saving. Continue?</string>
+    <string name="sat_del_done">%1$s was removed with its transponders and channels.</string>
+    <string name="sat_no_order">This file does not store a satellite order, so it cannot be changed.</string>
+    <string name="sat_none">This file has no satellites.</string>
+    <string name="sat_pick_first">Pick a satellite first.</string>
+    <string name="sat_element">Element</string>
+    <string name="sat_element_now">Element: %1$s</string>
+    <string name="sat_element_sat">Satellite</string>
+    <string name="sat_element_tp">Transponder</string>
+    <string name="sat_tp_act_edit">Edit the transponder</string>
+    <string name="sat_tp_act_delete">Delete the transponder</string>
+    <string name="sat_tp_edit_title">Edit the transponder</string>
+    <string name="sat_tp_edit_ask">Type the frequency and the symbol rate, then press OK.</string>
+    <string name="sat_tp_freq_hint">Frequency</string>
+    <string name="sat_tp_sr_hint">Symbol rate</string>
+    <string name="sat_tp_edit_done">Transponder %1$s was updated.</string>
+    <string name="sat_tp_del_title">Delete the transponder</string>
+    <string name="sat_tp_del_ask">Transponder %1$s will be removed from this file with its channels, and this cannot be undone after saving. Continue?</string>
+    <string name="sat_tp_del_done">Transponder %1$s was removed with its channels.</string>
+    <string name="sat_tp_bad">Type a correct frequency and symbol rate.</string>
+    <string name="sat_tp_no_edit">This file does not store transponder edits.</string>
+    <string name="sat_pick_tp_first">Pick a transponder first.</string>
+    <string name="section_channels">Manage channels</string>
+    <string name="section_fav">Manage favourites</string>
+    <string name="btn_fav_manage">Manage favourites</string>
+    <string name="section_file">File</string>
+    <string name="btn_file_menu">File</string>
+    <string name="btn_settings">Settings</string>
+    <string name="tp_manage_title">Manage transponders</string>
+    <string name="tp_pick">Transponder</string>
+    <string name="tp_action">Action</string>
+    <string name="tp_action_edit">Edit a transponder</string>
+    <string name="tp_action_delete">Delete a transponder</string>
+    <string name="tp_action_add">Add a transponder</string>
+    <string name="tp_freq_hint">Frequency in MHz</string>
+    <string name="tp_sr_hint">Symbol rate</string>
+    <string name="tp_pol">Polarity</string>
+    <string name="tp_pol_h">Horizontal H</string>
+    <string name="tp_pol_v">Vertical V</string>
+    <string name="tp_edit_title">Edit the transponder</string>
+    <string name="tp_edit_done">The transponder is now %1$s at %2$s.</string>
+    <string name="tp_edit_same">The frequency and the symbol rate are unchanged.</string>
+    <string name="tp_bad">The frequency or the symbol rate is not valid.</string>
+    <string name="tp_delete_title">Delete the transponder</string>
+    <string name="tp_delete_message">Transponder %1$s holds %2$s channels, and deleting it deletes them too.</string>
+    <string name="tp_delete_message_empty">Transponder %1$s holds no channels.</string>
+    <string name="tp_delete_done">The transponder was deleted.</string>
+    <string name="tp_delete_done_count">The transponder was deleted with its channels: %1$s.</string>
+    <string name="tp_add_title">Add a transponder</string>
+    <string name="tp_add_done">Transponder %1$s at %2$s was added, with no channels yet.</string>
+    <string name="tp_add_dup">That transponder already exists on this satellite.</string>
+    <string name="tp_none">This satellite has no transponders.</string>
+    <string name="tp_channel_count">%1$s channels</string>
+    <string name="tp_no_channels">no channels</string>
+    <string name="btn_tg_join">Join the group and the channel</string>
+    <string name="tg_group">Join the group of satellite devices compatible with Android screen readers on Telegram</string>
+    <string name="tg_channel">Join the channel of satellite devices compatible with Android screen readers on Telegram</string>
+    <string name="tg_name_note">Write your real name when you ask to join the group.</string>
+    <!-- 4.4: the gate shown when a file holds channels on more than one satellite. -->
+    <string name="sat_gate_hint">This file has %1$s satellites. Choose the one you are working on, then press Run.</string>
+    <string name="sat_gate_row">%1$s, %2$s, %3$s channels, %4$s radio</string>
+    <string name="sat_gate_row_tv">%1$s, %2$s, %3$s channels</string>
+    <string name="sat_gate_plain">%1$s, %2$s channels, %3$s radio</string>
+    <string name="sat_gate_plain_tv">%1$s, %2$s channels</string>
+    <string name="sat_gate_all">All satellites, channels: %1$s</string>
+    <string name="sat_gate_done">Satellite: %1$s. Channels: %2$s.</string>
+    <string name="sat_fallback">Moved to %1$s, which holds %2$s channels.</string>
+    <string name="btn_confirm">Confirm</string>
+    <string name="opened_chl">A CHL channel file is open.</string>
+    <string name="chl_read_only">This format is read-only and cannot be saved.</string>
+    <string name="long_title">Names longer than the limit</string>
+    <string name="long_all">Save the first suggestion for every name</string>
+    <string name="long_empty">No names are longer than the limit.</string>
+    <string name="long_over">The name is %1$s bytes, the limit is %2$s bytes, which is %3$s bytes over.</string>
+    <string name="long_save">Save</string>
+    <string name="long_skip">Skip</string>
+    <string name="long_done">%1$s saved, %2$s skipped and left on their old names.</string>
+    <string name="long_none">No suggestion for this name, so it keeps its old one.</string>
+    <string name="long_entry">Suggestions for longer names (%1$s)</string>
+    <string name="no_save">Do not save</string>
+    <string name="sat_act_move">Move</string>
+    <string name="sat_nothing_here">This file keeps neither satellites nor transponders, so there is nothing to change here.</string>
+    <string name="act_unavailable">This action is not available for the open channel file.</string>
+
+    <string name="btn_files">Files</string>
+    <string name="files_title">Files</string>
+    <string name="saved_title">Saved files</string>
+    <string name="saved_count">Saved files: %1$s of %2$s.</string>
+    <string name="saved_empty">No saved files. Every file you open is copied here, the last ten are kept, and the oldest goes when the eleventh arrives.</string>
+    <string name="saved_full_note">The list was full, so the oldest saved file was deleted.</string>
+    <string name="row_actions">Actions</string>
+    <string name="act_restore">Restore</string>
+    <string name="act_rename">Rename</string>
+    <string name="act_delete">Delete</string>
+    <string name="restore_all">Restore files</string>
+    <string name="restore_all_msg">%1$s files will be restored to the folder you choose. Do you want to continue?</string>
+    <string name="restore_btn">Restore</string>
+    <string name="sf_rename_title">Rename file</string>
+    <string name="rename_save">Save with the new name</string>
+    <string name="sf_rename_empty">Type a name for the file.</string>
+    <string name="rename_failed">The file could not be renamed.</string>
+    <string name="delete_file_title">Delete file</string>
+    <string name="delete_saved_msg">Delete the saved file? This cannot be undone.</string>
+    <string name="restore_done_one">The file was restored to the chosen folder.</string>
+    <string name="restore_done_many">%1$s files were restored to the chosen folder.</string>
+    <string name="sf_restore_failed">The files could not be restored.</string>
+    <string name="saved_deleted">The saved file was deleted.</string>
+    <string name="saved_renamed">The file was renamed.</string>
+    <string name="ampm_am">AM</string>
+    <string name="ampm_pm">PM</string>
+    <string name="date_comma">,</string>
+    <string name="size_b">B</string>
+    <string name="size_kb">KB</string>
+    <string name="size_mb">MB</string>
+    <string-array name="months">
+        <item>January</item><item>February</item><item>March</item><item>April</item>
+        <item>May</item><item>June</item><item>July</item><item>August</item>
+        <item>September</item><item>October</item><item>November</item><item>December</item>
+    </string-array>
+
+    <string name="btn_backup_all">Program backup</string>
+    <string name="btn_restore_backup">Restore backups</string>
+    <string name="bk_title">Backup</string>
+    <string name="bk_all">A backup of the whole program: settings and saved files</string>
+    <string name="bk_files">A backup of the saved files only</string>
+    <string name="bk_working">Creating the backup.</string>
+    <string name="bk_done">Backup saved in the Downloads folder: %1$s</string>
+    <string name="bk_failed">Could not create the backup.</string>
+    <string name="bk_empty">There are no saved files to back up.</string>
+    <string name="bk_warn">Before uninstalling the program make a backup, because the saved files are deleted with it.</string>
+    <string name="rs_title">Restore backups</string>
+    <string name="rs_ask">Do you want to restore a backup?</string>
+    <string name="rs_pick">Choose the backup file</string>
+    <string name="rs_later">Not now</string>
+    <string name="rs_not_backup">This file is not a backup of Channel Editor.</string>
+    <string name="rs_working">Restoring the backup.</string>
+    <string name="rs_done_all">Backup restored: the settings and %1$s saved files.</string>
+    <string name="rs_done_files">Restored %1$s saved files.</string>
+    <string name="rs_failed">Could not restore the backup.</string>
+    <string name="rs_empty">The backup is empty.</string>
+    <string name="rs_replace_warn">The saved files and current settings will be replaced with what the backup holds. Do you want to continue?</string>
+
+    <string name="btn_backup_restore">Backup and restore</string>
+    <string name="bk_item_settings">Back up the settings</string>
+    <string name="bk_item_all">Back up the whole program</string>
+    <string name="bk_item_files">Back up the saved files</string>
+    <string name="bk_item_restore">Restore a backup</string>
+    <string name="rs_done_settings">The settings were restored.</string>
+    <string name="bk_where">Backups are saved in the Downloads folder, inside a ChannelEditor folder, and restored from there.</string>
+    <string name="rs_choose">Choose a backup</string>
+    <string name="rs_list_title">Existing backups</string>
+    <string name="rs_list_empty">There are no backups in the Downloads folder.</string>
+    <string name="rs_unsupported">This backup was created by a different version of the program and cannot be restored.</string>
+    <string name="rs_type_settings">Settings</string>
+    <string name="rs_type_all">Whole program</string>
+    <string name="rs_type_files">Saved files</string>
+    <string name="bk_fallback">The backup could not be saved in the Downloads folder, so it was saved in the program folder: %1$s</string>
+</resources>

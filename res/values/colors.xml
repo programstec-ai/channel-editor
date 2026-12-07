@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#181C20</color>
+    <color name="page_top">#1B2B35</color>
+    <color name="page_bottom">#111923</color>
+    <color name="bar">#151D26</color>
+    <color name="surface">#1C2632</color>
+    <color name="outline">#46586C</color>
+    <color name="button">#243040</color>
+    <color name="button_pressed">#2E3D50</color>
+    <color name="accent">#A7C9B4</color>
+    <color name="on_accent">#111923</color>
+    <color name="heading">#F3B563</color>
+    <color name="text_main">#EFF3F4</color>
+    <color name="text_hint">#BEC9CC</color>
+</resources>

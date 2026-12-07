@@ -1,0 +1,24 @@
+source	files_or_pages	carrying_padding	padded_names	stripped_names	usable_matches	added	note
+MediaFire E-Magic Hero V3 (Sabri folder)	4	2	1613	1613	166	19+4	Messiah AR 826 of 5761, Muslim AR 787 of 5762; AR/EN pair by row id
+MediaFire public zip "ملف قنوات نايل سات"	12	0	0	0	0	0	SDX/udf/bins, Latin names or 16-bit values mistaken for tatweel
+MediaFire StarNet Snap GX (yoo7 thread t318)	4	0	0	0	0	0	AR/EN .sdx pairs, Latin only inside
+yoo7 + ahlamountada file threads	8 threads	0	0	0	0	0	most files behind login; 2 public links, both .sdx Latin only
+archive.org	131 items	0	8 pairs (7 unique)	8	0	0	29565 raw pairs extracted, no match
+iptv-org channel index	1	0	3 pairs (2 unique)	3	83	2	83 matches after tatweel-aware matching
+Arabic Wikipedia (ar)	2100 pages	0	0	0	11	0	210 pairs via langlinks, all dictionary-covered
+Telegram public previews	6 channels	0	0	0	0	0	21 raw pairs, no matches
+YouTube channel search	20 searches	0	0	0	0	0	6 pairs, all unrelated channels
+KingOfSat (en tables)	pages	0	0	0	0	0	no Arabic on the pages at all
+FlySat	0	0	0	0	0	0	site closed, farewell page only
+MediaFire search page	0	0	0	0	0	0	bot-walled (404/CRAWL_NOT_FOUND); folder + file API works
+luluuh2 blog zip (GX6605 HD DatabaseV66.05)	1	0	0	0	0	0	GX/SDX family, Latin only inside
+malekeldish + sat4dvb pages	2 pages	0	0	0	0	0	malekeldish gave 2 links (GX pack), sat4dvb gave none
+Drive ملفات القنوات: AR_متحرك.chl (JSON)	1	1	797	797	0	0	3883 channels, 847 Arabic names, app cannot open .chl
+Drive ملفات القنوات: AR_ثابت.chl + EN_ثابت.chl	2	2	789	789	15	1	1092/1071 channels; AR/EN pair by TPIndex+SID gives 759 pairs, 200 in his file
+Drive ملفات القنوات: ALFARIS(3107).chl	1	0	0	0	0	0	3354 channels, Latin only
+Drive ملفات القنوات: channel_list.xml	1	1	913	913	0	0	4117 channels, 916 Arabic; app opens it as XML box
+Drive ملفات القنوات: 4 x توين 4000 .db	4	4	4085	4085	43	0	AR-only; joined to his file by freq+SID, names carry digits/Latin inside
+Sunplus AR/EN pair: sat-301 blog DK 1506-1507 (31-12-2023) + on500 blog Sunplus (01-11-2023)	2	2	617	617	108	108	3 db15 files per side; paired by TP+SID: 2263 pairs, 231 candidates, 108 added
+MediaFire Sunplus AR set, mobiisat.com label ملفات القنوات (1506T/1506F/1507G family, 2024)	19	12	1276	1276	3068	137	12 of 19 read as db15 (ISO-8859-6); 7 are a newer db15S variant with country/language tables that does not parse; joined by freq+SID to Sunplus EN lists from sat-301/on500
+MediaFire Sunplus DK AR/EN pair, Islamic + Christian (mobiisat.com)	4	4	940	940	317	79	AR/EN joined by freq+SID, both sides db15 ISO-8859-6; 4G/Dream/Beirut/Shoof/Sky families
+MediaFire Sunplus 90% AR/EN db15 pair (AR-90%AS + EN-90%AS-)	2	1	331	331	1220	153	both sides db15S 36/36/92, 1317 names each, aligned by channel order with freq+SID; 184 raw pairs, 174 kept after dropping two mislabelled Libya channels, one wrong STERK pairing, duplicates and HD/SD suffixes; 21 of the 174 repeat a Latin key the dictionary already had, so 153 rows added

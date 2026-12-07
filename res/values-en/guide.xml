@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="guide_titles">
+        <item>What the program is</item>
+        <item>The channel file and the settings file</item>
+        <item>Supported receivers</item>
+        <item>Before you start</item>
+        <item>The bottom bar</item>
+        <item>The start screen</item>
+        <item>The channels screen</item>
+        <item>The view and the filtering</item>
+        <item>Selecting channels</item>
+        <item>The staging list</item>
+        <item>Channel actions</item>
+        <item>Scan encrypted</item>
+        <item>Search</item>
+        <item>The satellites screen</item>
+        <item>The favourites screen</item>
+        <item>The file screen</item>
+        <item>Downloading transponders</item>
+        <item>The backup copy</item>
+        <item>Arabizing names</item>
+        <item>Settings</item>
+        <item>With a screen reader</item>
+        <item>What the program does not do</item>
+    </string-array>
+    <string-array name="guide_bodies">
+        <item>An Android program for arranging the channels of a satellite receiver from the phone directly, without a computer. You open the channel file, arrange the channels, satellites and transponders, save the file, then put it back on the receiver. It runs on Android 7 and later, and works without internet except in two places named in this guide.</item>
+        <item>The channel file holds the channel names, their order, their transponders and their satellites. The settings file holds the receiver settings. The program knows the kind of file from its content, not from its name, so an unusual name still opens.</item>
+        <item>The receivers it opens: iCon Iron Pro, with the channel file nsvc and the settings file ngz. Hello Box 8 with the settings file presetdata. The Magic Lantern T21 Pro Max. Hero V3, StarNet 4000 Twin Plus and StarNet 5000. Sun Plus DK, Tiger and Qviart with the db15 file. Enigma2 with the lamedb text file.
+        Full flash images are refused and not opened, because writing them may stop the receiver.</item>
+        <item>Move the channel file from the receiver to the phone storage with a USB drive or by whatever way you use. The program does not read from the receiver and does not write to it.</item>
+        <item>At the bottom of every screen there are five buttons in this order: Channels, Satellites, Favourites, File, Settings. Each button takes you to its screen. On the start screen none of them is selected, so if you press one before opening a file you hear: open a file first.</item>
+        <item>At the top is the program name, then the version number, then the guiding line: open a channel file or a settings file from a supported receiver to start. Then the Add a file button and the Last file button. Add a file shows the files on the phone to choose from, and Last file opens the last file you opened, and says so if there is no earlier file.
+        After the choice the program says the kind of file it opened, then the satellite it started on, which is the satellite carrying the most channels, then the number of channels in the view in front of you.
+        Below the two buttons is the Join the group and the channel button. It opens a screen with the two join buttons, one for the group and one for the channel, with a note to write your real name when asking to join.</item>
+        <item>This screen is the heart of the program, and it holds everything about the channels of the file.
+        Opening a file: when the file holds channels on more than one satellite, the program starts with the satellite page, listing the satellites that hold channels and how many each one holds. Choose the satellite, then press Confirm, and only its channels appear. Cancel closes the file and returns to the first screen.
+        From top to bottom: the screen title, then the two list buttons, the channel list and the staging list, then the satellite button and the transponder button, then the status line, then the list itself, then the search by name button and the search by channel number button, then a row with the view, the channel actions and run, then a row with arabize names, scan encrypted and select all.
+        The list shows five rows and the rest is scrolled. Each row is read like this: the channel number, then its name, then open or encrypted, then high definition if it is, then locked or skipped if it is. Rows of the staging list also show that they are in the staging list.
+        Swiping right and left with the finger moves you between the two lists.</item>
+        <item>The view button opens a list of twelve choices: all television channels, all radio channels, open television channels, encrypted television channels, open radio channels, encrypted radio channels, channels of a satellite on television, channels of a satellite on radio, channels of a transponder on television, channels of a transponder on radio, test channels, broken channels.
+        In the satellite view a satellite button appears to choose one satellite or all satellites. In the transponder view a transponder button appears to choose a transponder from the transponders of the satellite. After every choice the program says the name of the view and the number of channels in it.</item>
+        <item>One press on a channel adds it to the staging list, and the program says: added to the staging list, then the channel name, then the number of channels in the staging list. In the staging list a press on the channel puts it back into the channel list.
+        A quick double press opens the quick menu: rename, favourite, move, delete.
+        A long press on a channel opens the channel number box to move it alone.
+        The select all button selects everything in the view and takes you to the staging list, and then changes to deselect all.
+        The numbers you type on the list take you to a channel number, and they are gathered for a moment until you reach the number you want.</item>
+        <item>It is the list where you gather channels before working on them. Nothing in the file changes just by selecting. All actions work only on the channels of the staging list that are in the current view.</item>
+        <item>You choose the action from the channel actions button, then press run. The actions: move, delete, rename, favourite, lock, skip.
+        Move: it opens the channel number box, so type the channel number in the current view and then OK. You can type a channel name instead of the number, and the channels move before it.
+        Delete: it first asks how many channels it will delete, then deletes after OK.
+        Rename: a box for the new name, and if the name is longer than the limit the file accepts it tells you the limit.
+        Favourite: it shows the favourite groups to choose one.
+        Lock: it locks the channels of the staging list after asking, and if they were locked it unlocks them.
+        Skip: in the same way it skips the channels of the staging list or cancels their skip. Replacing two channels: you write the number of the replaced channel and the number of the replacement channel, and each channel\'s name shows under its number. If you do not tick delete the replaced channel, the two channels swap their places. If you tick it, the replaced channel is deleted and the replacement moves into its place, and the numbers after it change. Writing stays in the working copy until you save. The duplicate channels list gathers the channels that carry the same name in the file, shows the number of each one rather than its place in the list, with its satellite. You tick two channels: the first is deleted and the second moves into its place if you tick delete, otherwise the two swap places. Undo takes back the last action in the working copy before saving.</item>
+        <item>It counts the encrypted channels in the current view, and asks before deleting them.</item>
+        <item>Search by name: one box, and the list behind it narrows with every letter, and it says the number of channels. If you type a number it goes to that channel number. Search by channel number: a box for numbers only that takes you to the number with every digit you type. Closing the box returns you to the list at the row you reached. The search button becomes clear search after you search.</item>
+        <item>It has one element or one transponder, then an action, then run.
+        The element button chooses the satellite or the transponder. The list shows the satellites with their numbers and positions, or the transponders of the satellite. A press on a satellite selects it and announces the number selected, and a second press cancels its selection. A long press on a satellite opens the satellite number box to move it alone.
+        The actions on a satellite: raise the satellite one place, lower the satellite one place, move the satellite to a number, rename the satellite, delete the satellite. The move selected to a number button moves all selected satellites to one place.
+        The actions on a transponder: edit transponder and delete transponder.
+        Edit transponder opens a box with the frequency, the polarity horizontal H or vertical V, and the symbol rate, and it saves all three together.
+        Delete transponder deletes its channels and renumbers the transponders that remain with no gap, and it asks before that.
+        Deleting a satellite deletes its transponders and its channels with it, and it asks before that.</item>
+        <item>The favourites button opens a list holding the favourite groups and the channels of a group. The favourite groups appear if the file stores their names and order, and in them are raise, lower, move to a number, rename and new group. The group channels show the channels of a group you choose.</item>
+        <item>It has nine buttons in this order: open file, import transponder file, download transponder file, merge transponders, manage transponders, save, save as, share the file, restore original.
+        Open file: another file from the phone, and if there are unsaved changes it asks before opening.
+        Import transponder file: a transponder file from the phone.
+        Download transponder file: it brings a new transponder list, and the detail is in the transponder download section.
+        Merge transponders: it shows the new, the changed, and what is in your file and not in the list, then merge.
+        Manage transponders: it has a transponder button, then an action button, then run.
+        The action button shows edit transponder, delete transponder or add transponder. Edit transponder opens a box with three fields: the frequency, the polarity horizontal H or vertical V, and the symbol rate, and all three are saved together. If you have not chosen a transponder, the program takes the first transponder of the satellite.
+        Add transponder opens the same box straight away, with no run button.
+        Delete transponder deletes its channels with it and then renumbers the transponders that remain with no gap, and it asks before deleting.
+        Save: it writes the changes into the same file you opened, and nothing is written into your file before this button. After saving from the file screen it shows the share the file button.
+        Save as: it writes a copy into a new file with a name you choose.
+        Share the file: it hands the file to another app on the phone, such as WhatsApp or mail.
+        Restore original: it returns the file to the copy stored inside it, and it asks before that.</item>
+        <item>Download transponder file brings a new transponder list into the program, and does not change your channels by itself.
+        The first source is the Channel Editor list, which is the program\'s list: a transponder list we review every week, and today it holds 81 satellites and 2,319 transponders.
+        It is reviewed every week, and nothing in it changes unless a transponder is added, corrected or deleted.
+        If it has changed the program tells you once when it opens, with the version number and the date.
+        The second source is a public site, the kingofsat site, one page for each satellite.
+        The program takes from it only the numbers that look like a frequency with a symbol rate and a polarisation, and leaves the rest.
+        The steps: you choose the source, and if you chose the public site you choose the satellite, then the destination, in the program only or save a file on the phone, then download.
+        After the download a satellite page appears, none of them chosen: you mark what you want, then Continue, and the merge is worked out on the chosen ones only.
+        After the download it says the date of the list and its source and the number of transponders, then the merge window appears.
+        The merge window says how many transponders are new, how many are changed, and how many are in your file and not in the list.
+        The merge only adds the new and corrects the changed, and deletes nothing, and does not touch a channel by its name or by its order.
+        Nothing is written into your file from the download or from the merge, and your file changes only when you press save afterwards.
+        If the phone is not connected to the internet it says the download failed, and your file stays as it is.</item>
+        <item>When you open any file the program takes a copy of it and keeps it inside its own space on the phone, not beside your file and not in a folder you see. The name of the copy is the name of your file. You do not see it in the file manager, it is not sent anywhere, and it is deleted if you delete the program data or remove the program.
+        There is one copy for each file name, and no new copy is added with every save. If the switch is on, the copy is replaced before every save with the state of the file before the save, and if it is off the copy stays as it was first taken. Restore original returns to this copy.
+        The switch is on by default, and can be turned off from the settings.</item>
+        <item>A screen showing the Latin channel names, and each name has a check box. The built-in dictionary works without internet. The online translation is optional, and only unknown names are sent. The top line counts for you: how many names are ready, how many have no translation, how many are shortened, how many you changed by hand, and how many are selected. The apply selected and save a new copy button saves a new copy with a name carrying today\'s date, and the original file is not touched. At the top of the screen is the arabization method box, with three methods: words and rules, which is the default, dictionary only, and rules only. Choose, then Run, and the list is worked out again with the chosen method, and your choice is kept.</item>
+        <item>Language: Arabic, English or French, and if there are unsaved changes it asks before changing the language.
+        Font size: small, normal, large, very large.
+        Arabic numerals: on or off, and it applies to every number in the program.
+        Backup before saving: on or off.
+        About: an introduction to the program and the version, with the supported receivers button and the release notes button. The release notes page appears once after every update.</item>
+        <item>Every result appears on the status line on the screen, and is read aloud after a short moment so the reader finishes the row it is reading. The buttons and boxes all have their names. The text boxes open the keyboard when they appear and when they are touched.</item>
+        <item>It does not connect to the receiver, does not read from it and does not write to it, so you move the file yourself.
+        It does not play the channels and does not show their picture.
+        It does not open full flash images.
+        It does not save automatically.
+        Some kinds of file do not keep the order of the satellites, or do not accept editing transponders or adding a transponder, or do not store the names of the favourite groups, and the program says so when you try.
+        It does not use the internet except in downloading the transponder file, and in the online translation if you choose it.</item>
+    </string-array>
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:fitsSystemWindows="true"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp">
+    <TextView
+        android:id="@+id/screenTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/heading"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:maxLines="2"
+        android:ellipsize="none"
+        android:paddingBottom="6dp" />
+
+
+    <!-- Everything that may grow with the font lives here, and it gives way so that
+         the bar at the bottom is always on screen. -->
+    <LinearLayout
+        android:id="@+id/content"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button android:id="@+id/tabList" style="@style/AppButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:minHeight="46dp" android:text="@string/tab_list" android:textSize="15sp" />
+            <Button android:id="@+id/tabMoved" style="@style/AppButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:minHeight="46dp" android:text="@string/tab_moved" android:textSize="15sp" />
+        </LinearLayout>
+
+        <Button android:id="@+id/btnSat" style="@style/AppButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="46dp" android:textSize="15sp" android:visibility="gone" />
+        <Button android:id="@+id/btnTp" style="@style/AppButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="46dp" android:textSize="15sp" android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/status"
+            android:textColor="@color/text_hint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:textSize="15sp" />
+
+        <com.programstec.channeleditor.ChannelListView
+            android:id="@+id/list"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:minHeight="60dp"
+            android:divider="@color/outline"
+            android:background="@drawable/bg_card"
+            android:dividerHeight="1dp" />
+
+        <Button android:id="@+id/btnMenu" style="@style/AppButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="46dp" android:text="@string/actions_btn" android:textSize="15sp" />
+    </LinearLayout>
+
+    <include layout="@layout/section_bar" />
+</LinearLayout>

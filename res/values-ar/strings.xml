@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- الاسم تحت الأيقونة على جهاز عربي. عنوان البرنامج من داخله في values/ -->
+    <string name="app_name">محرر القنوات</string>
+</resources>

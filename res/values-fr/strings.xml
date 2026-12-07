@@ -1,0 +1,620 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Channel Editor</string>
+    <string name="app_title_full">Satellite Devices — Channel Editor</string>
+
+    <string name="main_hint">Ouvrez un fichier de chaînes ou de réglages d\'un récepteur pris en charge pour commencer.</string>
+    <string name="btn_open">Ouvrir un fichier</string>
+    <string name="btn_add_file">Ajouter un fichier</string>
+    <string name="btn_last">Dernier fichier</string>
+    <string name="btn_about">À propos</string>
+    <string name="btn_lang">Langue</string>
+    <string name="btn_font_size">Taille du texte</string>
+    <string name="font_now">Taille du texte : %1$s</string>
+    <string name="font_small">Petite</string>
+    <string name="font_normal">Normale</string>
+    <string name="font_large">Grande</string>
+    <string name="font_xlarge">Très grande</string>
+    <string name="btn_digits">Chiffres arabes indiens</string>
+    <string name="digits_now">Chiffres arabes indiens : %1$s</string>
+    <string name="digits_on">activés</string>
+    <string name="digits_off">désactivés</string>
+    <string name="digits_done">Chiffres arabes indiens : %1$s.</string>
+    <string name="btn_backup">Copie de sécurité avant l\'enregistrement</string>
+    <string name="backup_now">Copie de sécurité avant l\'enregistrement : %1$s</string>
+    <string name="backup_done">Copie de sécurité avant l\'enregistrement : %1$s.</string>
+    <string name="jump_none">Aucune chaîne avec ce numéro.</string>
+    <string name="btn_search">Rechercher par nom</string>
+    <string name="search_hint">Nom de la chaîne</string>
+    <string name="btn_search_num">Rechercher par numéro de chaîne</string>
+    <string name="search_num_hint">Numéro de chaîne</string>
+    <string name="search_none">Aucune chaîne avec ce nom.</string>
+    <string name="search_clear">Effacer la recherche</string>
+    <string name="progress_percent">Progression : %1$s %%</string>
+    <string name="progress_done">Terminé.</string>
+    <string name="sel_status">Sélectionnées : %1$s sur %2$s</string>
+    <string name="lang_title">Langue</string>
+    <string name="save_before_lang">Vous avez des modifications non enregistrées. Enregistrez-les d\'abord pour ne pas les perdre en changeant de langue.</string>
+    <string name="about_text">Satellite Devices — Channel Editor.\nOuvre le fichier de chaînes (nsvc) et le fichier de réglages (ngz) du récepteur iCon Iron Pro, et le fichier de réglages (presetdata) du Hello Box 8, la liste de chaînes du Magic Lantern T21 Pro Max, et les listes de chaînes des Hero V3, StarNet 4000 Twin Plus et StarNet 5000, et le fichier de chaînes CHL des récepteurs Bego, enregistré après modification, et prendra en charge d\'autres récepteurs dans les versions suivantes.\nPar Sabri Salman.</string>
+    <string name="picker_title">Choisissez le fichier de chaînes ou le fichier de réglages</string>
+    <string name="opening">Ouverture du fichier…</string>
+    <string name="opened_nsvc">Fichier de chaînes ouvert.</string>
+    <string name="opened_ngz">Fichier de réglages ouvert.</string>
+    <string name="opened_hb8">Fichier de réglages Hello Box 8 ouvert.</string>
+    <string name="opened_xml">Liste de chaînes Magic Lantern T21 Pro Max ouverte.</string>
+    <string name="opened_sqlbox">Liste de chaînes Hero V3, StarNet 4000 Twin Plus ou StarNet 5000 ouverte.</string>
+    <string name="version_label">Version %1$s</string>
+    <string name="open_failed">Impossible d\'ouvrir le fichier. Vérifiez qu\'il s\'agit bien d\'un fichier de chaînes ou de réglages valide.</string>
+    <string name="open_started">Ouverture du fichier.</string>
+    <string name="no_last_file">Aucun fichier précédent.</string>
+
+    <string name="channels_title">Chaînes</string>
+    <string name="tab_sec_channels">Chaînes</string>
+    <string name="tab_sec_sat">Satellites</string>
+    <string name="tab_sec_fav">Favoris</string>
+    <string name="tab_sec_file">Fichier</string>
+    <string name="tab_sec_settings">Paramètres</string>
+    <string name="need_open_first">Ouvrez d\'abord un fichier.</string>
+    <string name="tab_list">Liste des chaînes</string>
+    <string name="tab_moved">Liste de déplacement</string>
+    <string name="view_label">Vue : %1$s</string>
+    <string name="sat_btn_plain">%1$s</string>
+    <string name="sat_btn_pos">%1$s, %2$s</string>
+    <string name="sat_east">E</string>
+    <string name="sat_west">O</string>
+    <string name="tp_label">Transpondeur : %1$s</string>
+    <string name="view_tv_all">Toutes les chaînes TV</string>
+    <string name="view_radio_all">Toutes les chaînes radio</string>
+    <string name="view_tv_free">Chaînes TV en clair</string>
+    <string name="view_tv_enc">Chaînes TV cryptées</string>
+    <string name="view_radio_free">Chaînes radio en clair</string>
+    <string name="view_radio_enc">Chaînes radio cryptées</string>
+    <string name="view_sat_tv">Chaînes d\'un satellite, TV</string>
+    <string name="view_sat_radio">Chaînes d\'un satellite, radio</string>
+    <string name="view_tp_tv">Chaînes d\'un transpondeur, TV</string>
+    <string name="view_tp_radio">Chaînes d\'un transpondeur, radio</string>
+    <string name="choose_view">Choisissez la vue</string>
+    <string name="choose_sat">Choisissez le satellite</string>
+    <string name="choose_tp">Choisissez le transpondeur</string>
+    <string name="no_satellites">Aucun satellite dans ce fichier.</string>
+    <string name="no_transponders">Aucun transpondeur pour ce satellite.</string>
+    <string name="count_channels">Chaînes : %1$s</string>
+    <string name="empty_list">Aucune chaîne dans cette vue.</string>
+    <string name="empty_moved">Aucune chaîne dans la liste de déplacement.</string>
+
+    <string name="state_free">en clair</string>
+    <string name="state_enc">cryptée</string>
+    <string name="state_hd">HD</string>
+    <string name="state_sel">dans la liste de déplacement</string>
+    <string name="sel_on">Ajoutée à la liste de déplacement : %1$s</string>
+    <string name="sel_off">De retour dans la liste des chaînes : %1$s</string>
+    <string name="sel_count">Chaînes dans la liste de déplacement : %1$s</string>
+    <string name="sel_all">Tout sélectionner</string>
+    <string name="sel_none">Effacer la sélection</string>
+    <string name="sel_all_done">Tout sélectionné : %1$s chaînes.</string>
+    <string name="sel_none_done">Sélection effacée : %1$s chaînes.</string>
+    <string name="sel_all_empty">Aucune chaîne dans cette vue.</string>
+
+    <string name="btn_move">Déplacer</string>
+    <string name="btn_delete">Supprimer</string>
+    <string name="btn_rename">Renommer</string>
+    <string name="btn_favorite">Favori</string>
+    <string name="btn_lock">Verrouiller</string>
+    <string name="btn_skip">Ignorer</string>
+    <string name="state_locked">verrouillée</string>
+    <string name="state_skipped">ignorée</string>
+    <string name="lock_none">La liste de déplacement est vide.</string>
+    <string name="lock_title">Verrouiller les chaînes</string>
+    <string name="lock_message">Verrouiller les chaînes de la liste de déplacement ? Il y en a %1$s.</string>
+    <string name="btn_unlock">Déverrouiller</string>
+    <string name="unlock_title">Déverrouiller les chaînes</string>
+    <string name="unlock_message">Déverrouiller les chaînes de la liste de déplacement ? Il y en a %1$s.</string>
+    <string name="skip_title">Ignorer les chaînes</string>
+    <string name="skip_message">Ignorer les chaînes de la liste de déplacement ? Il y en a %1$s.</string>
+    <string name="btn_unskip">Ne plus ignorer</string>
+    <string name="unskip_title">Ne plus ignorer les chaînes</string>
+    <string name="unskip_message">Ne plus ignorer les chaînes de la liste de déplacement ? Il y en a %1$s.</string>
+    <string name="skip_none">La liste de déplacement est vide.</string>
+    <string name="lock_set">%1$s chaînes verrouillées.</string>
+    <string name="lock_set_one">Une chaîne verrouillée.</string>
+    <string name="lock_clear">Verrou retiré de %1$s chaînes.</string>
+    <string name="lock_clear_one">Verrou retiré d\'une chaîne.</string>
+    <string name="skip_set">%1$s chaînes marquées comme ignorées.</string>
+    <string name="skip_set_one">Une chaîne marquée comme ignorée.</string>
+    <string name="skip_clear">Marque d\'ignorance retirée de %1$s chaînes.</string>
+    <string name="skip_clear_one">Marque d\'ignorance retirée d\'une chaîne.</string>
+    <string name="btn_scan">Vérifier les cryptées</string>
+    <string name="btn_save">Enregistrer</string>
+    <string name="btn_view">Affichage</string>
+    <string name="btn_save_as">Enregistrer sous</string>
+    <string name="btn_share">Partager le fichier</string>
+    <string name="share_failed">Impossible de préparer le fichier pour le partage.</string>
+    <string name="share_none">Aucune application du téléphone ne peut recevoir le fichier.</string>
+    <string name="save_as_done">Enregistré dans un nouveau fichier : %1$s</string>
+    <string name="save_as_failed">Impossible d\'enregistrer dans le nouveau fichier.</string>
+    <string name="stored_files_restore_btn">Restaurer vers le stockage du téléphone ou un stockage externe</string>
+    <string name="stored_files_warning">Les fichiers enregistrés dans l\'application sont supprimés lorsque l\'application est retirée de l\'appareil. Pour les conserver, restaurez-les vers le stockage du téléphone ou un stockage externe.</string>
+    <string name="overwrite_title">Le fichier existe</string>
+    <string name="overwrite_message">Ce fichier existe déjà. Le remplacer ?</string>
+
+    <string name="move_title">Déplacer les chaînes</string>
+    <string name="move_message">Déplacement de %1$s chaînes. Tapez le numéro de chaîne, puis appuyez sur OK.</string>
+    <string name="move_hint">Numéro de chaîne</string>
+    <string name="move_none">La liste de déplacement est vide. Sélectionnez d\'abord des chaînes.</string>
+    <string name="move_bad">Tapez un numéro valide.</string>
+    <string name="move_notfound">Aucune chaîne ne porte ce nom.</string>
+    <string name="move_done">%1$s chaînes déplacées vers la chaîne numéro %2$s.</string>
+    <string name="move_one_done">Chaîne déplacée vers la chaîne numéro %1$s.</string>
+    <string name="move_same">Les chaînes sont déjà à cet endroit.</string>
+
+    <string name="delete_title">Supprimer les chaînes</string>
+    <string name="delete_message">Supprimer les chaînes de la liste de déplacement ? Il y en a %1$s.</string>
+    <string name="delete_none">La liste de déplacement est vide.</string>
+    <string name="delete_done_one">Une chaîne supprimée.</string>
+    <string name="move_done_one">Une chaîne déplacée vers la chaîne numéro %1$s.</string>
+    <string name="delete_done">%1$s chaînes supprimées.</string>
+
+    <string name="rename_title">Renommer</string>
+    <string name="rename_message">Tapez le nouveau nom de la chaîne.</string>
+    <string name="rename_hint">Nouveau nom</string>
+    <string name="rename_none">Sélectionnez d\'abord une seule chaîne.</string>
+    <string name="rename_empty">Le nom est vide.</string>
+    <string name="rename_long">Le nom dépasse ce que ce fichier accepte : %1$s octets, et une lettre arabe compte pour deux.</string>
+    <string name="rename_long_1b">Le nom dépasse ce que ce fichier accepte : %1$s octets, et une lettre arabe compte pour un.</string>
+    <string name="rename_done">La chaîne s\'appelle maintenant : %1$s</string>
+
+    <string name="fav_title">Favori</string>
+    <string name="fav_message">Choisissez le groupe de favoris.</string>
+    <string name="fav_ask">Voulez-vous ajouter la chaîne aux favoris ?</string>
+    <string name="fav_done">%1$s ajoutée au groupe %2$s.</string>
+    <string name="fav_already">La chaîne est déjà dans ce groupe.</string>
+    <string name="fav_none">Aucun groupe de favoris dans ce fichier.</string>
+
+    <string name="scan_message">Chaînes cryptées dans cette vue : %1$s. Les supprimer ?</string>
+    <string name="scan_none">Aucune chaîne cryptée dans cette vue.</string>
+    <string name="scan_done">%1$s chaînes cryptées supprimées.</string>
+
+    <string name="save_done">Fichier enregistré.</string>
+    <string name="save_failed">Impossible d\'enregistrer le fichier.</string>
+    <string name="save_started">Enregistrement en cours.</string>
+    <string name="save_undo_cleared">Le retour en arrière n\'est plus possible après l\'enregistrement.</string>
+    <string name="save_failed_name">Échec de l\'enregistrement : le nom de la chaîne %1$s dépasse la limite de ce fichier.</string>
+    <string name="save_nothing">Rien à enregistrer.</string>
+    <string name="unsaved_exit">Des modifications ne sont pas enregistrées. Les enregistrer avant de revenir ?</string>
+
+    <string name="quick_title">%1$s</string>
+
+
+    <string name="options">Options</string>
+
+    <string name="all_satellites">Tous les satellites</string>
+    <string name="sat_row_plain">%1$s, numéro %2$s</string>
+    <string name="sat_row_pos">%1$s, %2$s, numéro %3$s</string>
+    <string name="delete_done_scope">%1$s supprimées, %2$s restent dans la liste des déplacées.</string>
+
+    <string name="ok">OK</string>
+    <string name="cancel">Annuler</string>
+    <string name="close">Fermer</string>
+    <string name="yes">Oui</string>
+    <string name="no">Non</string>
+    <string name="menu">Menu</string>
+    <string name="restore_title">Restaurer l\'original</string>
+    <string name="restore_message">Remettre le fichier tel qu\'il était avant la modification ?</string>
+    <string name="restore_done">Le fichier original est restauré.</string>
+    <string name="restore_failed">La restauration a échoué.</string>
+    <string name="restore_none">Aucune copie originale enregistrée.</string>
+    <string name="btn_restore">Restaurer l\'original</string>
+
+    <string name="btn_ok">OK</string>
+    <string name="fav_menu">Favoris</string>
+    <string name="fav_groups_title">Groupes de favoris</string>
+    <string name="fav_channels">Chaînes d\'un groupe</string>
+    <string name="fav_up">Monter</string>
+    <string name="fav_down">Descendre</string>
+    <string name="fav_move_num">Déplacer vers un numéro</string>
+    <string name="fav_rename">Renommer</string>
+    <string name="fav_new_group">Nouveau groupe</string>
+    <string name="fav_ask_name">Nom du groupe</string>
+    <string name="fav_ask_pos">À quelle position ?</string>
+    <string name="fav_moved">%1$s déplacé à la position %2$s.</string>
+    <string name="fav_renamed">Groupe renommé en %1$s.</string>
+    <string name="fav_saved_hint">Enregistrez le fichier pour garder la modification.</string>
+    <string name="fav_none_left">Tous les groupes sont déjà utilisés.</string>
+    <string name="fav_no_groups">Ce fichier ne conserve pas les noms ni l\'ordre des groupes.</string>
+    <string name="fav_group_empty">Aucune chaîne dans ce groupe.</string>
+    <string name="fav_no_move">Rien n\'a changé.</string>
+    <string-array name="changelog">
+        <item>3.9.13|Le nom de la liste est maintenant le même dans le guide et dans la page des nouveautés : La liste du programme</item>
+        <item>4.0|L\'importation des fréquences commence maintenant par une page des satellites : aucun n\'est coché au départ, et seuls ceux que vous cochez sont fusionnés</item>
+        <item>4.2|La page des réglages n\'affiche plus que les réglages et a un bouton retour, sans barre de sections.</item>
+        <item>4.2|Le fond des pages est maintenant un ciel de nuit sombre avec des étoiles discrètes et une petite parabole dans le coin.</item>
+        <item>4.2|L\'application a maintenant une seule icône sur toutes les versions d\'Android : une parabole et un satellite sur un ciel de nuit.</item>
+        <item>4.2|Un bouton annuler a été ajouté : il annule la dernière action dans la copie de travail avant l\'enregistrement.</item>
+        <item>4.2|Une liste des chaînes en double a été ajoutée : elle rassemble les noms répétés du fichier, montre leurs numéros, et permet de remplacer deux chaînes.</item>
+        <item>4.2|Les actions des chaînes comprennent maintenant remplacer deux chaînes par numéro, avec une option pour supprimer la chaîne remplacée.</item>
+        <item>4.2|L\'arabisation des noms traduit maintenant chaque mot à part et connaît l\'article défini al, et il y a une boîte pour choisir la méthode d\'arabisation, puis Exécuter.</item>
+        <item>4.3|Le dictionnaire d\'arabisation connaît maintenant des noms de chaînes entiers, et il travaille sur les noms qui se terminent par HD ou SD.</item>
+        <item>4.5|Une page de choix du satellite à l\'ouverture d\'un fichier, la réparation des noms de chaînes enregistrés dans un ancien encodage arabe, un dictionnaire enrichi de nouveaux noms de chaînes égyptiennes et arabes, la correction de la lecture des positions des satellites au-dessus de 100 degrés, et la correction du libellé du bouton Remplacer deux chaînes.</item>
+        <item>4.6|Le dictionnaire d\'arabisation a reçu de nouveaux noms de chaînes de Badr 26 et de bases de données ouvertes.</item>
+        <item>4.6|L\'application lit maintenant les noms de chaînes turques enregistrés dans un ancien encodage et les écrit en arabe.</item>
+        <item>4.8|Les noms des chaînes sont désormais lus sans remplissage kachida, et la recherche les trouve sous leur nom simple. Les fichiers de chaînes CHL des récepteurs Bego s\'ouvrent maintenant en lecture seule.</item>
+        <item>4.9|Les noms de chaînes arabes se lisent désormais correctement depuis les fichiers Sunplus, et de nouveaux noms de chaînes ont été ajoutés au dictionnaire.</item>
+        <item>4.10|L\'application ouvre désormais les fichiers Sunplus récents qui utilisent les nouvelles tailles d\'enregistrement des transpondeurs et des chaînes, et de nouveaux noms de chaînes ont été ajoutés au dictionnaire.</item>
+        <item>4.11|L\'application ouvre désormais les fichiers Sunplus récents contenant des tables de pays et de langues, et de nouveaux noms de chaînes ont été ajoutés au dictionnaire.</item>
+        <item>5.0|Choisir un satellite place désormais la liste sur sa première chaîne au lieu de la dernière chaîne du précédent.</item>
+        <item>5.0|La liste des satellites de l\'écran des chaînes n\'affiche plus que les satellites qui contiennent des chaînes, et tous les satellites restent sur la page des transpondeurs.</item>
+        <item>5.0|L\'application ouvre désormais les fichiers de chaînes db15S, et de nouveaux noms de chaînes ont été ajoutés au dictionnaire.</item>
+        <item>5.4|Le fichier de chaînes CHL des récepteurs Bego peut désormais être enregistré après modification : renommage, ordre, favoris, verrouillage et saut, et suppression ou ajout de chaînes, de transpondeurs et de satellites. Ce qui n\'a pas été modifié reste identique octet pour octet.</item>
+        <item>5.4|L\'écran des appareils pris en charge montre les appareils dont l\'application ouvre vraiment les fichiers, un appareil par ligne.</item>
+        <item>5.4|Après l\'enregistrement, l\'application dit que le retour en arrière n\'est plus possible.</item>
+        <item>5.4|Si le fichier n\'est pas enregistré parce qu\'un nom de chaîne dépasse la limite, l\'application dit le numéro de la chaîne.</item>
+        <item>5.4|Si le satellite sur lequel vous travaillez disparaît, l\'application passe à un satellite qui contient des chaînes et dit son nom.</item>
+        <item>5.4|L\'ouverture, l\'enregistrement et l\'arabisation disent qu\'ils ont commencé et travaillent en arrière-plan, puis disent qu\'ils sont terminés.</item>
+        <item>5.4|L\'ajout de transpondeurs dit combien n\'ont pas été ajoutés faute de satellite dans le fichier.</item>
+        <item>5.4|À l\'ouverture d\'un fichier qui contient beaucoup de satellites, une liste déroulante permet de choisir le satellite, puis de confirmer.</item>
+        <item>5.4|Choisir un satellite commence à sa première chaîne.</item>
+        <item>5.4|La liste des satellites sur l\'écran des chaînes n\'affiche que les satellites qui contiennent des chaînes, et tous les satellites restent sur la page des fréquences.</item>
+        <item>5.4|L\'orientation du satellite, est ou ouest, est lue depuis le bon bit, et les satellites dont le nom est vide ne disparaissent plus de la liste.</item>
+        <item>5.4|153 nouveaux noms de chaînes ont été ajoutés au dictionnaire.</item>
+        <item>5.4|L\'application ouvre les fichiers de chaînes db15S, et ils sont ouverts et enregistrés tels quels, octet par octet.</item>
+        <item>5.6|Les noms qui ne tiennent pas dans la place du fichier sont listés à part avec des suggestions plus courtes, et un nom plus long que la limite n\'est jamais enregistré.</item>
+        <item>5.6|La barre des sections disparaît complètement pendant qu\'une fenêtre est ouverte et revient telle quelle à sa fermeture.</item>
+        <item>5.8|Les numéros suivent l\'affichage : chaque satellite commence à un, les cryptées aussi, la radio de même, et la numérotation du fichier ne change pas.</item>
+        <item>5.8|Un appui long sur une chaîne ouvre ses actions sur cette chaîne : déplacer, supprimer, renommer, favori, verrouiller, ignorer, et la barre continue d\'agir sur la sélection.</item>
+        <item>5.9|Apparence : une seule icône sur toutes les versions d\'Android, un fond de ciel de nuit sombre avec des étoiles discrètes, une page des réglages qui n\'affiche que les réglages avec un bouton retour, une barre des sections qui disparaît pendant qu\'une fenêtre est ouverte et revient telle quelle à sa fermeture, et un seul nom pour la liste dans le guide et dans la page des nouveautés.</item>
+        <item>5.9|Enregistrement et attente : l\'ouverture, l\'enregistrement et l\'arabisation disent qu\'ils ont commencé et travaillent en arrière-plan, puis disent qu\'ils sont terminés.</item>
+        <item>5.9|Transpondeurs : l\'importation commence par une page des satellites, seuls ceux que vous cochez sont fusionnés, et l\'ajout de transpondeurs dit combien n\'ont pas été ajoutés faute de satellite dans le fichier.</item>
+        <item>5.9|Satellites : une page de choix du satellite à l\'ouverture d\'un fichier, avec une liste déroulante pour choisir puis confirmer. La liste des satellites de l\'écran des chaînes n\'affiche que ceux qui contiennent des chaînes, et tous les satellites restent sur la page des transpondeurs. Choisir un satellite commence à sa première chaîne, et si celui sur lequel vous travaillez disparaît l\'application passe à un satellite qui contient des chaînes et dit son nom. L\'orientation est ou ouest est lue depuis le bon bit, les satellites au nom vide ne disparaissent plus, et les positions au-dessus de 100 degrés se lisent correctement.</item>
+        <item>5.9|Numéros des chaînes : ils suivent l\'affichage, chaque satellite commence à un, les cryptées aussi, la radio de même, et une chaîne prend le numéro de la place où elle arrive après un déplacement, la numérotation du fichier ne changeant pas.</item>
+        <item>5.9|Actions des chaînes : remplacer deux chaînes par numéro avec une option pour supprimer la chaîne remplacée, une liste des chaînes en double qui rassemble les noms répétés, montre leurs numéros et en remplace deux, et un bouton annuler qui annule la dernière action dans la copie de travail avant l\'enregistrement, l\'application disant après un enregistrement que le retour en arrière n\'est plus possible. Un appui long sur une chaîne ouvre ses actions, déplacer, supprimer, renommer, favori, verrouiller et ignorer, sur la chaîne où vous êtes, la barre continuant d\'agir sur la sélection.</item>
+        <item>5.9|Noms des chaînes : ils sont lus sans remplissage kachida et la recherche les trouve sous leur nom simple. Les noms qui ne tiennent pas dans la place du fichier sont listés à part avec des suggestions plus courtes, un nom plus long que la limite n\'est jamais enregistré, et si l\'enregistrement est refusé pour un nom trop long l\'application dit le numéro de la chaîne.</item>
+        <item>5.9|Arabisation : elle traduit chaque mot à part et connaît l\'article défini, une boîte permet de choisir la méthode puis Exécuter, elle connaît des noms de chaînes entiers et travaille sur les noms terminés par HD ou SD, lit les noms turcs dans leur ancien encodage et les écrit en arabe, et répare les noms enregistrés dans un ancien encodage arabe. Le dictionnaire s\'est enrichi de noms égyptiens et arabes, de noms de Badr 26 et de bases de données ouvertes.</item>
+        <item>5.9|Fichiers et appareils : l\'application ouvre et enregistre de nouvelles familles de fichiers de récepteurs, dont les fichiers Sunplus récents avec les tables de pays et de langues et les nouvelles tailles d\'enregistrement, les fichiers db15S, et le fichier de chaînes CHL des récepteurs Bego après modification : renommage, ordre, favoris, verrouillage et saut, et suppression ou ajout de chaînes, de transpondeurs et de satellites, ce qui n\'a pas été modifié restant identique octet pour octet. L\'écran des appareils pris en charge montre les appareils dont l\'application ouvre vraiment les fichiers, un appareil par ligne.</item>
+        <item>5.10|La ligne d\'indication de l\'écran principal ne s\'affiche plus qu\'une fois, et le dessin de la parabole reste dans la page au-dessus de la barre des sections.</item>
+        <item>6.0|L\'application ouvre maintenant un fichier de chaînes depuis n\'importe quelle autre application, par Ouvrir avec et par Partager, et le fichier s\'ouvre comme depuis l\'application.</item>
+        <item>6.0|Les boutons sous la liste sont maintenant un seul bouton Actions qui ouvre un écran complet rassemblant toutes les actions, et la liste des chaînes occupe tout l\'écran.</item>
+        <item>6.1|La page des nouveautés est maintenant une seule liste continue qui montre tous les changements depuis le début, sans numéros de version.</item>
+        <item>6.2|La fenêtre de sortie propose maintenant enregistrer, ne pas enregistrer et annuler, et les trois apparaissent aussi à l\'ouverture d\'un autre fichier avec des changements. Les actions des satellites comprennent un déplacement vers un numéro. Chaque action que le fichier ouvert ne peut pas faire disparaît des menus au lieu de rester grisée : actions des satellites et des transpondeurs, verrouillage et saut d\'une chaîne, annulation, source et destination d\'un téléchargement de transpondeurs, et tout sélectionner dans l\'écran des noms longs. Quand un écran n\'a plus aucune action, il dit que le fichier ne conserve rien à modifier ici.</item>
+        <item>6.3|La fenêtre de sortie et celle de l\'ouverture d\'un autre fichier se lisent maintenant enregistrer, puis ne pas enregistrer, puis annuler en dernier.</item>
+        <item>6.4|Les noms de satellites des fichiers XML sont lus tels quels, sans symboles d\'encodage devant le nom.</item>
+        <item>6.5|Le bouton Fichiers de l\'écran principal ouvre un écran avec le dernier fichier, les fichiers enregistrés, supprimer un fichier et renommer un fichier. Le programme garde les dix derniers fichiers ouverts, et leur écran montre le nom, la taille et la date de chaque fichier, avec restaurer vers un dossier choisi, renommer ou supprimer pour chacun, et au-dessus de la liste une restauration des dix dans un seul dossier.</item>
+        <item>6.5.1|Le bouton Retour des écrans Fichiers et Fichiers enregistrés est maintenant séparé de la liste, et la dernière ligne s\'affiche entièrement au-dessus.</item>
+        <item>6.5.2|Le nom sous l\'icône suit la langue de l\'appareil : Channel Editor sur un appareil non arabe, et le nom arabe sur un appareil arabe. Le titre à l\'intérieur du programme reste complet.</item>
+        <item>6.5.3|La barre de sections du bas a disparu des écrans internes : fichiers, fichiers enregistrés, gestion des satellites et des transpondeurs, le guide, l\'écran de connexion et l\'écran des actions de fichier. Chacun a maintenant un bouton Retour visible qui revient à l\'écran précédent, et la barre reste dans les trois sections : chaînes, satellites et favoris.</item>
+        <item>6.5.4|L\'écran de départ n\'a plus de barre de sections et porte un bouton Paramètres direct, et la barre apparaît sur l\'écran des chaînes dès qu\'un fichier est ouvert.</item>
+        <item>6.7|Un bouton de sauvegarde du programme a été ajouté aux réglages : il crée une sauvegarde du programme entier ou des fichiers enregistrés seulement dans un dossier que vous choisissez, avec un bouton pour restaurer les sauvegardes à tout moment après un avertissement, le programme demande au premier lancement après une réinstallation s\'il faut restaurer une sauvegarde, et une ligne prévient que les fichiers enregistrés sont supprimés avec la désinstallation.</item>
+        <item>6.8|Un appui sur un fichier dans l\'écran des fichiers enregistrés l\'ouvre maintenant et mène directement à la gestion des satellites et des transpondeurs, et le fichier reste chargé tant qu\'il ne change pas sur le disque.</item>
+        <item>6.8|Les réglages ont maintenant un seul bouton, Sauvegarde et restauration, avec la sauvegarde des réglages, la sauvegarde de tout le programme, la sauvegarde des fichiers enregistrés et la restauration d\'une sauvegarde.</item>
+        <item>6.9|Recherche et déplacement : les lignes d\'un résultat de recherche sont numérotées d\'une seule suite, la chaîne déplacée arrive exactement à la ligne dont le numéro a été tapé, et après le déplacement l\'écran revient à la liste complète des chaînes avec la chaîne déplacée visible.</item>
+        <item>6.9|Sauvegarde et restauration : les sauvegardes sont enregistrées automatiquement dans un dossier ChannelEditor dans Téléchargements sans choisir d\'emplacement, la restauration liste les sauvegardes de ce même dossier, et un fichier de sauvegarde s\'ouvre dans l\'application quand on le touche dans un gestionnaire de fichiers.</item>
+        <item>6.9|Remplacer deux chaînes : l\'option est dans le menu d\'appui long sur une chaîne quand son nom se répète sur le satellite affiché, la boîte de dialogue s\'ouvre avec le numéro de la première chaîne rempli et le curseur dans le second champ, et la case de suppression reste décochée jusqu\'à ce qu\'elle soit cochée.</item>
+    </string-array>
+    <string name="changelog_title">Nouveautés</string>
+    <string name="actions_title">Actions</string>
+    <string name="actions_btn">Actions</string>
+    <string name="back">Retour</string>
+
+    <string name="btn_close">Fermer</string>
+    <string name="devices_title">Récepteurs pris en charge</string>
+    <string name="section_guide">Guide d\'utilisation</string>
+    <string name="guide_back">Retour aux sections</string>
+    <string name="devices_intro">Voici les récepteurs dont l\'application ouvre les fichiers ; le type de fichier est reconnu d\'après son contenu, pas d\'après son nom.</string>
+    <string name="dev_head_icon">Fichiers nsvc et ngz</string>
+    <string name="dev_icon">Icon Iron Pro : le fichier de chaînes nsvc et le fichier de réglages ngz.</string>
+    <string name="dev_sqlbox">Messiah V3 et Muslim V3 avec la puce ALI : un fichier de chaînes sqlite.</string>
+    <string name="dev_twin">Twin 4000 : un fichier de chaînes sqlite.</string>
+    <string name="dev_starnet">StarNet 2080 et 2090 : un fichier de chaînes sqlite.</string>
+    <string name="dev_head_sqlbox">Fichiers sqlite</string>
+    <string name="dev_db15s">Top Star 999 SunPlus : un fichier de chaînes db15S.</string>
+    <string name="dev_head_db15s">Fichiers db15S</string>
+    <string name="dev_head_chl">Fichiers chl</string>
+    <string name="dev_head_db">Fichiers db</string>
+    <string name="dev_icon_d20">Icon D20 : un fichier de chaînes db.</string>
+    <string name="dev_chl">Chmax : un fichier de chaînes chl.</string>
+    <string name="dev_head_sunplus">Fichiers db15</string>
+    <string name="dev_sunplus">SunPlus DK : un fichier de chaînes db15.</string>
+    <string name="devices_hint">Choisissez votre récepteur, puis ouvrez son fichier. Le type est lu dans le fichier.</string>
+    <string name="flash_refused">Ceci est une image flash complète, pas une liste de chaînes. Y écrire pourrait bloquer le récepteur.</string>
+
+    <!-- 1.5 : téléchargement, comparaison et fusion de la liste des fréquences -->
+    <string name="tp_dl_button">Télécharger un fichier de fréquences</string>
+    <string name="tp_import_button">Importer un fichier de fréquences</string>
+    <string name="tp_dl_title">Télécharger un fichier de fréquences</string>
+    <string name="tp_src_title">Source</string>
+    <string name="tp_src_own">La liste du programme</string>
+    <string name="tp_src_site">Un site public</string>
+    <string name="tp_dest_title">Destination</string>
+    <string name="tp_dest_mem">Dans l\'application uniquement</string>
+    <string name="tp_dest_mem_hint">Conservé dans l\'application jusqu\'à sa fermeture ; rien n\'est écrit sur l\'appareil.</string>
+    <string name="tp_dest_file">Enregistrer un fichier sur l\'appareil</string>
+    <string name="tp_btn_download">Télécharger</string>
+    <string name="tp_downloading">Téléchargement…</string>
+    <string name="tp_loaded">Téléchargé. Date : %1$s. Source : %2$s. Transpondeurs : %3$s.</string>
+    <string name="tp_unchanged">La liste n\'a pas changé depuis le dernier téléchargement. Date : %1$s.</string>
+    <string name="tp_failed">Le téléchargement a échoué. Vous pouvez continuer à modifier votre fichier hors ligne.</string>
+    <string name="tp_bad_response">La réponse du site n\'était pas valide, le téléchargement a été annulé.</string>
+    <string name="tp_saved">Fichier enregistré : %1$s</string>
+    <string name="tp_source_line">Source : %1$s. Date : %2$s.</string>
+    <string name="tp_merge_button">Fusionner les fréquences</string>
+    <string name="tp_merge_title">Fusionner les fréquences</string>
+    <string name="tp_merge_summary">Nouveaux : %1$s. Modifiés : %2$s. Dans votre fichier seulement : %3$s.</string>
+    <string name="tp_sec_new">Nouveaux transpondeurs</string>
+    <string name="tp_sec_changed">Transpondeurs modifiés</string>
+    <string name="tp_sec_extra">Dans votre fichier mais pas dans la liste</string>
+    <string name="tp_change_line">%1$s : de %2$s à %3$s</string>
+    <string name="tp_btn_merge">Fusionner</string>
+    <string name="tp_merge_done">Ajout de %1$s, mise à jour de %2$s.</string>
+    <string name="tp_merge_skipped">Non ajoutés, faute de satellite dans ce fichier : %1$s.</string>
+    <string name="tp_merge_nothing">Rien de nouveau et aucun changement.</string>
+    <string name="tp_no_position">%1$s ne peut pas être mis en correspondance car sa position n\'est pas connue dans votre fichier.</string>
+    <string name="tp_cannot_add">Ce type de fichier n\'accepte pas de nouveaux transpondeurs.</string>
+    <string name="tp_services_note">Les chaînes ne changent pas et rien n\'est supprimé.</string>
+    <string name="tp_pick_title">Choisir les satellites</string>
+    <string name="tp_sat_row">%1$s, %2$s, %3$s</string>
+    <string name="tp_pick_go">Continuer</string>
+    <string name="tp_pick_none">Aucun satellite sélectionné. Sélectionnez-en au moins un.</string>
+    <string name="tp_selected_sats">Satellites sélectionnés : %1$s</string>
+    <string name="filter_test">Chaînes de test</string>
+    <string name="filter_broken">Chaînes défectueuses</string>
+    <string name="broken_no_pids">Ni audio ni vidéo</string>
+    <string name="broken_dup_sid">Identifiant de service répété sur le même transpondeur</string>
+    <string name="broken_empty_tp">Sur un transpondeur vide</string>
+    <string name="update_channels">La liste des chaînes a été mise à jour</string>
+    <string name="update_satellites">La liste des satellites a été mise à jour</string>
+    <string name="update_both">La liste des chaînes et celle des satellites ont été mises à jour</string>
+    <string name="update_detail">Version %1$s, datée du %2$s. Téléchargez-la avec le bouton « Télécharger un fichier de fréquences ».</string>
+    <string name="tp_import_added">Ajout de %1$s à la liste de l\'application.</string>
+    <string name="section_files">Fichiers</string>
+    <string name="section_help">Aide</string>
+    <string name="section_settings">Paramètres</string>
+    <string name="section_view">Affichage</string>
+    <string name="section_edit">Modification</string>
+    <string name="section_names">Noms</string>
+    <string name="section_tp">Transpondeurs</string>
+    <string name="section_save">Enregistrement</string>
+    <string name="arabize">Arabiser les noms</string>
+    <string name="arabize_title">Arabiser les noms des chaînes</string>
+    <string name="arabize_dict">Dictionnaire intégré</string>
+    <string name="arabize_dict_desc">Fonctionne sans connexion Internet.</string>
+    <string name="arabize_online">Traduction en ligne</string>
+    <string name="arabize_online_desc">Nécessite une connexion Internet et n\'envoie que les noms inconnus.</string>
+    <string name="arabize_count">%1$s noms seront envoyés en ligne.</string>
+    <string name="arabize_ask_online">Utiliser la traduction en ligne ?</string>
+    <string name="arabize_start">Lancer</string>
+    <string name="arabize_running">Arabisation en cours…</string>
+    <string name="arabize_working">Calcul des noms en cours.</string>
+    <string name="arabize_online_failed">La traduction en ligne a échoué. Ce que le dictionnaire a pu traduire a été appliqué, le reste est inchangé.</string>
+    <string name="arabize_none">Aucun nom latin à arabiser.</string>
+    <string name="arabize_review">Vérifier les noms</string>
+    <string name="arabize_summary">%1$s prêts, %2$s sans traduction, %3$s non enregistrés car le nom dépasse la limite, %4$s modifiés à la main, %5$s sélectionnés.</string>
+    <string name="arabize_toggle">Arabiser les noms</string>
+    <string name="arabize_none_chosen">Aucun nom sélectionné, rien n\'a été appliqué.</string>
+    <string name="arabize_src_dict">Source : dictionnaire</string>
+    <string name="replace_one_sat">Le remplacement fonctionne quand un seul satellite est affiché. Appuyez sur le bouton du satellite, choisissez un satellite, puis réessayez.</string>
+    <string name="replace_two">Remplacer deux chaînes</string>
+    <string name="replace_title">Remplacer deux chaînes</string>
+    <string name="replace_first_label">Numéro de la chaîne remplacée</string>
+    <string name="replace_second_label">Numéro de la chaîne de remplacement</string>
+    <string name="replace_at_number">À ce numéro : %1$s</string>
+    <string name="replace_delete">Supprimer la chaîne remplacée</string>
+    <string name="replace_review_swap">%1$s prendra la position %2$s, et %3$s prendra la position %4$s.</string>
+    <string name="replace_review_delete">%1$s sera supprimée de la position %2$s, %3$s passera de la position %4$s à la position %2$s, et la numérotation de %5$s chaînes changera.</string>
+    <string name="replace_same_name">Les deux chaînes portent le même nom.</string>
+    <string name="replace_swapped">Les deux positions ont été échangées.</string>
+    <string name="replace_deleted">Une chaîne a été supprimée, et la numérotation de %1$s chaînes a changé.</string>
+    <string name="replace_same_number">Les deux numéros sont identiques. Écrivez deux numéros différents.</string>
+    <string name="replace_no_channel">Aucune chaîne à ce numéro.</string>
+    <string name="dup_button">Chaînes en double</string>
+    <string name="dup_title">Liste des chaînes en double</string>
+    <string name="dup_hint">Cochez deux chaînes : la première sera supprimée et la seconde prendra sa place. Si vous ne cochez pas la suppression, les deux échangent leurs positions.</string>
+    <string name="dup_row">%1$s — position %2$s — %3$s</string>
+    <string name="dup_group">%1$s — %2$s copies</string>
+    <string name="dup_none_file">Aucune chaîne en double dans ce fichier.</string>
+    <string name="dup_two_only">Ne cochez que deux chaînes.</string>
+    <string name="undo_button">Annuler</string>
+    <string name="undo_done">La dernière action a été annulée.</string>
+    <string name="undo_none">Il n\'y a rien à annuler.</string>
+    <string name="arabize_src_rules">Source : règles</string>
+    <string name="arabize_src_words">Source : dictionnaire de mots</string>
+    <string name="arabize_method">Méthode d\'arabisation</string>
+    <string name="arabize_method_words">Mots et règles</string>
+    <string name="arabize_method_dict">Dictionnaire seulement</string>
+    <string name="arabize_method_rules">Règles seulement</string>
+    <string name="arabize_method_done">Arabisé de nouveau avec %1$s.</string>
+    <string name="arabize_untranslated">Sans traduction</string>
+    <string name="arabize_shortened">abrégé</string>
+    <string name="arabize_edit_title">Modifier le nom arabe</string>
+    <string name="arabize_edit_hint">Nom arabe</string>
+    <string name="arabize_accept">Appliquer les noms sélectionnés et enregistrer une copie</string>
+    <string name="arabize_saved">Une nouvelle copie a été enregistrée : %1$s</string>
+    <string name="arabize_verify_failed">La nouvelle copie n\'a pas passé la vérification et n\'a pas été enregistrée.</string>
+    <string name="rename_too_long">Le nom dépasse la limite acceptée par l\'appareil.</string>
+    <string name="rename_limit">La limite est de 32 octets, et une lettre arabe compte pour deux.</string>
+    <string name="section_sat">Satellites</string>
+    <string name="sat_manage">Gérer les satellites</string>
+    <string name="sat_manage_hint">Choisissez un satellite dans la liste, puis l\'action, puis appuyez sur Exécuter.</string>
+    <string name="sat_action">Action</string>
+    <string name="btn_run">Exécuter</string>
+    <string name="chan_action_now">Action : %1$s</string>
+    <string name="chan_actions_btn">Actions des chaînes</string>
+    <string name="sat_act_up">Monter le satellite d\'une place</string>
+    <string name="sat_act_down">Descendre le satellite d\'une place</string>
+    <string name="sat_act_num">Déplacer le satellite vers un numéro</string>
+    <string name="sat_act_rename">Renommer le satellite</string>
+    <string name="sat_act_delete">Supprimer le satellite</string>
+    <string name="sat_moved">%1$s est maintenant à la position %2$s.</string>
+    <string name="sat_top">%1$s est déjà en haut de la liste.</string>
+    <string name="sat_bottom">%1$s est déjà en bas de la liste.</string>
+    <string name="sat_num_title">Déplacer le satellite vers un numéro</string>
+    <string name="sat_num_ask">Saisissez le nouveau numéro de satellite, de 1 à %1$s, puis appuyez sur OK.</string>
+    <string name="sat_num_hint">Numéro de satellite</string>
+    <string name="sat_num_bad">Saisissez un nombre de 1 à %1$s.</string>
+    <string name="sat_sel_off">Désélectionné : %1$s</string>
+    <string name="sat_sel_count">Satellites sélectionnés : %1$s</string>
+    <string name="sat_group_ask">%1$s satellites seront déplacés. Saisissez le numéro de satellite, puis appuyez sur OK.</string>
+    <string name="sat_one_moved">Satellite déplacé vers le satellite numéro %1$s.</string>
+    <string name="sat_group_moved">Satellites déplacés vers le satellite numéro %1$s.</string>
+    <string name="sat_group_move">Déplacer la sélection vers un numéro</string>
+    <string name="sat_same">Le satellite est déjà à cette position.</string>
+    <string name="sat_rename_title">Renommer le satellite</string>
+    <string name="sat_rename_hint">Nom du satellite</string>
+    <string name="sat_rename_done">Le satellite s\'appelle maintenant %1$s.</string>
+    <string name="sat_del_title">Supprimer le satellite</string>
+    <string name="sat_del_ask">%1$s sera supprimé de ce fichier avec ses transpondeurs et ses chaînes, sans retour possible après l\'enregistrement. Continuer ?</string>
+    <string name="sat_del_done">%1$s a été supprimé avec ses transpondeurs et ses chaînes.</string>
+    <string name="sat_no_order">Ce fichier ne conserve pas d\'ordre des satellites, il ne peut donc pas être modifié.</string>
+    <string name="sat_none">Ce fichier n\'a pas de satellites.</string>
+    <string name="sat_pick_first">Choisissez d\'abord un satellite.</string>
+    <string name="sat_element">Élément</string>
+    <string name="sat_element_now">Élément : %1$s</string>
+    <string name="sat_element_sat">Satellite</string>
+    <string name="sat_element_tp">Transpondeur</string>
+    <string name="sat_tp_act_edit">Modifier le transpondeur</string>
+    <string name="sat_tp_act_delete">Supprimer le transpondeur</string>
+    <string name="sat_tp_edit_title">Modifier le transpondeur</string>
+    <string name="sat_tp_edit_ask">Saisissez la fréquence et le débit symbole, puis appuyez sur OK.</string>
+    <string name="sat_tp_freq_hint">Fréquence</string>
+    <string name="sat_tp_sr_hint">Débit symbole</string>
+    <string name="sat_tp_edit_done">Le transpondeur %1$s a été modifié.</string>
+    <string name="sat_tp_del_title">Supprimer le transpondeur</string>
+    <string name="sat_tp_del_ask">Le transpondeur %1$s sera supprimé de ce fichier avec ses chaînes, sans retour possible après l\'enregistrement. Continuer ?</string>
+    <string name="sat_tp_del_done">Le transpondeur %1$s a été supprimé avec ses chaînes.</string>
+    <string name="sat_tp_bad">Saisissez une fréquence et un débit symbole corrects.</string>
+    <string name="sat_tp_no_edit">Ce fichier ne conserve pas les modifications des transpondeurs.</string>
+    <string name="sat_pick_tp_first">Choisissez d\'abord un transpondeur.</string>
+    <string name="section_channels">Gérer les chaînes</string>
+    <string name="section_fav">Gérer les favoris</string>
+    <string name="btn_fav_manage">Gérer les favoris</string>
+    <string name="section_file">Fichier</string>
+    <string name="btn_file_menu">Fichier</string>
+    <string name="btn_settings">Paramètres</string>
+    <string name="tp_manage_title">Gérer les transpondeurs</string>
+    <string name="tp_pick">Transpondeur</string>
+    <string name="tp_action">Action</string>
+    <string name="tp_action_edit">Modifier un transpondeur</string>
+    <string name="tp_action_delete">Supprimer un transpondeur</string>
+    <string name="tp_action_add">Ajouter un transpondeur</string>
+    <string name="tp_freq_hint">Fréquence en MHz</string>
+    <string name="tp_sr_hint">Débit de symbole</string>
+    <string name="tp_pol">Polarisation</string>
+    <string name="tp_pol_h">Horizontale H</string>
+    <string name="tp_pol_v">Verticale V</string>
+    <string name="tp_edit_title">Modifier le transpondeur</string>
+    <string name="tp_edit_done">Le transpondeur est maintenant %1$s à %2$s.</string>
+    <string name="tp_edit_same">La fréquence et le débit sont inchangés.</string>
+    <string name="tp_bad">La fréquence ou le débit n\'est pas valide.</string>
+    <string name="tp_delete_title">Supprimer le transpondeur</string>
+    <string name="tp_delete_message">Le transpondeur %1$s contient %2$s chaînes, et le supprimer les supprime aussi.</string>
+    <string name="tp_delete_message_empty">Le transpondeur %1$s ne contient aucune chaîne.</string>
+    <string name="tp_delete_done">Le transpondeur a été supprimé.</string>
+    <string name="tp_delete_done_count">Le transpondeur a été supprimé avec ses chaînes : %1$s.</string>
+    <string name="tp_add_title">Ajouter un transpondeur</string>
+    <string name="tp_add_done">Le transpondeur %1$s à %2$s a été ajouté, sans chaînes pour l\'instant.</string>
+    <string name="tp_add_dup">Ce transpondeur existe déjà sur ce satellite.</string>
+    <string name="tp_none">Ce satellite n\'a aucun transpondeur.</string>
+    <string name="tp_channel_count">%1$s chaînes</string>
+    <string name="tp_no_channels">aucune chaîne</string>
+    <string name="btn_tg_join">Rejoindre le groupe et la cha\u00eene</string>
+    <string name="tg_group">Rejoindre le groupe des appareils satellite compatibles avec les lecteurs d\'écran Android sur Telegram</string>
+    <string name="tg_channel">Rejoindre la cha\u00eene des appareils satellite compatibles avec les lecteurs d\'écran Android sur Telegram</string>
+    <string name="tg_name_note">Écrivez votre vrai nom lorsque vous demandez à rejoindre le groupe.</string>
+    <!-- 4.4 : la page de choix du satellite, quand le fichier porte des chaînes sur plusieurs satellites. -->
+    <string name="sat_gate_hint">Ce fichier contient %1$s satellites. Choisissez celui sur lequel vous travaillez, puis appuyez sur Exécuter.</string>
+    <string name="sat_gate_row">%1$s, %2$s, %3$s chaînes, %4$s radio</string>
+    <string name="sat_gate_row_tv">%1$s, %2$s, %3$s chaînes</string>
+    <string name="sat_gate_plain">%1$s, %2$s chaînes, %3$s radio</string>
+    <string name="sat_gate_plain_tv">%1$s, %2$s chaînes</string>
+    <string name="sat_gate_all">Tous les satellites, chaînes : %1$s</string>
+    <string name="sat_gate_done">Satellite : %1$s. Chaînes : %2$s.</string>
+    <string name="sat_fallback">Passage à %1$s, qui contient %2$s chaînes.</string>
+    <string name="btn_confirm">Confirmer</string>
+    <string name="opened_chl">Un fichier de chaînes CHL est ouvert.</string>
+    <string name="chl_read_only">Ce format est en lecture seule et ne peut pas être enregistré.</string>
+    <string name="long_title">Noms plus longs que la limite</string>
+    <string name="long_all">Enregistrer la première suggestion pour tous les noms</string>
+    <string name="long_empty">Aucun nom ne dépasse la limite.</string>
+    <string name="long_over">Le nom fait %1$s octets, la limite est de %2$s octets, soit %3$s octets de trop.</string>
+    <string name="long_save">Enregistrer</string>
+    <string name="long_skip">Passer</string>
+    <string name="long_done">%1$s enregistrés, %2$s passés et laissés sous leur ancien nom.</string>
+    <string name="long_none">Aucune suggestion pour ce nom, il garde donc son ancien nom.</string>
+    <string name="long_entry">Suggestions pour les noms trop longs (%1$s)</string>
+    <string name="no_save">Ne pas enregistrer</string>
+    <string name="sat_act_move">Déplacer</string>
+    <string name="sat_nothing_here">Ce fichier ne conserve ni satellites ni transpondeurs, il n\'y a donc rien à modifier ici.</string>
+    <string name="act_unavailable">Cette action n\'est pas disponible pour le fichier de chaînes ouvert.</string>
+
+    <string name="btn_files">Fichiers</string>
+    <string name="files_title">Fichiers</string>
+    <string name="saved_title">Fichiers enregistrés</string>
+    <string name="saved_count">Fichiers enregistrés : %1$s sur %2$s.</string>
+    <string name="saved_empty">Aucun fichier enregistré. Chaque fichier ouvert est copié ici, les dix derniers sont gardés, et le plus ancien part quand le onzième arrive.</string>
+    <string name="saved_full_note">La liste était pleine, le fichier enregistré le plus ancien a été supprimé.</string>
+    <string name="row_actions">Actions</string>
+    <string name="act_restore">Restaurer</string>
+    <string name="act_rename">Renommer</string>
+    <string name="act_delete">Supprimer</string>
+    <string name="restore_all">Restaurer les fichiers</string>
+    <string name="restore_all_msg">%1$s fichiers seront restaurés dans le dossier choisi. Voulez-vous continuer ?</string>
+    <string name="restore_btn">Restaurer</string>
+    <string name="sf_rename_title">Renommer le fichier</string>
+    <string name="rename_save">Enregistrer sous le nouveau nom</string>
+    <string name="sf_rename_empty">Saisissez un nom pour le fichier.</string>
+    <string name="rename_failed">Le fichier n\'a pas pu être renommé.</string>
+    <string name="delete_file_title">Supprimer le fichier</string>
+    <string name="delete_saved_msg">Supprimer le fichier enregistré ? Cette action est irréversible.</string>
+    <string name="restore_done_one">Le fichier a été restauré dans le dossier choisi.</string>
+    <string name="restore_done_many">%1$s fichiers ont été restaurés dans le dossier choisi.</string>
+    <string name="sf_restore_failed">Les fichiers n\'ont pas pu être restaurés.</string>
+    <string name="saved_deleted">Le fichier enregistré a été supprimé.</string>
+    <string name="saved_renamed">Le fichier a été renommé.</string>
+    <string name="ampm_am"></string>
+    <string name="ampm_pm"></string>
+    <string name="date_comma">,</string>
+    <string name="size_b">o</string>
+    <string name="size_kb">Ko</string>
+    <string name="size_mb">Mo</string>
+    <string-array name="months">
+        <item>janvier</item><item>février</item><item>mars</item><item>avril</item>
+        <item>mai</item><item>juin</item><item>juillet</item><item>août</item>
+        <item>septembre</item><item>octobre</item><item>novembre</item><item>décembre</item>
+    </string-array>
+
+    <string name="btn_backup_all">Sauvegarde du programme</string>
+    <string name="btn_restore_backup">Restaurer des sauvegardes</string>
+    <string name="bk_title">Sauvegarde</string>
+    <string name="bk_all">Une sauvegarde du programme entier : paramètres et fichiers enregistrés</string>
+    <string name="bk_files">Une sauvegarde des fichiers enregistrés seulement</string>
+    <string name="bk_working">Création de la sauvegarde.</string>
+    <string name="bk_done">Sauvegarde enregistrée dans le dossier Téléchargements : %1$s</string>
+    <string name="bk_failed">Impossible de créer la sauvegarde.</string>
+    <string name="bk_empty">Aucun fichier enregistré à sauvegarder.</string>
+    <string name="bk_warn">Avant de désinstaller le programme, faites une sauvegarde, car les fichiers enregistrés sont supprimés avec lui.</string>
+    <string name="rs_title">Restaurer des sauvegardes</string>
+    <string name="rs_ask">Voulez-vous restaurer une sauvegarde ?</string>
+    <string name="rs_pick">Choisir le fichier de sauvegarde</string>
+    <string name="rs_later">Plus tard</string>
+    <string name="rs_not_backup">Ce fichier n\'est pas une sauvegarde de Channel Editor.</string>
+    <string name="rs_working">Restauration de la sauvegarde.</string>
+    <string name="rs_done_all">Sauvegarde restaurée : les paramètres et %1$s fichiers enregistrés.</string>
+    <string name="rs_done_files">%1$s fichiers enregistrés restaurés.</string>
+    <string name="rs_failed">Impossible de restaurer la sauvegarde.</string>
+    <string name="rs_empty">La sauvegarde est vide.</string>
+    <string name="rs_replace_warn">Les fichiers enregistrés et les paramètres actuels seront remplacés par le contenu de la sauvegarde. Voulez-vous continuer ?</string>
+
+    <string name="btn_backup_restore">Sauvegarde et restauration</string>
+    <string name="bk_item_settings">Sauvegarder les paramètres</string>
+    <string name="bk_item_all">Sauvegarder tout le programme</string>
+    <string name="bk_item_files">Sauvegarder les fichiers enregistrés</string>
+    <string name="bk_item_restore">Restaurer une sauvegarde</string>
+    <string name="rs_done_settings">Les paramètres ont été restaurés.</string>
+    <string name="bk_where">Les sauvegardes sont enregistrées dans le dossier Téléchargements, dans un dossier ChannelEditor, et restaurées depuis là.</string>
+    <string name="rs_choose">Choisir une sauvegarde</string>
+    <string name="rs_list_title">Sauvegardes existantes</string>
+    <string name="rs_list_empty">Il n\'y a aucune sauvegarde dans le dossier Téléchargements.</string>
+    <string name="rs_unsupported">Cette sauvegarde a été créée par une autre version du programme et ne peut pas être restaurée.</string>
+    <string name="rs_type_settings">Paramètres</string>
+    <string name="rs_type_all">Programme entier</string>
+    <string name="rs_type_files">Fichiers enregistrés</string>
+    <string name="bk_fallback">La sauvegarde n\'a pas pu être enregistrée dans le dossier Téléchargements, elle a donc été enregistrée dans le dossier du programme : %1$s</string>
+</resources>

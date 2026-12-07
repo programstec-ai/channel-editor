@@ -1,0 +1,274 @@
+===== values (old changelog array, 91 items) =====
+<item>5.8|الضغط المطول على القناة يفتح إجراءاتها على القناة التي تقف عليها: نقل وحذف وتسمية وتفضيل وقفل وتخطي، والشريط كما هو يعمل على المحدد.</item>
+        <item>5.8|أرقام القنوات تتبع العرض: كل قمر يبدأ من واحد، والمشفرة وحدها تبدأ من واحد، والراديو كذلك، وترقيم الملف نفسه لا يتغير.</item>
+                <item>5.6|أصبح شريط الأقسام يختفي تمامًا عند فتح أي نافذة، ويعود كما كان بعد إغلاقها.</item>
+        <item>5.6|الأسماء التي لا تسعها مساحة الملف تُعرض وحدها مع اقتراحات أقصر، ولا يُحفظ اسم أطول من الحد.</item>
+        <item>5.4|البرنامج يفتح ملفات قنوات db15S، وتُفتح وتُحفظ كما هي بايتًا ببايت.</item>
+        <item>5.4|أُضيفت 153 اسم قناة جديدًا إلى القاموس.</item>
+        <item>5.4|اتجاه القمر شرقًا وغربًا يُقرأ من البت الصحيح، والأقمار التي اسمها فارغ لا تختفي من القائمة.</item>
+        <item>5.4|قائمة الأقمار في شاشة القنوات تعرض الأقمار التي فيها قنوات فقط، وكل الأقمار باقية في صفحة الترددات.</item>
+        <item>5.4|اختيار قمر يبدأ من أول قناة فيه.</item>
+        <item>5.4|عند فتح ملف فيه أقمار كثيرة تظهر قائمة منسدلة تختار منها القمر ثم تؤكد.</item>
+        <item>5.4|إضافة الترددات تقول كم ترددًا لم يُضَف لأن قمره ليس في الملف.</item>
+        <item>5.4|الفتح والحفظ والتعريب يقولون إنهم بدأوا ويعملون في الخلفية، ثم يقولون إنهم انتهوا.</item>
+        <item>5.4|إذا اختفى القمر الذي تعمل عليه، ينتقل البرنامج إلى قمر فيه قنوات ويقول اسمه.</item>
+        <item>5.4|إذا لم يُحفظ الملف لأن اسم قناة أطول من الحد، يقول البرنامج رقم القناة.</item>
+        <item>5.4|بعد الحفظ يقول البرنامج إن التراجع لم يبق.</item>
+        <item>5.4|شاشة الأجهزة المدعومة تعرض الأجهزة التي تُفتح ملفاتها فعلًا، كل جهاز في سطر.</item>
+        <item>5.4|أصبح ملف قنوات CHL لأجهزة بيغو يُحفظ بعد التعديل: إعادة التسمية والترتيب والمفضلة والقفل والتخطي، وحذف القنوات والترددات والأقمار وإضافتها. وما لم يُعدَّل يبقى كما هو بايتًا بايتًا.</item>
+                                <item>5.0|أصبح البرنامج يفتح ملفات قنوات db15S، وأُضيفت أسماء قنوات جديدة إلى القاموس.</item>
+                                <item>5.0|قائمة الأقمار في شاشة القنوات بقت تعرض الأقمار اللي فيها قنوات بس، وكل الأقمار تفضل موجودة في صفحة الترددات.</item>
+                                <item>5.0|لما تختار قمر، القائمة بتبدأ من أول قناة فيه بدل ما تفضل على آخر قناة في القمر اللي قبله.</item>
+                                <item>4.11|أصبح البرنامج يفتح ملفات صن بلس الحديثة التي تحتوي جداول البلد واللغة، وأُضيفت أسماء قنوات جديدة إلى القاموس.</item>
+                                <item>4.10|أصبح البرنامج يفتح ملفات صن بلس الحديثة التي تستخدم المقاسات الجديدة لسجلات الترددات والقنوات، وأُضيفت أسماء قنوات جديدة إلى القاموس.</item>
+<item>4.9|أصبحت أسماء القنوات العربية تُقرأ صحيحة من ملفات صن بلس، وأُضيفت أسماء قنوات جديدة إلى القاموس.</item>
+<item>4.8|أصبحت أسماء القنوات تُقرأ من ملفات الأجهزة بدون تطويل، ويجدها البحث بأسمائها العادية. ويُفتح الآن ملف قنوات CHL لأجهزة بيغو للقراءة فقط.</item>
+        <item>4.6|أصبح البرنامج يقرأ أسماء القنوات التركية المخزّنة بترميز قديم ويكتبها بالعربية.</item>
+        <item>4.6|أُضيف إلى قاموس التعريب أسماء قنوات جديدة من قنوات بدر ٢٦ ومن قواعد بيانات مفتوحة.</item>
+        <item>4.5|صفحة اختيار القمر عند فتح الملف، وإصلاح أسماء القنوات المخزّنة بترميز عربي قديم، وزيادة القاموس بأسماء قنوات مصرية وعربية جديدة، وتصحيح قراءة مواقع الأقمار فوق ١٠٠ درجة، وتصحيح اسم زر «استبدال قناتين».</item>
+        <item>4.3|أصبح قاموس التعريب يعرف أسماء القنوات المشهورة كاملة، ويعمل مع الأسماء التي تنتهي بHD أو SD.</item>
+        <item>4.2|أصبح تعريب الأسماء يترجم كل كلمة وحدها، ويعرف أداة التعريف ال، وفيه صندوق لاختيار طريقة التعريب ثم تنفيذ.</item>
+        <item>4.2|أصبح في إجراءات القنوات استبدال قناتين بالرقم، وفيه خيار حذف القناة المستبدلة.</item>
+        <item>4.2|أُضيفت قائمة القنوات المكررة، تجمع المكرر في الملف وتُظهر أرقامه، ويُستبدل منها قناتان.</item>
+        <item>4.2|أُضيف زر تراجع يعيد آخر إجراء في نسخة العمل قبل الحفظ.</item>
+        <item>4.2|أصبح للبرنامج أيقونة واحدة على كل إصدارات أندرويد: طبق استقبال وقمر صناعي على سماء ليلية.</item>
+        <item>4.2|أصبحت خلفية الصفحات سماء ليلية داكنة فيها نجوم خفيفة وطبق صغير في الزاوية.</item>
+        <item>4.2|أصبحت صفحة الإعدادات تعرض الإعدادات وحدها، وفيها زر رجوع، بلا شريط الأقسام.</item>
+        <item>4.0|أصبح استيراد الترددات يبدأ بصفحة اختيار الأقمار، فلا يبدأ قمر محددًا، ولا يُدمج إلا ما حددته</item>
+        <item>3.9.13|صار اسم القائمة واحدًا في الشرح وفي صفحة المستجدات: قائمة البرنامج</item>
+        <item>3.9.12|أصبح اسم القائمة في نافذة تحميل الترددات: قائمة البرنامج</item>
+        <item>3.9.11|خيارا القطبية صارا أفقي H ورأسي V</item>
+        <item>3.9.10|تحديث الشرح لتغييرات 3.9.9</item>
+        <item>3.9.9|تعديل التردد يحفظ الآن القطبية أفقي أو رأسي مع التردد ومعدل الترميز</item>
+        <item>3.9.9|حذف التردد يحذف قنواته ويعيد ترقيم الترددات الباقية</item>
+        <item>3.9.9|الضغط على تعديل أو إضافة يفتح صندوق التردد مباشرة</item>
+        <item>3.9.8|أُضيف دليل الاستخدام بالإنجليزية والفرنسية، وأصبحت أسطر الانضمام إلى المجموعة والقناة الثلاثة بالإنجليزية والفرنسية</item>
+        <item>3.9.7|أُضيف زر الانضمام للمجموعة والقناة في شاشة البداية، يفتح شاشة فيها زرّا الانضمام إلى مجموعة أجهزة الساتالايت على تليجرام وإلى قناتها، وفيهما تنبيه إلى كتابة الاسم الحقيقي عند طلب الانضمام</item>
+        <item>3.9.5|أصبح اسم القائمة في نافذة تحميل الترددات: قائمة Channel Editor</item>
+        <item>3.9.5|أصبح اسم القائمة في نافذة تحميل الترددات: قائمة Channel Editor</item>
+        <item>3.9.4|أُضيف دليل الاستخدام داخل البرنامج، مقسّمًا إلى أقسام تُفتح من الإعدادات</item>
+        <item>3.9.3|أصبحت النسخة الاحتياطية قبل الحفظ مفعّلة من أول تشغيل، ويمكن إيقافها من الإعدادات</item>
+        <item>3.9.2|أصبحت الأرقام العربية مفعّلة من أول تشغيل، ويمكن إيقافها من الإعدادات</item>
+        <item>3.9.2|أصبحت جملة فتح الملف تُقرأ بعد ثانية ونصف بدل ثانيتين ونصف</item>
+        <item>3.9.1|عادت رسالتا فتح الملف وافتح ملفًا أولًا تُسمعان، وتُقرأان كاملتين بعد انتهاء قراءة القائمة</item>
+        <item>3.9|أصبحت رسالة فتح الملف ورسالة افتح ملفًا أولًا تُسمعان كاملتين، لأن الرسالة تنتظر انتهاء قراءة قارئ الشاشة ثم تُقرأ</item>
+        <item>3.8|أصبح الضغط على القمر يحدده، والضغط مرة ثانية يلغي تحديده، ويُعلن عدد الأقمار المحددة</item>
+        <item>3.8|أصبح الضغط المطول على القمر يفتح مربّع رقم المكان لنقله</item>
+        <item>3.8|أصبح رفع القمر وإنزاله يعملان على كل الأقمار المحددة، ويوجد زر لنقل المحدد إلى رقم</item>
+        <item>3.8|أُصلح ظهور لوحة المفاتيح في مربّعات الكتابة: تظهر الآن عند فتح النافذة وعند لمس المربّع، وكانت لا تظهر في بعض النوافذ</item>
+        <item>3.8|أُضيف زر مشاركة الملف في قائمة الملف، وبعد الحفظ يسأل إن كان يريد المشاركة</item>
+        <item>3.8|أصبحت رسالة افتح ملفًا أولًا تبقى مدة أطول وتُعلن كاملة لقارئ الشاشة</item>
+        <item>3.7|أصبح كل مربّع كتابة في التطبيق يفتح لوحة المفاتيح فورًا عند فتح نافذته، ومربّعات الأرقام تفتح لوحة الأرقام</item>
+        <item>3.6|أُضيفت صفحة إدارة الترددات من قائمة الملف، وفيها تعديل تردد وحذفه وإضافة تردد</item>
+        <item>3.6|يعرض اختيار التردد عدد قنوات كل تردد، ويقول ولا قناة للتردد الخالي</item>
+        <item>3.6|حذف التردد يسأل أولًا ويذكر التردد وعدد قنواته، وحذفه يحذف قنواته معه</item>
+        <item>3.6|إضافة تردد ترفض التردد الموجود على القمر نفسه، والتردد الجديد بلا قنوات حتى يُفحص</item>
+        <item>3.5|أُضيف زر بحث برقم القناة تحت زر البحث بالاسم، ويُكتب فيه الرقم فينقلك إلى القناة أثناء الكتابة</item>
+        <item>3.4|أُضيف البحث بالاسم في شاشة القنوات، ويعرض القنوات المطابقة في العرض الحالي</item>
+        <item>3.4|أُزيل زر الانتقال إلى رقم قناة ومربّعه، وصار الرقم يُكتب على القائمة نفسها</item>
+        <item>3.4|أصبح كتابة رقم على قائمة القنوات ينقلك إلى القناة أثناء الكتابة، ويقبل الأرقام العربية والغربية، وزر الحذف يقصّر الرقم</item>
+        <item>3.4|أصبح سطر الحالة يقول المحدد من مجموع قنوات الملف، مثل المحدد: 3 من 8244</item>
+        <item>3.4|أُضيف شريط تقدم بالنسبة المئوية إلى تعريب القنوات وغيره من العمليات الطويلة، ويعلن النسبة كل عشر درجات، ثم يقول انتهى</item>
+        <item>3.4|يقبل مربّع البحث رقمًا صحيحًا أيضًا، فينقلك إلى القناة بدل البحث بالاسم</item>
+        <item>3.3|أصبح في الإعدادات حجم خط بأربع خطوات، والافتراضي عادي كما هو أصبح في الإعدادات مفتاح الأرقام العربية، وهو متوقف افتراضيًا أُضيف الانتقال إلى رقم قناة من شاشة القنوات، ولا يعدّل الملف أُضيف مفتاح نسخة احتياطية قبل الحفظ، وهو متوقف افتراضيًا أصبح سطر الحالة يقول المحدد من مجموع القنوات، ويتحدث مع كل تحديد</item>
+        <item>3.1|حُذف زر المفاتيح ومربّعه من الإعدادات، لأنه كان يشرح لمسات الشاشة وحدها حُذف زر الأجهزة المدعومة من الإعدادات، وقائمتها تُفتح من حول البرنامج بقي في الإعدادات زر اللغة وزر حول البرنامج والشريط السفلي</item>
+        <item>3.0|أصبح القفل والتخطي يعرضان سؤالًا قبل التنفيذ، وفيه عدد القنوات المحددة أصبح تحديد الكل ينقلك إلى قائمة المنقول لترى ما حددته، وترجع إلى القنوات عند إلغاء التحديد أصبح اختيار القمر يقول عدد قنواته عند فتح الملف يبدأ على نايل سات ويقول عدد قنواته وحده، وإن لم يكن في الملف فالقمر الأكثر قنوات</item>
+        <item>2.9|أصبح زر الإجراء يحمل اسم إجراءات القنوات، ويفتح قائمة الإجراءات نفسها أُضيف زر تحديد الكل، ويتحول إلى إلغاء التحديد حين تُحدَّد كل القنوات المعروضة، ويعمل مع الإجراء الذي تختاره أصبحت قائمة القنوات محدودة الارتفاع، فلم تعد تملأ الشاشة، والتنقل بالأسهم كما هو أصبح اختيار القمر يعرض قنواته وحدها، مفتوحة ومشفرة، ويُلغي أي ترشيح آخر</item>
+        <item>2.8|مربع نقل القنوات أصبح بلوحة أرقام وحدها، فلا تظهر لوحة الحروف إلا في التسمية عنوان الشاشة أصبح يلتف على سطرين بدل أن يُقطع، على كل الشاشات، ومهما كبّر حجم الخط في الشاشة الأولى، أصبح فتح ملف وآخر ملف جنبًا إلى جنب فوق الشريط السفلي مباشرة، فتح ملف على اليمين، بدل أن يكون أحدهما فوق الآخر إجراءان جديدان في قائمة إجراءات القناة: القفل والتخطي. يعملان على القنوات المحددة، ويظهران في الملفات التي تخزّنهما وحدها</item>
+        <item>2.7|شريط الأقسام الخمسة أصبح في أسفل كل شاشة: الشاشة الأولى، والقنوات، والأقمار، والملف، والإعدادات من أي شاشة، زر القسم ينقلك إلى قسمه، وزر الإعدادات يفتح الإعدادات فتح ملف وآخر ملف بقيا في أعلى الشاشة الأولى زر خيارات زال من الشاشة الأولى، وأوامره الأربعة كلها في الإعدادات</item>
+        <item>2.6|الشريط السفلي أصبح ملتصقًا بأسفل الشاشة ولا يخرج عنها، مهما كبّرتَ حجم الخط أو حجم العرض الشريط موجود في الشاشة الأولى أيضًا، فتصل إلى أي قسم قبل أن تفتح ملفًا قبل فتح ملف، أزرار الأقسام تقول: افتح ملفًا أولًا</item>
+        <item>2.5|الأقسام الخمسة أصبحت شريطًا واحدًا في أسفل الشاشة فوق زر الرئيسية: القنوات، الأقمار، المفضلة، الملف، الإعدادات حُذف التكرار: لا عنوان فوق كل زر، وزر خيارات زال لأن أوامره في تبويبَي الملف والإعدادات اسم البرنامج كان يُقرأ مرتين عند المرور على الشاشة، والآن مرة واحدة</item>
+        <item>2.4|كل أمر يقول نتيجته: نقل القناة إلى قائمة المنقول، ونقل المجموعة، والحذف، والتسمية، والتفضيل، والحفظ. تُعلَن بعد أن يُغلق المربع، فلا يضيع الكلام معه مربع النقل يقبل اسم القناة كما وُعد من الأول، لا الرقم وحده مربع النقل يفهم الرقم الذي تقرأه على السطر: تضع المجموعة قبل القناة التي تحمل ذلك الرقم الحذف والنقل يعملان على ما تراه في الشاشة وحدها: في عرض التردد لا تمسّ قنوات تردد آخر</item>
+        <item>2.3|تعريب الأسماء أصبح بيدك: خانة لكل اسم تختارها أو تتركها، وخانة أعلى القائمة تشغّل الجميع أو توقفه لم تبقَ كلمة إنجليزية في الشاشة العربية: شاشة مراجعة الأسماء أصبحت تتبع لغة البرنامج خمسة أقسام في شاشة القنوات: إدارة القنوات، إدارة الأقمار، إدارة المفضلة، الملف، الإعدادات صفحة إدارة الأقمار: العنصر (قمر أو تردد) ثم الإجراء ثم تنفيذ، لرفع القمر أو إنزاله أو نقله إلى رقم أو تسميته أو حذفه، وتعديل التردد أو حذفه أزرار تحرير القنوات أصبحت قائمة إجراء واحدة وزر تنفيذ، والعرض أصبح أول خطوة في إدارة القنوات</item>
+        <item>2.2|تنزيل الترددات من الموقع العام يعمل من جديد، والمصدر الافتراضي أصبح قائمة البرنامج</item>
+        <item>2.1|تعريب أسماء القنوات يعمل على كل الملفات المدعومة، لا على ملفات آيكون وحدها حدّ الاسم أصبح حدّ كل ملف: ٣٢ بايت في آيكون، و٤٢ حرفًا في صن بلص، وأوسع في إنجما٢ وHello Box 8 والفانوس وHero وStarNet قائمة الأقمار: اسم القمر كما هو في الملف، ثم موضعه مثل سبع درجات غرب، ثم رقمه في القائمة زر القمر يعرض الاسم والموضع، بلا كلمة القمر رسالة الحذف أصبحت قصيرة</item>
+        <item>2.0|صندوق القمر في أعلى شاشة القنوات: تختار القمر مرة واحدة، فتعمل كل الأوامر داخله الافتراضي عند فتح أي ملف: نايل سات، وإن لم يكن في الملف فالقمر الذي فيه أكثر القنوات قائمة الأقمار مرتبة بالأكبر عددًا من القنوات، ويظهر مع كل قمر اسمه وموضعه ورقمه في القائمة كل الأقمار صف في القائمة نفسها، واختيارك يُحفظ لكل ملف الحذف والنقل والتسمية والتفضيل تعمل على قنوات القمر المختار وحده، ويقول سطر الحالة ما بقي في المنقول</item>
+        <item>1.9|الأجهزة المدعومة أصبحت قائمة تُقرأ كاملة بقارئ الشاشة، اسم كل جهاز ونوع ملفه القائمة تعرض المعلومات وحدها، ولا تفتح ملفًا ولا تنقلك إلى مكان آخر مجموعات بعناوين: عائلة آيكون، وعائلة Hero و StarNet، والفانوس السحري، وHello Box 8، وصن بلص وتايجر و Qviart، وإنجما٢ فتح الملفات يبقى من زر فتح ملف في الشاشة الأولى إصلاح: كان قارئ الشاشة يقرأ سطر التنبيه فقط ولا يصل إلى أسماء الأجهزة</item>
+        <item>1.8|ترتيب جديد للشاشات: كل أمر في مكان واحد، وترتيب الشاشة يسير بترتيب العمل شاشة البداية: زرّان وسطر حالة، وما يُستخدم نادرًا في زر خيارات واحد شاشة القنوات: مجموعات العرض والتعديل والأسماء والترددات والحفظ، وحُذف زر القائمة الذي كان يكرر أوامر الشاشة القائمة السريعة: تسمية، تفضيل، نقل، ثم الحذف آخرًا شاشة المفاتيح: ثلاثة أقسام بعناوين: التنقل، التعديل، الحفظ، تُقرأ بالترتيب مع قارئ الشاشة</item>
+        <item>1.7|تعريب أسماء القنوات من قاموس مدمج يعمل دون إنترنت، مع ترجمة اختيارية عبر الإنترنت للأسماء غير المعروفة ضبط كل اسم على الحد الذي يقبله الجهاز، واختصار ما يزيد عليه مراجعة كل اسم قبل الحفظ وتعديله بيدك الحفظ يكتب نسخة جديدة باسم يحمل تاريخ اليوم، والملف الأصلي لا يُمَس اسم جديد للتطبيق: Satellite Devices — Channel Editor رمز جديد وألوان جديدة للواجهة، مع تقسيم الشاشات إلى أقسام بعناوين</item>
+        <item>1.6|إضافة تحميل ملف ترددات من قائمة البرنامج أو من موقع عام دمج الترددات الجديدة في ملفك دون تكرار ودون حذف استيراد ملف ترددات من الجهاز إضافة فلترَي القنوات التجريبية والقنوات المعطوبة إشعار عند تحديث ملف القنوات أو ملف الأقمار</item>
+        <item>1.4|فتح ملفات صن بلص DK وإنجما٢ وتايجر و Qviart الحفظ دون تعديل يعيد الملف نفسه تمامًا رفض صور الفلاش الكاملة قبل فتحها</item>
+        <item>1.3|أُضيفت صفحة مستجدات النسخة تعرض ما تغير في كل إصدار، وتظهر مرة واحدة بعد كل تحديث.</item>
+        <item>1.2|أُضيف فتح ملف قنوات الفانوس السحري T21 Pro Max. أُضيف فتح ملف قنوات رسيفرات Hero V3 و StarNet 4000 Twin Plus و StarNet 5000. أُضيف ترتيب مجموعات المفضلة وإعادة تسميتها، وترتيب قنوات كل مجموعة. أُصلح ترتيب قنوات Hello Box 8 وأرقامها بعد النقل، وقراءة المفضلة فيها. أصبح رقم الإصدار ظاهرًا في شاشة البداية وفي حول البرنامج.</item>
+
+===== values-en (old changelog array, 89 items) =====
+<item>5.8|A long press on a channel opens its actions on that channel: move, delete, rename, favourite, lock, skip, while the bar keeps working on the selection.</item>
+        <item>5.8|Channel numbers follow the view: each satellite starts at one, encrypted only starts at one, radio too, and the numbering inside the file stays as it is.</item>
+                <item>5.6|The sections bar now disappears completely while a dialog is open and returns as it was when it closes.</item>
+        <item>5.6|Names that do not fit the space in the file are listed on their own with shorter suggestions, and a name longer than the limit is never saved.</item>
+        <item>5.4|The app opens db15S channel files, and they are opened and saved exactly as they are, byte for byte.</item>
+        <item>5.4|153 new channel names were added to the dictionary.</item>
+        <item>5.4|The east and west direction of a satellite is read from the right bit, and satellites with an empty name no longer disappear from the list.</item>
+        <item>5.4|The satellite list on the channel screen shows only the satellites that hold channels, and every satellite stays on the transponders page.</item>
+        <item>5.4|Choosing a satellite starts at its first channel.</item>
+        <item>5.4|When a file with many satellites is opened, a dropdown appears to choose the satellite from, then confirm.</item>
+        <item>5.4|Adding transponders says how many were not added because their satellite is not in the file.</item>
+        <item>5.4|Opening, saving and arabizing say they started and work in the background, then say they finished.</item>
+        <item>5.4|If the satellite you are working on disappears, the app moves to a satellite that holds channels and says its name.</item>
+        <item>5.4|If the file is not saved because a channel name is longer than the limit, the app says the channel number.</item>
+        <item>5.4|After saving, the app says that undo is no longer available.</item>
+        <item>5.4|The supported devices screen shows the devices whose files the app really opens, one device per line.</item>
+        <item>5.4|The CHL channel file of Bego receivers can now be saved after editing: renaming, order, favourites, lock and skip, and deleting or adding channels, transponders and satellites. What was not edited stays byte for byte as it was.</item>
+                                <item>5.0|The app now opens db15S channel files, and new channel names have been added to the dictionary.</item>
+                                <item>5.0|The satellite list on the channels screen now shows only the satellites that hold channels, and every satellite is still there on the transponders page.</item>
+                                <item>5.0|Choosing a satellite now starts the list at its first channel instead of the last channel of the one before it.</item>
+                                <item>4.11|The app now opens newer Sunplus files that carry country and language tables, and new channel names have been added to the dictionary.</item>
+                                <item>4.10|The app now opens newer Sunplus files that use the new transponder and channel record sizes, and new channel names have been added to the dictionary.</item>
+<item>4.9|Arabic channel names now read correctly from Sunplus files, and new channel names have been added to the dictionary.</item>
+<item>4.8|Channel names are now read from receiver files without kashida padding, and search finds them by their plain names. CHL channel files from Bego receivers now open for reading only.</item>
+        <item>4.6|The app now reads Turkish channel names stored in an old encoding and writes them in Arabic.</item>
+        <item>4.6|The arabization dictionary gained new channel names from Badr 26 and from open databases.</item>
+        <item>4.5|A satellite picker page when a file opens, repair of channel names stored in an old Arabic encoding, a dictionary grown with new Egyptian and Arabic channel names, a fix for reading satellite positions above 100 degrees, and a fix for the Replace two channels button label.</item>
+        <item>4.3|The arabization dictionary now knows whole channel names, and works on names that end with HD or SD.</item>
+        <item>4.2|Arabizing names now translates each word on its own and knows the definite article al, and there is a box to choose the arabization method, then Run.</item>
+        <item>4.2|The channel actions now include replacing two channels by number, with an option to delete the replaced channel.</item>
+        <item>4.2|A duplicate channels list was added: it gathers the repeated names in the file, shows their numbers, and replaces two channels from it.</item>
+        <item>4.2|An undo button was added: it takes back the last action in the working copy before saving.</item>
+        <item>4.2|The app now has one icon on every Android version: a dish and a satellite on a night sky.</item>
+        <item>4.2|The page background is now a dark night sky with faint stars and a small dish in the corner.</item>
+        <item>4.2|The settings page now shows the settings alone and has a back button, with no section bar.</item>
+        <item>4.0|Importing transponders now starts with a satellite page: no satellite starts chosen, and only the ones you choose are merged</item>
+        <item>3.9.13|The list name is now the same in the guide and in the what\'s new page: The program\'s list</item>
+        <item>3.9.12|The list name in the transponder download window is now The program\'s list</item>
+        <item>3.9.11|The polarity options now read Horizontal H and Vertical V</item>
+        <item>3.9.10|The guide is updated for the 3.9.9 changes</item>
+        <item>3.9.9|Editing a transponder now saves its polarity, horizontal or vertical, together with the frequency and the symbol rate</item>
+        <item>3.9.9|Deleting a transponder deletes its channels and renumbers the transponders that remain</item>
+        <item>3.9.9|Choosing edit or add now opens the transponder box straight away</item>
+        <item>3.9.8|The guide is now in English and French, and the three join lines are in English and French too</item>
+        <item>3.9.5|The list is now named Channel Editor list in the transponder download window</item>
+        <item>3.9.4|The user guide is now inside the app, split into sections opened from the settings</item>
+        <item>3.9.3|Backup before saving is now on from the first run, and can be turned off in the settings</item>
+        <item>3.9.2|Arabic-Indic digits are now on from the first run, and can be turned off in the settings</item>
+        <item>3.9.2|The file opened message is now read after one and a half seconds instead of two and a half</item>
+        <item>3.9.1|The file opened message and the open a file first message are heard again, and they are read in full once the list has finished</item>
+        <item>3.9|The file opened message and the open a file first message are now heard in full, because the message waits for the screen reader to finish before it is read</item>
+        <item>3.8|Tapping a satellite selects it and tapping again clears it, with the number of selected satellites announced</item>
+        <item>3.8|Long-pressing a satellite opens the place-number box to move it</item>
+        <item>3.8|Raising and lowering a satellite now work on every selected satellite, and a button moves the selection to a number</item>
+        <item>3.8|The keyboard now opens in every text box when its window opens and when the box is touched; in some windows it did not appear at all</item>
+        <item>3.8|A share button was added to the file menu, and after saving the app asks whether to share</item>
+        <item>3.8|The message that asks to open a file first now stays longer on screen and is announced in full to the screen reader</item>
+        <item>3.7|Every text box in the app now opens the keyboard as soon as its window opens, and the number fields open the numeric keypad</item>
+        <item>3.6|A transponder page was added to the file menu, with edit, delete and add</item>
+        <item>3.6|The transponder chooser shows how many channels each one holds, and says no channels for an empty one</item>
+        <item>3.6|Deleting a transponder asks first, naming the frequency and its channel count, and deletes its channels with it</item>
+        <item>3.6|Adding refuses a transponder that already exists on the same satellite, and a new one holds no channels until it is scanned</item>
+        <item>3.5|A search-by-channel-number button was added under the search-by-name button; type the number in it and it goes to that channel as you type</item>
+        <item>3.4|Search by name was added to the channels screen, and shows the matching channels in the current view</item>
+        <item>3.4|The go-to-channel-number button and its box were removed, and the number is now typed on the list itself</item>
+        <item>3.4|Typing a number on the channel list now moves to that channel as you type, accepts Arabic-Indic and Western digits, and backspace shortens the number</item>
+        <item>3.4|The status line now counts the selected channels against all channels in the file, like Selected: 3 of 8244</item>
+        <item>3.4|A percentage progress bar was added to the bulk rename and the other long jobs, announced every ten percent, and it says when it is done</item>
+        <item>3.4|The search box also accepts a plain number, and goes to that channel instead of searching names</item>
+        <item>3.3|Settings now holds a text size in four steps, normal by default, which is today\'s size Settings now holds an Arabic-Indic digits switch, off by default A go-to-channel-number command was added to the channels screen; it does not change the file A backup-before-saving switch was added, off by default The status line now says how many are selected out of the total, and updates with every selection</item>
+        <item>3.1|The Keys button and its dialog were removed from Settings; it only described touch gestures The supported devices button was removed from Settings; the list opens from About Settings now holds the language button, About, and the bottom bar</item>
+        <item>3.0|Lock and Skip now ask before they run, and the question states how many channels are selected Select all now takes you to the move list so you see what you picked, and clearing brings you back to the channels Choosing a satellite now says how many channels it holds On opening a file it starts on Nilesat and says that satellite\'s channel count alone, or the satellite with the most channels when the file has no Nilesat</item>
+        <item>2.9|The action button now reads Channel actions and opens the same list of actions Select all was added; it turns into Clear selection once everything shown is marked, and it works with whichever action you then pick The channel list is now limited in height, so it no longer fills the screen, and arrow navigation is unchanged Choosing a satellite now shows that satellite\'s channels only, free and encrypted, and clears any other filter</item>
+        <item>2.8|The channel move box now opens a number pad only; the letter keyboard appears only when renaming The screen title now wraps onto a second line instead of being cut off, on every screen, at any font size On the first screen, open file and last file now sit side by side just above the bottom bar, open file on the right, instead of one above the other Two new actions in the channel action list: lock and skip. They work on the selected channels, and appear only for files that store them</item>
+        <item>2.7|The five-section bar is now at the bottom of every screen: the first screen, channels, satellites, file and settings From any screen, a section button takes you to its section, and the settings button opens settings Open file and last file stayed at the top of the first screen The options button is gone from the first screen; all four of its commands are in settings</item>
+        <item>2.6|The bottom bar now sits flush with the bottom of the screen and can no longer fall off it, whatever the font or display size The bar is on the first screen too, so every section is reachable before a file is open Before a file is open, the section buttons say: open a file first</item>
+        <item>2.5|The five sections became one bar at the bottom of the screen, just above the Home button: channels, satellites, favourites, file, settings The repetition is gone: no heading over every button, and the Options button is gone because its commands live in the file and settings tabs The app name was read twice when moving through the screen, and now once</item>
+        <item>2.4|Every action says its result: taking a channel to the move list, moving the group, deleting, renaming, favouriting and saving. The result is announced after the box closes, so it is no longer lost with it The move box takes a channel name again, as it was promised at first, not only a number The move box reads the number printed on the row: the group goes in front of the channel that carries that number Delete and move act on what the screen is showing only: in a transponder view they never touch another transponder\'s channels</item>
+        <item>2.3|The Arabized names are yours to pick: a box on every name to keep or drop, and a box at the top that turns them all on or off No English is left in the Arabic screen: the review screen now follows the app\'s language Five sections on the channels screen: channels, satellites, favourites, file, settings A manage page for satellites and transponders: pick the element, pick the action, press Run to move a satellite up, down or to a number, rename or delete it, or to edit or delete a transponder The channel edit buttons became one action list and a Run button, and the view comes first in channel management</item>
+        <item>2.2|The transponder download from the public site works again, and the default source is The program\'s list</item>
+        <item>2.1|Arabizing channel names now works on every supported file, not only iCon files The name limit is each file\'s own: 32 bytes in iCon, 42 letters in Sunplus, roomier in Enigma2, Hello Box 8, the Lantern, Hero and StarNet The satellite list reads: the name as stored, then its position such as seven degrees west, then its number in the list The satellite button shows the name and the position, without the word Satellite The delete message is short</item>
+        <item>2.0|A satellite box at the top of the channels screen: pick the satellite once and every command works inside it The default on opening a file is Nilesat, and the satellite with the most channels when the file has no Nilesat The satellite list is ordered by channel count, biggest first, and each row shows the name, the position and the number in the list All satellites is a row in the same list, and the choice is remembered for each file Delete, move, rename and favourite work on the chosen satellite\'s channels only, and the status line says what remains in the moved list</item>
+        <item>1.9|The supported devices screen is now a list the screen reader reads in full, each device with the file it uses The list only shows information; it does not open a file or take you anywhere Grouped under headings: the iCon family, the Hero and StarNet family, Magic Lantern, Hello Box 8, Sunplus, Tiger and Qviart, and Enigma2 Opening files stays on the Open file button on the first screen Fix: the screen reader used to read only the hint line and never reached the device names</item>
+        <item>1.8|A new arrangement for the screens: every command in one place, and each screen follows the order of the work The first screen: two buttons and a status line, with the rarely used commands under one Options button The channels screen: groups for view, edit, names, transponders and saving, and the old menu button that repeated the screen\'s commands is gone The quick menu: rename, favourite, move, then delete last The keys screen: three sections with headings, moving around, editing and saving, read in order by the screen reader</item>
+        <item>1.7|Arabizing channel names from a built-in dictionary that works offline, with optional online translation for names it does not know Every name is fitted to the limit the device accepts, and shortened when it is longer Every name can be reviewed and edited by hand before saving Saving writes a new copy named with today\'s date, and the original file is never touched A new name for the app: Satellite Devices — Channel Editor A new icon and a new colour scheme, with the screens divided into sections</item>
+        <item>1.6|Downloading a transponder file from The program\'s list or from a public site Merging the new transponders into your file with no duplicates and no deletions Importing a transponder file from the device Adding the two filters for test channels and broken channels A notice when the channel list or the satellite list is updated</item>
+        <item>1.4|Sunplus DK, Enigma2, Tiger and Qviart files can now be opened. Saving without changes gives back exactly the same file. Full flash images are refused before they are opened.</item>
+        <item>1.3|Added the What changed page, which lists each version and shows once after every update.</item>
+        <item>1.2|Added opening the Magic Lantern T21 Pro Max channel list. Added opening the channel lists of the Hero V3, StarNet 4000 Twin Plus and StarNet 5000. Added ordering and renaming of favourite groups, and ordering the channels inside a group. Fixed channel order and numbers after a move in Hello Box 8 files, and reading their favourites. The version number now shows on the start screen and in About.</item>
+
+===== values-fr (old changelog array, 89 items) =====
+<item>5.8|Un appui long sur une chaîne ouvre ses actions sur cette chaîne : déplacer, supprimer, renommer, favori, verrouiller, ignorer, et la barre continue d\'agir sur la sélection.</item>
+        <item>5.8|Les numéros suivent l\'affichage : chaque satellite commence à un, les cryptées aussi, la radio de même, et la numérotation du fichier ne change pas.</item>
+                <item>5.6|La barre des sections disparaît complètement pendant qu\'une fenêtre est ouverte et revient telle quelle à sa fermeture.</item>
+        <item>5.6|Les noms qui ne tiennent pas dans la place du fichier sont listés à part avec des suggestions plus courtes, et un nom plus long que la limite n\'est jamais enregistré.</item>
+        <item>5.4|L\'application ouvre les fichiers de chaînes db15S, et ils sont ouverts et enregistrés tels quels, octet par octet.</item>
+        <item>5.4|153 nouveaux noms de chaînes ont été ajoutés au dictionnaire.</item>
+        <item>5.4|L\'orientation du satellite, est ou ouest, est lue depuis le bon bit, et les satellites dont le nom est vide ne disparaissent plus de la liste.</item>
+        <item>5.4|La liste des satellites sur l\'écran des chaînes n\'affiche que les satellites qui contiennent des chaînes, et tous les satellites restent sur la page des fréquences.</item>
+        <item>5.4|Choisir un satellite commence à sa première chaîne.</item>
+        <item>5.4|À l\'ouverture d\'un fichier qui contient beaucoup de satellites, une liste déroulante permet de choisir le satellite, puis de confirmer.</item>
+        <item>5.4|L\'ajout de transpondeurs dit combien n\'ont pas été ajoutés faute de satellite dans le fichier.</item>
+        <item>5.4|L\'ouverture, l\'enregistrement et l\'arabisation disent qu\'ils ont commencé et travaillent en arrière-plan, puis disent qu\'ils sont terminés.</item>
+        <item>5.4|Si le satellite sur lequel vous travaillez disparaît, l\'application passe à un satellite qui contient des chaînes et dit son nom.</item>
+        <item>5.4|Si le fichier n\'est pas enregistré parce qu\'un nom de chaîne dépasse la limite, l\'application dit le numéro de la chaîne.</item>
+        <item>5.4|Après l\'enregistrement, l\'application dit que le retour en arrière n\'est plus possible.</item>
+        <item>5.4|L\'écran des appareils pris en charge montre les appareils dont l\'application ouvre vraiment les fichiers, un appareil par ligne.</item>
+        <item>5.4|Le fichier de chaînes CHL des récepteurs Bego peut désormais être enregistré après modification : renommage, ordre, favoris, verrouillage et saut, et suppression ou ajout de chaînes, de transpondeurs et de satellites. Ce qui n\'a pas été modifié reste identique octet pour octet.</item>
+                                <item>5.0|L\'application ouvre désormais les fichiers de chaînes db15S, et de nouveaux noms de chaînes ont été ajoutés au dictionnaire.</item>
+                                <item>5.0|La liste des satellites de l\'écran des chaînes n\'affiche plus que les satellites qui contiennent des chaînes, et tous les satellites restent sur la page des transpondeurs.</item>
+                                <item>5.0|Choisir un satellite place désormais la liste sur sa première chaîne au lieu de la dernière chaîne du précédent.</item>
+                                <item>4.11|L\'application ouvre désormais les fichiers Sunplus récents contenant des tables de pays et de langues, et de nouveaux noms de chaînes ont été ajoutés au dictionnaire.</item>
+                                <item>4.10|L\'application ouvre désormais les fichiers Sunplus récents qui utilisent les nouvelles tailles d\'enregistrement des transpondeurs et des chaînes, et de nouveaux noms de chaînes ont été ajoutés au dictionnaire.</item>
+<item>4.9|Les noms de chaînes arabes se lisent désormais correctement depuis les fichiers Sunplus, et de nouveaux noms de chaînes ont été ajoutés au dictionnaire.</item>
+<item>4.8|Les noms des chaînes sont désormais lus sans remplissage kachida, et la recherche les trouve sous leur nom simple. Les fichiers de chaînes CHL des récepteurs Bego s\'ouvrent maintenant en lecture seule.</item>
+        <item>4.6|L\'application lit maintenant les noms de chaînes turques enregistrés dans un ancien encodage et les écrit en arabe.</item>
+        <item>4.6|Le dictionnaire d\'arabisation a reçu de nouveaux noms de chaînes de Badr 26 et de bases de données ouvertes.</item>
+        <item>4.5|Une page de choix du satellite à l\'ouverture d\'un fichier, la réparation des noms de chaînes enregistrés dans un ancien encodage arabe, un dictionnaire enrichi de nouveaux noms de chaînes égyptiennes et arabes, la correction de la lecture des positions des satellites au-dessus de 100 degrés, et la correction du libellé du bouton Remplacer deux chaînes.</item>
+        <item>4.3|Le dictionnaire d\'arabisation connaît maintenant des noms de chaînes entiers, et il travaille sur les noms qui se terminent par HD ou SD.</item>
+        <item>4.2|L\'arabisation des noms traduit maintenant chaque mot à part et connaît l\'article défini al, et il y a une boîte pour choisir la méthode d\'arabisation, puis Exécuter.</item>
+        <item>4.2|Les actions des chaînes comprennent maintenant remplacer deux chaînes par numéro, avec une option pour supprimer la chaîne remplacée.</item>
+        <item>4.2|Une liste des chaînes en double a été ajoutée : elle rassemble les noms répétés du fichier, montre leurs numéros, et permet de remplacer deux chaînes.</item>
+        <item>4.2|Un bouton annuler a été ajouté : il annule la dernière action dans la copie de travail avant l\'enregistrement.</item>
+        <item>4.2|L\'application a maintenant une seule icône sur toutes les versions d\'Android : une parabole et un satellite sur un ciel de nuit.</item>
+        <item>4.2|Le fond des pages est maintenant un ciel de nuit sombre avec des étoiles discrètes et une petite parabole dans le coin.</item>
+        <item>4.2|La page des réglages n\'affiche plus que les réglages et a un bouton retour, sans barre de sections.</item>
+        <item>4.0|L\'importation des fréquences commence maintenant par une page des satellites : aucun n\'est coché au départ, et seuls ceux que vous cochez sont fusionnés</item>
+        <item>3.9.13|Le nom de la liste est maintenant le même dans le guide et dans la page des nouveautés : La liste du programme</item>
+        <item>3.9.12|Le nom de la liste dans la fenêtre de téléchargement des fréquences est maintenant La liste du programme</item>
+        <item>3.9.11|Les options de polarisation sont maintenant Horizontale H et Verticale V</item>
+        <item>3.9.10|Le guide est mis à jour pour les changements de 3.9.9</item>
+        <item>3.9.9|La modification d\'un transpondeur enregistre maintenant sa polarisation, horizontale ou verticale, avec la fréquence et le débit symbole</item>
+        <item>3.9.9|La suppression d\'un transpondeur supprime ses chaînes et renumérote les transpondeurs restants</item>
+        <item>3.9.9|Choisir modifier ou ajouter ouvre maintenant directement la fenêtre du transpondeur</item>
+        <item>3.9.8|Le guide existe désormais en anglais et en français, et les trois lignes d\'adhésion aussi</item>
+        <item>3.9.5|La liste s\'appelle maintenant Liste Channel Editor dans la fenêtre de téléchargement des transpondeurs</item>
+        <item>3.9.4|Le guide d\'utilisation est maintenant dans l\'application, divisé en sections ouvertes depuis les réglages</item>
+        <item>3.9.3|La copie de sécurité avant l\'enregistrement est maintenant activée dès le premier lancement et peut être désactivée dans les réglages</item>
+        <item>3.9.2|Les chiffres arabes indiens sont maintenant activés dès le premier lancement et peuvent être désactivés dans les réglages</item>
+        <item>3.9.2|Le message d\'ouverture du fichier est maintenant lu après une seconde et demie au lieu de deux et demie</item>
+        <item>3.9.1|Les deux messages, fichier ouvert et ouvrez d\'abord un fichier, sont de nouveau entendus et lus en entier une fois la liste terminée</item>
+        <item>3.9|Le message d\'ouverture du fichier et celui qui demande d\'ouvrir un fichier sont maintenant entendus en entier, car le message attend que le lecteur d\'écran termine avant d\'être lu</item>
+        <item>3.8|Toucher un satellite le sélectionne et un second toucher le désélectionne, avec le nombre de satellites sélectionnés annoncé</item>
+        <item>3.8|Un appui long sur un satellite ouvre la case du numéro de place pour le déplacer</item>
+        <item>3.8|Monter et descendre un satellite agissent maintenant sur tous les satellites sélectionnés, et un bouton déplace la sélection vers un numéro</item>
+        <item>3.8|Le clavier s\'ouvre maintenant dans chaque champ de saisie à l\'ouverture de sa fenêtre et au toucher du champ ; dans certaines fenêtres il n\'apparaissait pas du tout</item>
+        <item>3.8|Un bouton de partage a été ajouté au menu du fichier, et après l\'enregistrement l\'application demande s\'il veut partager</item>
+        <item>3.8|Le message qui demande d\'ouvrir un fichier reste maintenant plus longtemps à l\'écran et est annoncé en entier au lecteur d\'écran</item>
+        <item>3.7|Chaque champ de saisie ouvre maintenant le clavier dès l\'ouverture de sa fenêtre, et les champs numériques ouvrent le pavé numérique</item>
+        <item>3.6|Une page de transpondeurs a été ajoutée au menu du fichier, avec modification, suppression et ajout</item>
+        <item>3.6|Le choix du transpondeur montre combien de chaînes chacun contient, et dit aucune chaîne pour un transpondeur vide</item>
+        <item>3.6|La suppression demande confirmation, en nommant la fréquence et le nombre de chaînes, et supprime ses chaînes avec lui</item>
+        <item>3.6|L\'ajout refuse un transpondeur déjà présent sur le même satellite, et un nouveau n\'a aucune chaîne avant le balayage</item>
+        <item>3.5|Un bouton de recherche par numéro de chaîne a été ajouté sous le bouton de recherche par nom ; on y écrit le numéro et il va à cette chaîne pendant la frappe</item>
+        <item>3.4|La recherche par nom a été ajoutée à l\'écran des chaînes, et affiche les chaînes correspondantes dans la vue actuelle</item>
+        <item>3.4|Le bouton d\'accès au numéro de chaîne et sa boîte ont été supprimés, et le numéro s\'écrit maintenant sur la liste elle-même</item>
+        <item>3.4|Écrire un numéro sur la liste des chaînes amène maintenant à cette chaîne pendant la frappe, accepte les chiffres arabes indiens et occidentaux, et la touche retour raccourcit le numéro</item>
+        <item>3.4|La ligne d\'état compte maintenant les chaînes sélectionnées sur toutes les chaînes du fichier, par exemple Sélectionnées : 3 sur 8244</item>
+        <item>3.4|Une barre de progression en pourcentage a été ajoutée au renommage en masse et aux autres tâches longues, annoncée tous les dix pour cent, et elle dit quand c\'est terminé</item>
+        <item>3.4|La boîte de recherche accepte aussi un numéro seul, et va à cette chaîne au lieu de chercher un nom</item>
+        <item>3.3|Les paramètres offrent maintenant une taille de texte en quatre pas, normale par défaut, celle d\'aujourd\'hui Les paramètres offrent maintenant un commutateur de chiffres arabes indiens, désactivé par défaut Une commande Aller au numéro de chaîne a été ajoutée à l\'écran des chaînes ; elle ne modifie pas le fichier Un commutateur de copie de sécurité avant l\'enregistrement a été ajouté, désactivé par défaut La ligne d\'état indique maintenant le nombre de chaînes sélectionnées sur le total, et se met à jour à chaque sélection</item>
+        <item>3.1|Le bouton Touches et sa fenêtre ont été retirés des paramètres ; il ne décrivait que les gestes tactiles Le bouton des appareils pris en charge a été retiré des paramètres ; la liste s\'ouvre depuis À propos Les paramètres ne gardent que le bouton de langue, À propos et la barre du bas</item>
+        <item>3.0|Verrouiller et Ignorer demandent maintenant confirmation avant d\'agir, et la question indique le nombre de chaînes sélectionnées Tout sélectionner vous amène maintenant à la liste de déplacement pour voir ce que vous avez coché, et l\'effacement vous ramène aux chaînes Le choix d\'un satellite indique maintenant son nombre de chaînes À l\'ouverture d\'un fichier, l\'application démarre sur Nilesat et annonce le nombre de chaînes de ce satellite seul, ou le satellite qui en a le plus si le fichier n\'a pas Nilesat</item>
+        <item>2.9|Le bouton d\'action s\'appelle maintenant Actions des chaînes et ouvre la même liste d\'actions Tout sélectionner a été ajouté ; il devient Effacer la sélection quand tout est coché, et agit avec l\'action que vous choisissez La liste des chaînes a maintenant une hauteur limitée et ne remplit plus l\'écran ; la navigation par les flèches ne change pas Le choix d\'un satellite n\'affiche plus que ses chaînes, claires et cryptées, et efface tout autre filtre</item>
+        <item>2.8|Le cadre de déplacement des chaînes n\'ouvre plus qu\'un pavé numérique ; le clavier de lettres n\'apparaît qu\'au renommage Le titre de l\'écran passe maintenant sur une deuxième ligne au lieu d\'être coupé, sur tous les écrans, quelle que soit la taille de police Sur le premier écran, ouvrir un fichier et le dernier fichier sont maintenant côte à côte juste au-dessus de la barre du bas, ouvrir un fichier à droite, au lieu de l\'un sous l\'autre Deux nouvelles actions dans la liste des actions de chaîne : verrouiller et ignorer. Elles agissent sur les chaînes sélectionnées et n\'apparaissent que pour les fichiers qui les stockent</item>
+        <item>2.7|La barre des cinq sections est maintenant en bas de chaque écran : le premier écran, les chaînes, les satellites, le fichier et les paramètres Depuis n\'importe quel écran, un bouton de section mène à sa section, et le bouton des paramètres ouvre les paramètres Ouvrir un fichier et le dernier fichier restent en haut du premier écran Le bouton d\'options a disparu du premier écran ; ses quatre commandes sont toutes dans les paramètres</item>
+        <item>2.6|La barre du bas est désormais collée au bas de l\'écran et ne peut plus en sortir, quelle que soit la taille de police ou d\'affichage La barre est aussi sur le premier écran : chaque section est accessible avant l\'ouverture d\'un fichier Avant l\'ouverture d\'un fichier, les boutons de section disent : ouvrez d\'abord un fichier</item>
+        <item>2.5|Les cinq sections sont devenues une seule barre en bas de l\'écran, juste au-dessus du bouton Accueil : chaînes, satellites, favoris, fichier, paramètres Les répétitions ont disparu : plus de titre au-dessus de chaque bouton, et le bouton Options a disparu car ses commandes sont dans les onglets fichier et paramètres Le nom de l\'application était lu deux fois en parcourant l\'écran, et maintenant une seule fois</item>
+        <item>2.4|Chaque action dit son résultat : mettre une chaîne dans la liste de déplacement, déplacer le groupe, supprimer, renommer, mettre en favori et enregistrer. Le résultat est annoncé après la fermeture du cadre, il n\'est plus perdu avec lui Le cadre de déplacement accepte de nouveau un nom de chaîne, comme promis au départ, et pas seulement un numéro Le cadre de déplacement comprend le numéro affiché sur la ligne : le groupe se place devant la chaîne qui porte ce numéro La suppression et le déplacement n\'agissent que sur ce que l\'écran montre : dans une vue de transpondeur, jamais sur un autre transpondeur</item>
+        <item>2.3|Les noms arabisés sont à vous de choisir : une case par nom à garder ou écarter, et une case en haut qui les active ou les désactive tous Plus d\'anglais dans l\'écran arabe : l\'écran de révision suit maintenant la langue de l\'application Cinq sections dans l\'écran des chaînes : chaînes, satellites, favoris, fichier, paramètres Une page pour les satellites et les transpondeurs : choisissez l\'élément, l\'action, puis Exécuter pour monter, descendre ou déplacer un satellite, le renommer ou le supprimer, ou pour modifier ou supprimer un transpondeur Les boutons d\'édition des chaînes sont devenus une liste d\'actions et un bouton Exécuter, et l\'affichage passe en premier dans la gestion des chaînes</item>
+        <item>2.2|Le téléchargement des transpondeurs depuis le site public fonctionne de nouveau, et la source par défaut est La liste du programme</item>
+        <item>2.1|L\'arabisation des noms fonctionne désormais sur tous les fichiers pris en charge, pas seulement sur iCon La limite du nom est celle de chaque fichier : 32 octets pour iCon, 42 lettres pour Sunplus, plus large pour Enigma2, Hello Box 8, la Lanterne, Hero et StarNet La liste des satellites se lit : le nom tel qu\'il est enregistré, puis sa position, puis son numéro dans la liste Le bouton satellite affiche le nom et la position, sans le mot Satellite Le message de suppression est court</item>
+        <item>2.0|Une case satellite en haut de l\'écran des chaînes : choisissez le satellite une fois et chaque commande agit à l\'intérieur Par défaut à l\'ouverture d\'un fichier : Nilesat, et le satellite qui a le plus de chaînes si le fichier n\'a pas Nilesat La liste des satellites est triée par nombre de chaînes, le plus grand d\'abord, et chaque ligne affiche le nom, la position et le numéro dans la liste Tous les satellites est une ligne de la même liste, et le choix est retenu pour chaque fichier Supprimer, déplacer, renommer et favori agissent sur les chaînes du satellite choisi seulement, et la ligne d\'état dit ce qui reste dans la liste des déplacées</item>
+        <item>1.9|L\'écran des appareils pris en charge est maintenant une liste que le lecteur d\'écran lit en entier, chaque appareil avec le fichier qu\'il utilise La liste ne fait qu\'informer ; elle n\'ouvre aucun fichier et ne mène nulle part Groupée sous des titres : la famille iCon, la famille Hero et StarNet, Magic Lantern, Hello Box 8, Sunplus, Tiger et Qviart, et Enigma2 L\'ouverture des fichiers reste sur le bouton Ouvrir un fichier du premier écran Correction : le lecteur d\'écran ne lisait que la ligne d\'indication et n\'atteignait jamais les noms des appareils</item>
+        <item>1.8|Une nouvelle disposition des écrans : chaque commande à un seul endroit, et chaque écran suit l\'ordre du travail Le premier écran : deux boutons et une ligne d\'état, les commandes rares étant sous un seul bouton Options L\'écran des chaînes : des groupes pour l\'affichage, la modification, les noms, les transpondeurs et l\'enregistrement, et l\'ancien bouton de menu qui répétait les commandes de l\'écran a disparu Le menu rapide : renommer, favori, déplacer, puis supprimer en dernier L\'écran des touches : trois sections avec titres, se déplacer, modifier et enregistrer, lues dans l\'ordre par le lecteur d\'écran</item>
+        <item>1.7|Arabisation des noms de chaînes à partir d\'un dictionnaire intégré qui fonctionne hors ligne, avec traduction en ligne facultative des noms inconnus Chaque nom est ajusté à la limite acceptée par l\'appareil, et abrégé s\'il est plus long Chaque nom peut être vérifié et modifié à la main avant l\'enregistrement L\'enregistrement écrit une nouvelle copie portant la date du jour, et le fichier d\'origine n\'est jamais modifié Un nouveau nom pour l\'application : Satellite Devices — Channel Editor Une nouvelle icône et de nouvelles couleurs, avec des écrans divisés en sections</item>
+        <item>1.6|Téléchargement d\'un fichier de transpondeurs depuis La liste du programme ou depuis un site public Fusion des nouveaux transpondeurs dans votre fichier, sans doublon ni suppression Importation d\'un fichier de transpondeurs depuis l\'appareil Ajout des deux filtres des chaînes de test et des chaînes défectueuses Avis lorsque la liste des chaînes ou celle des satellites est mise à jour</item>
+        <item>1.4|Ouverture des fichiers Sunplus DK, Enigma2, Tiger et Qviart. Un enregistrement sans modification redonne exactement le même fichier. Les images flash complètes sont refusées avant d\'être ouvertes.</item>
+        <item>1.3|Ajout de la page Nouveautés , qui liste chaque version et s\'affiche une fois après chaque mise à jour.</item>
+        <item>1.2|Ajout de l\'ouverture de la liste de chaînes Magic Lantern T21 Pro Max. Ajout de l\'ouverture des listes de chaînes Hero V3, StarNet 4000 Twin Plus et StarNet 5000. Ajout du classement et du renommage des groupes de favoris, et du classement des chaînes d\'un groupe. Correction de l\'ordre et des numéros des chaînes après un déplacement dans les fichiers Hello Box 8, et de la lecture de leurs favoris. Le numéro de version s\'affiche maintenant sur l\'écran de démarrage et dans À propos.</item>

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.programstec.channeleditor"
+    android:versionCode="97"
+    android:versionName="6.11">
+
+    <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="34" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+
+    <!-- The only network use: the transponder list and its version document, over HTTPS. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:name=".CeApp"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity android:name=".ActionsActivity" android:exported="false" android:label="@string/actions_title" />
+        <activity android:name=".FilesActivity" android:exported="false" android:label="@string/files_title" />
+        <activity android:name=".SavedFilesActivity" android:exported="false" android:label="@string/saved_title" />
+
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" android:pathPattern=".*\\.nsvc" />
+                <data android:scheme="file" android:pathPattern=".*\\.nsvc" />
+                <data android:scheme="content" android:pathPattern=".*\\.ngz" />
+                <data android:scheme="file" android:pathPattern=".*\\.ngz" />
+                <data android:scheme="content" android:pathPattern=".*\\.chl" />
+                <data android:scheme="file" android:pathPattern=".*\\.chl" />
+                <data android:scheme="content" android:pathPattern=".*\\.sdx" />
+                <data android:scheme="file" android:pathPattern=".*\\.sdx" />
+                <data android:scheme="content" android:pathPattern=".*\\.hb8" />
+                <data android:scheme="file" android:pathPattern=".*\\.hb8" />
+                <data android:scheme="content" android:pathPattern=".*\\.xml" />
+                <data android:scheme="file" android:pathPattern=".*\\.xml" />
+                <data android:scheme="content" android:pathPattern=".*\\.db" />
+                <data android:scheme="file" android:pathPattern=".*\\.db" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" android:pathPattern=".*\\.cebak" />
+                <data android:scheme="file" android:pathPattern=".*\\.cebak" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" android:mimeType="application/x-channeleditor-backup" />
+                <data android:scheme="file" android:mimeType="application/x-channeleditor-backup" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ChannelsActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:windowSoftInputMode="stateHidden" />
+
+        <activity
+            android:name=".LongNamesActivity"
+            android:exported="false"
+            android:label="@string/long_title" />
+
+        <activity
+            android:name=".FileOpsActivity"
+            android:exported="false"
+            android:label="@string/section_file" />
+
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false"
+            android:label="@string/section_settings" />
+
+        <activity
+            android:name=".SatManageActivity"
+            android:exported="false"
+            android:label="@string/sat_manage"
+            android:windowSoftInputMode="stateHidden" />
+
+        <activity
+            android:name=".TpManageActivity"
+            android:exported="false"
+            android:label="@string/tp_manage_title"
+            android:windowSoftInputMode="stateHidden" />
+
+        <activity
+            android:name=".TpPickActivity"
+            android:exported="false"
+            android:label="@string/tp_pick_title" />
+
+        <activity
+            android:name=".TgActivity"
+            android:exported="false"
+            android:label="@string/btn_tg_join" />
+
+        <activity
+            android:name=".GuideActivity"
+            android:exported="false"
+            android:label="@string/section_guide" />
+
+        <activity
+            android:name=".GuideSectionActivity"
+            android:exported="false"
+            android:label="@string/section_guide" />
+
+        <activity
+            android:name=".ArabizeActivity"
+            android:exported="false"
+            android:label="@string/arabize_review"
+            android:windowSoftInputMode="stateHidden" />
+            <activity
+            android:name=".LiveActivity"
+            android:exported="false"
+            android:label="@string/live_title"
+            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+    </application>
+</manifest>

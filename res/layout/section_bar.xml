@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The five sections, in one bar at the bottom of every screen, the way True Fit holds
+     its tabs. Included by each screen so the bar is always the last thing on it. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bottomBar"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="6dp"
+    android:background="@drawable/bg_tabbar"
+    android:orientation="horizontal">
+
+    <Button android:id="@+id/tabSecChannels" style="@style/AppTab" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/tab_sec_channels" />
+    <Button android:id="@+id/tabSecSat" style="@style/AppTab" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/tab_sec_sat" />
+    <Button android:id="@+id/tabSecFav" style="@style/AppTab" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/tab_sec_fav" />
+    <Button android:id="@+id/tabSecFile" style="@style/AppTab" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/tab_sec_file" />
+    <Button android:id="@+id/tabSecSettings" style="@style/AppTab" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/tab_sec_settings" />
+</LinearLayout>

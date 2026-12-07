@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="guide_titles">
+        <item>Ce que fait le programme</item>
+        <item>Le fichier de chaînes et le fichier de réglages</item>
+        <item>Les récepteurs pris en charge</item>
+        <item>Avant de commencer</item>
+        <item>La barre du bas</item>
+        <item>L\'écran de départ</item>
+        <item>L\'écran des chaînes</item>
+        <item>La vue et le filtrage</item>
+        <item>Sélectionner les chaînes</item>
+        <item>La liste de transit</item>
+        <item>Les actions sur les chaînes</item>
+        <item>Analyser le chiffrement</item>
+        <item>La recherche</item>
+        <item>L\'écran des satellites</item>
+        <item>L\'écran des favoris</item>
+        <item>L\'écran du fichier</item>
+        <item>Télécharger les fréquences</item>
+        <item>La copie de sauvegarde</item>
+        <item>Arabiser les noms</item>
+        <item>Les paramètres</item>
+        <item>Avec un lecteur d\'écran</item>
+        <item>Ce que le programme ne fait pas</item>
+    </string-array>
+    <string-array name="guide_bodies">
+        <item>Un programme Android pour ranger les chaînes d\'un récepteur satellite directement depuis le téléphone, sans ordinateur. Vous ouvrez le fichier de chaînes, vous rangez les chaînes, les satellites et les fréquences, vous enregistrez le fichier, puis vous le remettez sur le récepteur. Il fonctionne sous Android 7 et versions suivantes, et fonctionne sans internet sauf à deux endroits cités dans ce guide.</item>
+        <item>Le fichier de chaînes porte les noms des chaînes, leur ordre, leurs fréquences et leurs satellites. Le fichier de réglages porte les réglages du récepteur. Le programme reconnaît le type du fichier par son contenu et non par son nom, donc un nom inhabituel s\'ouvre quand même.</item>
+        <item>Les récepteurs qu\'il ouvre : iCon Iron Pro, avec le fichier de chaînes nsvc et le fichier de réglages ngz. Hello Box 8 avec le fichier de réglages presetdata. Le Magic Lantern T21 Pro Max. Hero V3, StarNet 4000 Twin Plus et StarNet 5000. Sun Plus DK, Tiger et Qviart avec le fichier db15. Enigma2 avec le fichier texte lamedb.
+        Les images flash complètes sont refusées et ne s\'ouvrent pas, car leur écriture peut bloquer le récepteur.</item>
+        <item>Transférez le fichier de chaînes du récepteur vers la mémoire du téléphone avec une clé USB ou par la méthode que vous utilisez. Le programme ne lit pas depuis le récepteur et n\'écrit pas dessus.</item>
+        <item>En bas de chaque écran il y a cinq boutons dans cet ordre : Chaînes, Satellites, Favoris, Fichier, Paramètres. Chaque bouton vous mène à son écran. Sur l\'écran de départ aucun n\'est sélectionné, donc si vous en pressez un avant d\'ouvrir un fichier vous entendez : ouvrez d\'abord un fichier.</item>
+        <item>En haut se trouve le nom du programme, puis le numéro de version, puis la ligne de conduite : ouvrez un fichier de chaînes ou un fichier de réglages d\'un récepteur pris en charge pour commencer. Puis le bouton Ajouter un fichier et le bouton Dernier fichier. Ajouter un fichier montre les fichiers du téléphone pour en choisir un, et Dernier fichier rouvre le dernier fichier ouvert, et le dit s\'il n\'y a pas de fichier précédent.
+        Après le choix le programme dit le type du fichier ouvert, puis le satellite sur lequel il a commencé, qui est le satellite portant le plus grand nombre de chaînes, puis le nombre de chaînes dans la vue devant vous.
+        Sous les deux boutons se trouve le bouton Rejoindre le groupe et la chaîne. Il ouvre un écran avec les deux boutons d\'adhésion, l\'un pour le groupe et l\'autre pour la chaîne, avec une note demandant d\'écrire votre vrai nom lors de la demande d\'adhésion.</item>
+        <item>Cet écran est le cœur du programme, et il contient tout ce qui concerne les chaînes du fichier.
+        Ouvrir un fichier : quand le fichier contient des chaînes sur plusieurs satellites, le programme commence par la page du satellite, qui liste les satellites portant des chaînes et leur nombre. Choisissez le satellite, puis appuyez sur Confirmer, et seules ses chaînes apparaissent. Annuler ferme le fichier et revient au premier écran.
+        De haut en bas : le titre de l\'écran, puis les deux boutons de liste, la liste des chaînes et la liste de transit, puis le bouton satellite et le bouton fréquence, puis la ligne d\'état, puis la liste elle-même, puis le bouton de recherche par nom et le bouton de recherche par numéro de chaîne, puis une rangée avec la vue, les actions sur les chaînes et exécuter, puis une rangée avec arabiser les noms, analyser le chiffrement et tout sélectionner.
+        La liste montre cinq rangées et le reste défile. Chaque rangée se lit ainsi : le numéro de la chaîne, puis son nom, puis ouverte ou chiffrée, puis haute définition si elle l\'est, puis verrouillée ou ignorée si elle l\'est. Les rangées de la liste de transit indiquent aussi qu\'elles sont dans la liste de transit.
+        Le glissement du doigt à droite et à gauche vous déplace entre les deux listes.</item>
+        <item>Le bouton de la vue ouvre une liste de douze choix : toutes les chaînes de télévision, toutes les chaînes de radio, les chaînes de télévision ouvertes, les chaînes de télévision chiffrées, les chaînes de radio ouvertes, les chaînes de radio chiffrées, les chaînes d\'un satellite en télévision, les chaînes d\'un satellite en radio, les chaînes d\'une fréquence en télévision, les chaînes d\'une fréquence en radio, les chaînes de test, les chaînes en panne.
+        Dans la vue par satellite un bouton satellite apparaît pour choisir un satellite ou tous les satellites. Dans la vue par fréquence un bouton fréquence apparaît pour choisir une fréquence parmi les fréquences du satellite. Après chaque choix le programme dit le nom de la vue et le nombre de chaînes qu\'elle contient.</item>
+        <item>Une seule pression sur une chaîne l\'ajoute à la liste de transit, et le programme dit : ajoutée à la liste de transit, puis le nom de la chaîne, puis le nombre de chaînes de la liste de transit. Dans la liste de transit la pression sur la chaîne la remet dans la liste des chaînes.
+        Une double pression rapide ouvre le menu rapide : renommer, favori, déplacer, supprimer.
+        Une pression longue sur une chaîne ouvre la case du numéro de chaîne pour la déplacer seule.
+        Le bouton tout sélectionner sélectionne tout ce qui est dans la vue et vous emmène à la liste de transit, puis devient désélectionner tout.
+        Les chiffres que vous tapez sur la liste vous mènent à un numéro de chaîne, et ils sont rassemblés un instant jusqu\'à ce que vous atteigniez le numéro voulu.</item>
+        <item>C\'est la liste où vous rassemblez les chaînes avant de travailler dessus. Rien ne change dans le fichier par la seule sélection. Toutes les actions ne portent que sur les chaînes de la liste de transit qui sont dans la vue actuelle.</item>
+        <item>Vous choisissez l\'action depuis le bouton des actions sur les chaînes, puis vous pressez exécuter. Les actions : déplacer, supprimer, renommer, favori, verrouiller, ignorer.
+        Déplacer : il ouvre la case du numéro de chaîne, tapez donc le numéro de chaîne dans la vue actuelle puis OK. Vous pouvez taper le nom d\'une chaîne au lieu du numéro, et les chaînes se déplacent avant elle.
+        Supprimer : il demande d\'abord combien de chaînes il va supprimer, puis supprime après OK.
+        Renommer : une case pour le nouveau nom, et si le nom dépasse la limite acceptée par le fichier il vous dit la limite.
+        Favori : il montre les groupes de favoris pour en choisir un.
+        Verrouiller : il verrouille les chaînes de la liste de transit après avoir demandé, et si elles étaient verrouillées il les déverrouille.
+        Ignorer : de la même façon il ignore les chaînes de la liste de transit ou annule leur ignorance. Remplacer deux chaînes : vous écrivez le numéro de la chaîne remplacée et le numéro de la chaîne de remplacement, et le nom de chaque chaîne s\'affiche sous son numéro. Si vous ne cochez pas supprimer la chaîne remplacée, les deux chaînes échangent leurs positions. Si vous le cochez, la chaîne remplacée est supprimée et la chaîne de remplacement prend sa position, et la numérotation qui suit change. L\'écriture reste dans la copie de travail jusqu\'à l\'enregistrement. La liste des chaînes en double rassemble les chaînes qui portent le même nom dans le fichier, montre le numéro de chacune plutôt que sa place dans la liste, avec son satellite. Vous cochez deux chaînes : la première est supprimée et la seconde prend sa place si vous cochez la suppression, sinon les deux échangent leurs positions. Annuler annule la dernière action dans la copie de travail avant l\'enregistrement.</item>
+        <item>Il compte les chaînes chiffrées dans la vue actuelle, et demande avant de les supprimer.</item>
+        <item>Recherche par nom : une seule case, et la liste derrière se rétrécit à chaque lettre, et il dit le nombre de chaînes. Si vous tapez un chiffre il va à ce numéro de chaîne. Recherche par numéro de chaîne : une case pour les chiffres seulement qui vous mène au numéro à chaque chiffre tapé. Fermer la case vous ramène à la liste à la rangée où vous êtes arrivé. Le bouton de recherche devient effacer la recherche après votre recherche.</item>
+        <item>Il contient un élément ou une fréquence, puis une action, puis exécuter.
+        Le bouton de l\'élément choisit le satellite ou la fréquence. La liste montre les satellites avec leurs numéros et leurs positions, ou les fréquences du satellite. Une pression sur un satellite le sélectionne et annonce le nombre sélectionné, et une seconde pression annule sa sélection. Une pression longue sur un satellite ouvre la case du numéro de satellite pour le déplacer seul.
+        Les actions sur le satellite : monter le satellite d\'une place, descendre le satellite d\'une place, déplacer le satellite à un numéro, renommer le satellite, supprimer le satellite. Le bouton déplacer les sélectionnés à un numéro déplace tous les satellites sélectionnés à une seule place.
+        Les actions sur la fréquence : modifier la fréquence et supprimer la fréquence.
+        Modifier la fréquence ouvre une fenêtre avec la fréquence, la polarisation horizontale H ou verticale V et le débit symbole, et il enregistre les trois ensemble.
+        Supprimer la fréquence supprime ses chaînes et renumérote les fréquences restantes sans trou, et il demande avant cela.
+        Supprimer un satellite supprime avec lui ses fréquences et ses chaînes, et il demande avant cela.</item>
+        <item>Le bouton des favoris ouvre une liste contenant les groupes de favoris et les chaînes d\'un groupe. Les groupes de favoris apparaissent si le fichier conserve leurs noms et leur ordre, et ils contiennent monter, descendre, déplacer à un numéro, renommer et nouveau groupe. Les chaînes du groupe montrent les chaînes d\'un groupe que vous choisissez.</item>
+        <item>Il contient neuf boutons dans cet ordre : ouvrir un fichier, importer un fichier de fréquences, télécharger un fichier de fréquences, fusionner les fréquences, gérer les fréquences, enregistrer, enregistrer sous, partager le fichier, restaurer l\'original.
+        Ouvrir un fichier : un autre fichier du téléphone, et s\'il y a des changements non enregistrés il demande avant d\'ouvrir.
+        Importer un fichier de fréquences : un fichier de fréquences du téléphone.
+        Télécharger un fichier de fréquences : il apporte une nouvelle liste de fréquences, et le détail se trouve dans la section du téléchargement des fréquences.
+        Fusionner les fréquences : il montre les nouvelles, les modifiées, et ce qui est dans votre fichier et pas dans la liste, puis fusionner.
+        Gérer les fréquences : il contient un bouton de fréquence, puis un bouton d\'action, puis exécuter.
+        Le bouton d\'action propose modifier la fréquence, supprimer la fréquence ou ajouter une fréquence. Modifier la fréquence ouvre une fenêtre à trois champs : la fréquence, la polarisation horizontale H ou verticale V, et le débit symbole, et les trois sont enregistrés ensemble. Si vous n\'avez pas choisi de fréquence, le programme prend la première fréquence du satellite.
+        Ajouter une fréquence ouvre la même fenêtre directement, sans bouton exécuter.
+        Supprimer la fréquence supprime ses chaînes avec elle puis renumérote les fréquences restantes sans trou, et il demande avant de supprimer.
+        Enregistrer : il écrit les changements dans le même fichier que vous avez ouvert, et rien n\'est écrit dans votre fichier avant ce bouton. Après l\'enregistrement depuis l\'écran du fichier il montre le bouton partager le fichier.
+        Enregistrer sous : il écrit une copie dans un nouveau fichier avec un nom que vous choisissez.
+        Partager le fichier : il remet le fichier à une autre application du téléphone, comme WhatsApp ou le courrier.
+        Restaurer l\'original : il rend le fichier à la copie conservée en lui, et il demande avant cela.</item>
+        <item>Télécharger un fichier de fréquences apporte une nouvelle liste de fréquences au programme, et ne change pas vos chaînes de lui-même.
+        La première source est la liste Channel Editor, qui est la liste du programme : une liste de fréquences que nous revoyons chaque semaine, et elle compte aujourd\'hui 81 satellites et 2 319 fréquences.
+        Elle est revue chaque semaine, et rien n\'y change sauf si une fréquence est ajoutée, corrigée ou supprimée.
+        Si elle a changé le programme vous le dit une seule fois à son ouverture, avec le numéro de version et la date.
+        La seconde source est un site public, le site kingofsat, une page pour chaque satellite.
+        Le programme n\'en prend que les nombres qui ressemblent à une fréquence avec un débit symbole et une polarisation, et laisse le reste.
+        Les étapes : vous choisissez la source, et si vous avez choisi le site public vous choisissez le satellite, puis la destination, dans le programme seulement ou enregistrer un fichier sur le téléphone, puis télécharger.
+        Après le téléchargement une page des satellites apparaît, aucun n\'étant coché : vous cochez ce que vous voulez, puis Continuer, et la fusion ne porte que sur ceux que vous avez cochés.
+        Après le téléchargement il dit la date de la liste, sa source et le nombre de fréquences, puis la fenêtre de fusion apparaît.
+        La fenêtre de fusion dit combien de fréquences sont nouvelles, combien sont modifiées, et combien sont dans votre fichier et pas dans la liste.
+        La fusion ajoute seulement les nouvelles et corrige les modifiées, et ne supprime rien, et ne touche à aucune chaîne par son nom ni par son ordre.
+        Rien n\'est écrit dans votre fichier par le téléchargement ni par la fusion, et votre fichier ne change que lorsque vous pressez enregistrer ensuite.
+        Si le téléphone n\'est pas connecté à internet il dit que le téléchargement a échoué, et votre fichier reste tel qu\'il est.</item>
+        <item>À l\'ouverture de tout fichier le programme en prend une copie et la garde dans son espace propre sur le téléphone, pas à côté de votre fichier et pas dans un dossier que vous voyez. Le nom de la copie est le nom de votre fichier. Vous ne la voyez pas dans le gestionnaire de fichiers, elle n\'est envoyée nulle part, et elle est supprimée si vous supprimez les données du programme ou si vous le désinstallez.
+        Il y a une seule copie pour chaque nom de fichier, et aucune nouvelle copie n\'est ajoutée à chaque enregistrement. Si l\'interrupteur est activé la copie est remplacée avant chaque enregistrement par l\'état du fichier avant l\'enregistrement, et s\'il est désactivé la copie reste telle qu\'elle a été prise la première fois. Restaurer l\'original revient à cette copie.
+        L\'interrupteur est activé par défaut, et peut être désactivé depuis les paramètres.</item>
+        <item>Un écran qui montre les noms latins des chaînes, et chaque nom a une case à cocher. Le dictionnaire intégré fonctionne sans internet. La traduction en ligne est facultative, et seuls les noms inconnus sont envoyés. La ligne du haut compte pour vous : combien de noms sont prêts, combien n\'ont pas de traduction, combien sont abrégés, combien vous avez modifiés à la main, et combien sont sélectionnés. Le bouton appliquer la sélection et enregistrer une nouvelle copie enregistre une nouvelle copie avec un nom portant la date du jour, et le fichier original n\'est pas touché. En haut de l\'écran se trouve la boîte de la méthode d\'arabisation, avec trois méthodes : mots et règles, qui est celle par défaut, dictionnaire seulement, et règles seulement. Choisissez, puis Exécuter, et la liste est recalculée avec la méthode choisie, et votre choix est conservé.</item>
+        <item>Langue : arabe, anglais ou français, et s\'il y a des changements non enregistrés il demande avant de changer la langue.
+        Taille de la police : petite, normale, grande, très grande.
+        Chiffres arabes : activés ou désactivés, et cela s\'applique à tous les chiffres du programme.
+        Sauvegarde avant l\'enregistrement : activée ou désactivée.
+        À propos : une présentation du programme et de la version, avec le bouton des récepteurs pris en charge et le bouton des nouveautés. La page des nouveautés apparaît une seule fois après chaque mise à jour.</item>
+        <item>Chaque résultat apparaît sur la ligne d\'état à l\'écran, et est lu à voix haute après un court instant pour que le lecteur termine la rangée qu\'il lit. Les boutons et les cases ont tous leurs noms. Les cases de texte ouvrent le clavier quand elles apparaissent et quand on les touche.</item>
+        <item>Il ne se connecte pas au récepteur, ne lit pas depuis lui et n\'écrit pas dessus, donc vous déplacez le fichier vous-même.
+        Il ne joue pas les chaînes et ne montre pas leur image.
+        Il n\'ouvre pas les images flash complètes.
+        Il n\'enregistre pas automatiquement.
+        Certains types de fichiers ne conservent pas l\'ordre des satellites, ou n\'acceptent pas la modification des fréquences ni l\'ajout d\'une fréquence, ou ne gardent pas les noms des groupes de favoris, et le programme le dit à l\'essai.
+        Il n\'utilise internet que pour télécharger le fichier de fréquences, et pour la traduction en ligne si vous la choisissez.</item>
+    </string-array>
+</resources>
